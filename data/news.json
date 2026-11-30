@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-11-29T21:05:03.123645+00:00",
+  "generatedAt": "2026-11-30T02:49:21.671347+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
-      {
-        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
-        "source": "Wirtschaftszeit",
-        "publishedAt": "2026-11-20T09:53:00+00:00",
-        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
       {
         "title": "Deutsche Aircraft setzt auf Lösung von Bosch Building Technologies - protector.de",
         "source": "protector.de",
@@ -45,36 +35,6 @@
         ]
       },
       {
-        "title": "Nach Schlägereien: Sicherheitsdienst bleibt an Ulmer Berufsschulen weiter im Einsatz - Augsburger Allgemeine",
-        "source": "Augsburger Allgemeine",
-        "publishedAt": "2026-08-17T07:00:00+00:00",
-        "summary": "Nach Schlägereien: Sicherheitsdienst bleibt an Ulmer Berufsschulen weiter im Einsatz Augsburger Allgemeine",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUXBzbTRMNHk4N1ZFa0d1NHdHclYzd3NxU1ZhZjlZTV9PUndZVHRVRmdSNWNCd1I0Zmw1ZGlQbFR6WDVERUxuSWxzandEOFpVa1ZyWlF0WDBxbWxJTERWVHF5Z2UzVXoybWRsUFpYLXVJSVRvOXhBdl8yRTB6aFExUU94Q2N2b1IySnh0eFFpbmJCaWlyVUYxT055c1J6NktIYnM1WGVFVmlrdGR3bkQyMHJZNjhtemVTOGNmN1J6b3hwXy1sTUZ3WG11NG9CV0RmVFhqdFRYVGp6TGdPNEE?oc=5",
-        "tags": [
-          "Augsburger Allgemeine"
-        ]
-      },
-      {
-        "title": "Honeywell Aktie Und 2 Aktien Für Waldbrand Prävention In Europa - Simply Wall St",
-        "source": "Simply Wall St",
-        "publishedAt": "2026-08-01T07:00:00+00:00",
-        "summary": "Honeywell Aktie Und 2 Aktien Für Waldbrand Prävention In Europa Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTUJ3TkZ6YldPTTc2c0w0NWZXN1R1akZwOVlqaHhPcEQzdnVzcTFTaXFfM3o0T3JQUl9lMlQya2RkXzdDT3YzdndYN1htNGlwcjNpSTN3amNLMEVRQmQ4VmZXSVJkQlA5d2R5UWh1ZHBXdEswYVNVeHBpaXdWZk5LS0t3SFVpcHJwTHpMTkl6VlVaQUpORUo5VlFUbHdzaFUxeTBZLUlsb0dMM2lfaEo3VkJiNEVHVHprcFpZaEktcEkycHlON3VwaWphYW5ZNFV5VHNQZlNmN3NrY2J2ejVQcHY4MNIB6AFBVV95cUxNWi1UX2hZMXpDQXNsaldrUVlfMzAzQkZ4SWlUS2hSNGZpSzZWVnZRZ2ZTZXRUV0JhM1g0MUpBc21DR1ZrRzJxelJyWEsyTm9tZktUU3NxNEttUDFxVHhBZUkyWDJhbEtpWmJraDJjZWE0SllBT1pOZ3EyXzFfaVBxSzJCQ3FjR1RwdkFvMDltd0lScGtvZUxjMy1SaVNhSWprbU5PNTR6ODBfYTVhQURfa3RFYXZTS3BYNEdnTE5QemZpMnFyQldsSFFicHN1Y2tFNDRSLU1jalJjUlpWQmg1bndxNjg3SWdz?oc=5",
-        "tags": [
-          "Honeywell"
-        ]
-      },
-      {
-        "title": "Sicher wohnen: tink rabattiert Eufy & Bosch - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-07-29T07:00:00+00:00",
-        "summary": "Sicher wohnen: tink rabattiert Eufy & Bosch Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmZNTmI4aXdhVzY3cEVRUEtsYU5xcEpEV0I3TUc3OXlsTDVlcUJOY0tmS2drbGNYWll3dDBJcXVqZ2ZuMmh5dzViX2g5aXg1ZDFiZFJTMU5LbUdlaTBEbnNWdnZqTm92XzVBVzRXakVkSGU0Ml9FWTk3S1d2SW1nd09XWTduZ3dRUmlXbE1pamI?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
         "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
         "source": "Baulinks",
         "publishedAt": "2026-07-13T07:00:00+00:00",
@@ -82,16 +42,6 @@
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
         "tags": [
           "Siemens"
-        ]
-      },
-      {
-        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-06-04T07:00:00+00:00",
-        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
-        "tags": [
-          "Teltarif"
         ]
       },
       {
@@ -123,6 +73,56 @@
         "tags": [
           "Siemens"
         ]
+      },
+      {
+        "title": "Wenn der Alarm fast so schnell ist wie das Feuer – eine neue Generation von Brandmeldern - Neue Zürcher Zeitung",
+        "source": "Neue Zürcher Zeitung",
+        "publishedAt": "2026-04-01T07:00:00+00:00",
+        "summary": "Wenn der Alarm fast so schnell ist wie das Feuer – eine neue Generation von Brandmeldern Neue Zürcher Zeitung",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVzMzMGlKY084RURqNHByeGRSSlVJZ0lKTFZxcU0xdEU3UlRSblMzdGtPQTlfVGpxTXJyNmhXdG1MN29LY2NfblRHQ2hBNy02bG9CXzVPUGNvUEtFMDNtSjhJT195SzR3R0ZfdVp0cEJ1d19qeHd6OXh3TF9RVDFWbXd5WEpDUWlRVTBBV1ZBRHRGYXBPSjYyVFZ1LU9pcktRQjhDS3FaekhNem5tNDJvNE1jRW5FX3VmdlJmcTdEWHR1TFd2RjhVMnJYSjhvdERvVXZyOEFWWmc1WGtzeDY0YWxwUUU?oc=5",
+        "tags": [
+          "Neue Zürcher Zeitung"
+        ]
+      },
+      {
+        "title": "Intelligente Gebäude: Siemens stellt neue Generation Brandmelder vor - SAVE AG",
+        "source": "SAVE AG",
+        "publishedAt": "2026-04-01T07:00:00+00:00",
+        "summary": "Intelligente Gebäude: Siemens stellt neue Generation Brandmelder vor SAVE AG",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhMd2lBUTlMWmZwM2dnbmZKTjhZMHhYaGtER2ttVmpUVHRzeUFhMk9xNzZYS29UWGxwczAtLXhTaXhyekJPOVpPNUlWVkVwLWVlUmNBdV9CajBOSGFKODFLUkswUG54N1U2SlU3OHdESDVNMFk5OHVhakN6Q3ZyNGdfUnNZU0kxaHlIbXJOaU9lNE1WSjlyaw?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-03-27T07:00:00+00:00",
+        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNnRKQzUtcFBoWTRHY3RwYzI1cFlCbzV4bHhGNkNRVmpyRWtfeHk4ZHgwZ3ljS0FRWmFsMFByN1h2OUY2T1lQVWxOVGNyZjdEZWtUTjVPYWsxcU04aWJ4dXZuSC1OOHRIaHJMOVdOWlFub2gzekc3U2hpMGQ3UW1PR3JsNTRIeFliM0VOZDgwVUdlRUlJMkx6NjZpY3ZqM1FWTk1LUEZMSDhVWFFwVFFmSWlLcnZqRnNZVlJsT2pRMlpkbUpyQ1M0VzJn?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-03-27T07:00:00+00:00",
+        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzNONTJDYTFlRGZ0RHZyTkVLdUtlLVhieHlzNGtkbzVjSU1XN0RZUnk5THM1SlhFQ295UmVydTFYZGM2N0dwMEpGVGplZ3FiVnhXRmZpRTNwOS1MeDk3cnlrak9PZXFpNzhUdFdfbkhRTUgyV2pVcVIwUXJqRU11czhWb0RWMkR3S2F5VlM3OFpXVFd4dEFDZ2hialo1aUc1VG1mSGtFQzVCa0I2em0xN244a2ZvNmNPcDktTVdEc1JreTRyNkJUYw?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Warum Fire Digital Twin? - Siemens",
+        "source": "Siemens",
+        "publishedAt": "2026-02-13T17:43:15+00:00",
+        "summary": "Warum Fire Digital Twin? Siemens",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zd2tTUHhQM2psVW04SmtaZFN2dkJxNlBuMFhFRmM3bmhUX1ZJX2dJNkJPRTdvM1A1TWVjNUNGTzc5QmVCVThnQURSckVIbkZNQmtPSUdjR2ZadlF3TTk5RzBrWXItNk9jRU5RWjlsakh6YXZVUWprZ2tYdDQ?oc=5",
+        "tags": [
+          "Siemens"
+        ]
       }
     ],
     "pfs": [
@@ -147,13 +147,15 @@
         ]
       },
       {
-        "title": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt - HouseControllers",
-        "source": "HouseControllers",
-        "publishedAt": "2026-11-28T16:14:40+00:00",
-        "summary": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt HouseControllers",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcUxHaE9fQ3lZUVZuMnYtTkZ5VGt2VndyVXRockUzckJjUW4xNkdkbllUbEVYMmpBbnRwU3R4Vy1lMkxqMEE3Q0kteklLa3FoMlNRNzR3UkFaNnNTVVA3RG92SmN5MThyR1FuQ2hiMzZfY1FBTXEw?oc=5",
+        "title": "Bosch Smart Home Raumthermostat II - 28 mm flach für freie Platzierung - ad-hoc-news.de",
+        "source": "ad-hoc-news.de",
+        "publishedAt": "2026-11-28T19:14:45+00:00",
+        "summary": "Bosch Smart Home Raumthermostat II - 28 mm flach für freie Platzierung ad-hoc-news.de",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORmoxUWlha01SR083c2lSSnE1RklFVjVST3lhcmV2d3pmWUM5SHlvYkpVNjR2MGNaeGpsRTJBMTdXcVdYLUc1NlBVQXVfVnhLeF95M25MSzNrUzNORGVIZVJMTmRCWU0taUhjWjhsWEFzYXRTMkExRjc2MGpQOFpUdUJDTW9qajFIdUFDNnowXzhWVXJnWjFfQ1VwbWo3LXdiTFlJN3dYYXVWZUwzSldnYTlNdTJwME9GaW1ScXVQZlh3N28?oc=5",
         "tags": [
-          "X-Sense"
+          "Ei",
+          "Bosch",
+          "Smart Home"
         ]
       },
       {
@@ -208,16 +210,6 @@
         ]
       },
       {
-        "title": "Smarte Heizkörperthermostate im Test: Diese helfen beim Sparen – diese brauchen ein Abo - IMTEST",
-        "source": "IMTEST",
-        "publishedAt": "2026-11-25T10:28:27+00:00",
-        "summary": "Smarte Heizkörperthermostate im Test: Diese helfen beim Sparen – diese brauchen ein Abo IMTEST",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclREcUYxVTE1NWhScUFNbXlBMGQ0b1BOZDAtZnFIZ3hUN2NyY2hTeWhfTkhac0xwZkh0MjMyMHBFN19iRGI3RlVFMEZ3ekthMmJkak1WcEVidjBLaHpjX3RUa1JpUFlYOTNLNE9QMVBSWFVPVG5uRUpwa1JlUEJ3WnlmUFRHbWRYUTZpcXpHR3JBQQ?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
         "title": "Tink Black Friday 2026: Die besten Deals für Heimkino, Smart Home und mehr - HIFI.DE",
         "source": "HIFI.DE",
         "publishedAt": "2026-11-25T08:00:00+00:00",
@@ -248,6 +240,16 @@
         "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLXpTS1ctOFNMSzZvMF9lNlo2MVo2YjI1czlTQjl0NE9nNG5abUJlUFRIem8wYVNnZXFLbHB6T2R2MklGRGNjNVZTc05RWFJ4UTBlWllyUV9QcnVSVnhZX3I5VHFkd2ptV2RlM1gxUmEtcWZFVXJXM0hIYVJZSnJLQ1dlVXdqRFRMaUpzQ0M1c0oxeFhfR2hFcE04QkxYbm1jSTJOa1QtelNDc1ZEbWV2SHFlbkNZcDFsVFFwYWFSVFRYSHN5WDA0ZFRMcF9Oc0RWN2FIV0RFMS10RzZiSzFaampVRzVUV3pPWkZxRkZ5ajBUQ3Ew?oc=5",
         "tags": [
           "Ei"
+        ]
+      },
+      {
+        "title": "Black Friday 2026: Smart-Home-Deals mit Hue, Echo & Co. - HouseControllers",
+        "source": "HouseControllers",
+        "publishedAt": "2026-11-23T18:29:31+00:00",
+        "summary": "Black Friday 2026: Smart-Home-Deals mit Hue, Echo & Co. HouseControllers",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vMzZwT2J3TEdlanpSQ0VrT3dtaFczTEJmTVFLQXdEbmpaZHZoVDFsWjRlVUl6SEo2RWFHdUtlWk9CdUdZZU03SlpHUHlEU1o0MUJObzdJRzZKcW91SG03M0RBWjlZckU2QzhxYjFxZw?oc=5",
+        "tags": [
+          "HouseControllers"
         ]
       }
     ],
@@ -323,16 +325,6 @@
         ]
       },
       {
-        "title": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-11-07T01:57:57+00:00",
-        "summary": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmRTVkRJTk5pejNPaDZUTy1fc0NRVVREUU90T0xFNGdaRFgwMUlidlF0ZGJZa0ZnQW56dmU2TlBiZTZJTGtWTW83c0duXzdtNzNXUkhIOVFTeW9LcGZZLXVPWFREZElzT1ZzNDk2SVQtUkd6VkQ2Sjhia2oxT3NwVzkxLU1uYUN0d3pXSXJzU01QWGdDQVlCRm5B?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
         "source": "Spiegel",
         "publishedAt": "2026-09-01T07:00:00+00:00",
@@ -371,6 +363,16 @@
         "tags": [
           "tippinpoint.ch"
         ]
+      },
+      {
+        "title": "Revolut bietet Zugang zu Privatmarkt-Produkten ab einem Euro - FONDS professionell",
+        "source": "FONDS professionell",
+        "publishedAt": "2026-07-28T07:00:00+00:00",
+        "summary": "Revolut bietet Zugang zu Privatmarkt-Produkten ab einem Euro FONDS professionell",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qRkJQNW40bTRHM0FtTVpPalhzQXZIZ0lFOW1rVzJsQWZtV1piVUJpZGhCS19pcHNMTG5JUnYwaWd2eWU2SzZkQ2xWYjZsWjMzMzJyZkZLU09SNVYwRVdnb0ZreUlKS3B0SEVTMDFOcUE4TTR5Ymc?oc=5",
+        "tags": [
+          "FONDS professionell"
+        ]
       }
     ],
     "trends": [
@@ -385,6 +387,16 @@
         ]
       },
       {
+        "title": "Osttirols Jugend sucht neue Ideen für alte Gebäude - Kleine Zeitung",
+        "source": "Kleine Zeitung",
+        "publishedAt": "2026-11-28T12:00:00+00:00",
+        "summary": "Osttirols Jugend sucht neue Ideen für alte Gebäude Kleine Zeitung",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0xsTUN4U2xHODQxT0I4Zl9GQ0Q0ZjZLbWM0bzJaSkd4eFg3eE0zcEFmZnU5X091cS1hUUY5SnhsRi02c3lUMXIzcl94ZkV0YzRCa2ZkU182WjNMNmNXeDB3N0h5SU93MFdCdWd5ZkhRMElmcUl6Q1dvRGcxeXZ1N0U0ajJnbm9YVG1UVDFFOUhodzctMEllTzdZUlNCNXc?oc=5",
+        "tags": [
+          "Kleine Zeitung"
+        ]
+      },
+      {
         "title": "Die Regulierung In der Praxis - Institutional Money",
         "source": "Institutional Money",
         "publishedAt": "2026-11-28T00:46:15+00:00",
@@ -392,6 +404,56 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZU1l1aXNVc0Jkd3NReENuUWwtUUpwdzBDX2RJQlJXRXdQYkVBWk1WMDRwN25zZzJzLTNsQ29jQkhJa2Q3b2hoOEQ1M2JwOEc1Wld4VW03Rm84LUQtRE94XzM1bU1PcFJ6UjRIdFZpd2hJZFZLZkE?oc=5",
         "tags": [
           "Regulierung"
+        ]
+      },
+      {
+        "title": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau - Blick",
+        "source": "Blick",
+        "publishedAt": "2026-11-25T09:47:00+00:00",
+        "summary": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau Blick",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmNTSHlONXpJcWR1UTZONGpmUGNfcDlKZ3VVckZRbE5VbGVmMjZLdTF0OUpWb0x3N3N3Z3A5THNaT1p4TkFyXzhYUEJLT3JkRzVMQW9FeVRUYlAwdmtrWWFnYkFIQ2VodlRJQ3lZdm0wbjRyalhHMUVQNzJnYTI4RFBpbjlya1VvSjkwdHo0RkloclpCUFk2U0tKT0JBNHFmdlp2bEhhbw?oc=5",
+        "tags": [
+          "Blick"
+        ]
+      },
+      {
+        "title": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling - Computer&Automation",
+        "source": "Computer&Automation",
+        "publishedAt": "2026-11-25T04:20:00+00:00",
+        "summary": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling Computer&Automation",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkdCRlRENGtTdmtoeElnU3dMX2ZaVWVxclF1LXJhV05NZWdsTTVfdUxNWkZOTGRJUHp0cmZXdlhuQ1VuazZ5YlB2bG1aNjBYVVNlandMZGlaQW9qYVlGa2R3RE1jYVFKUEhlb0I1S0pNcHNSQll4TnB6bVJ0THBlWUx2TFM5dElTREtIMVdQdkgwWkZUeEhsS3ZvWlJNRnJ6NlpWMGdZbWdqTHduNWlXU3hxRHczQ05rb0NHbmM4aFk0YXc?oc=5",
+        "tags": [
+          "Retrofit"
+        ]
+      },
+      {
+        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
+        "source": "kma Online",
+        "publishedAt": "2026-11-24T11:00:01+00:00",
+        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
+        "tags": [
+          "Gebäudeautomation"
+        ]
+      },
+      {
+        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - Legal Tribune Online",
+        "source": "Legal Tribune Online",
+        "publishedAt": "2026-11-23T17:55:27+00:00",
+        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate Legal Tribune Online",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-20T18:35:14+00:00",
+        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
+        "tags": [
+          "Siemens Press"
         ]
       },
       {
@@ -405,94 +467,34 @@
         ]
       },
       {
-        "title": "LED-Nachrüstlampen: Bringen sie Licht ins Dunkel? - ADAC",
-        "source": "ADAC",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "LED-Nachrüstlampen: Bringen sie Licht ins Dunkel? ADAC",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMEQ3WC1YbGV3ZTVteDZsVHYzSWk4Mi0wWmlydzF4WHNsU215X2VqRFhITE1DWTJpbTFjU0pOVVNUOE9XQWl3dEg0RHhUdEp3NEttX2Jsc0RleS1zQ2ZjSGpyY1I5TnBMbW1PLVJDODJhZlM1YzlDU2Rsa05iM2wyaGFBNlpxZDJScnFacno4QUZKckQ5RmRGaDFSRE1UVEh6VHNCMEV2ZWxXR09UcmJ1cEJNZHdBNE0?oc=5",
+        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
+        "source": "Wirtschaftszeit",
+        "publishedAt": "2026-11-20T09:53:00+00:00",
+        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
         "tags": [
-          "ADAC"
+          "Wirtschaftszeit"
         ]
       },
       {
-        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
-        "source": "Business Geomatics",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
+        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-19T10:56:26+00:00",
+        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
         "tags": [
           "KI"
         ]
       },
       {
-        "title": "Mehr Sicherheit: 3M stabilisiert den Kühlkreislauf - CHEMIE TECHNIK",
-        "source": "CHEMIE TECHNIK",
-        "publishedAt": "2026-10-14T07:00:00+00:00",
-        "summary": "Mehr Sicherheit: 3M stabilisiert den Kühlkreislauf CHEMIE TECHNIK",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnozd3FNTXNjekZERVdmMENlQkpZNHZjN01DanNfcVpnTjhNLUgyQnZ0azAzVEt1MUdZN1JpZmtWdHJ0eUFSZmItengtVGpLMFRhblJXUTBnUlFNVFZVQ2o3ZGpkWUI1S1BFSGlyVlpIU2lwNlhuZG9lSDltT2p0eE5BbGRRT2ZRa2gyM1hFMA?oc=5",
+        "title": "Cybersecurity, Maschinenverordnung 2027 und Retrofit - Deutscher Presseindex",
+        "source": "Deutscher Presseindex",
+        "publishedAt": "2026-11-18T13:24:00+00:00",
+        "summary": "Cybersecurity, Maschinenverordnung 2027 und Retrofit Deutscher Presseindex",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHowWm5DelVFaE5hSk5UblkxdVQ1RmR2QVpHenZidHlXTkFWenR4SDM3ajlKVUVCcmRkRVUxWDNoQnFBX2NRZl8wckNvSmplanBFeDNvaWdURzRtcW5kRHVJLWU4TWVSSF9TY2RrOGlFZTJtZW9mODZnT3VDRlU2cTV5bHpsUDlubEhnSUZ5NmFReml4MGhpOVI2RjBINmVQ?oc=5",
         "tags": [
-          "CHEMIE TECHNIK"
-        ]
-      },
-      {
-        "title": "Das Gebäude besticht durch reduzierte, moderne Architektur und Nachhaltigkeit. Seine Geometrie und die Holzfassade lassen es mit der Landschaft verschmelzen. - DETAIL",
-        "source": "DETAIL",
-        "publishedAt": "2026-09-22T09:28:59+00:00",
-        "summary": "Das Gebäude besticht durch reduzierte, moderne Architektur und Nachhaltigkeit. Seine Geometrie und die Holzfassade lassen es mit der Landschaft verschmelzen. DETAIL",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iSWlzUlVPSU8tUUFqanpIUjRJRXdyeV9GNnZMeGRRcGFHbHBlQV95MENORVA2d3RRcjZwZ2czMzVlVVlnS3Rkc2FyaHJ5NTF6cnpCTXNsXzZEM1Mwd1M5NlNn?oc=5",
-        "tags": [
-          "AI",
-          "Nachhaltigkeit"
-        ]
-      },
-      {
-        "title": "718.000 Euro vom Land: Orte im Kreis Gießen rüsten Gebäude mit KI aus - Gießener Allgemeine",
-        "source": "Gießener Allgemeine",
-        "publishedAt": "2026-09-13T07:00:00+00:00",
-        "summary": "718.000 Euro vom Land: Orte im Kreis Gießen rüsten Gebäude mit KI aus Gießener Allgemeine",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSlhaMnVnTU1YQjU0cUFLM2JnN21rMk1RLUVPQkhvQm02Mmd3akhockc0UDh1VHZoTTdEbVI3WTBiVFpNV3RYbFF3Z0tjRUNLVXRpYU9aR2dVNV9FeWVIUlhGd053MFNET1lqUVJSN0NDdVRjZ0huUG1HRV9zWEpLQVdxU2pvUXRzTDdrOW1uVkNsRTdsa0xrWFc0b1VYOWZSc01Kb2ViQkdqRlNEZG5oZU95UVVEelN2NVZ3ZVhRNmhNenVBNmFPRjd6VUU4Yzl2NGlhVE5kbkNaNHI2Zll0MXFxVTEtakNyVU5NN29LS3l0Zw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "KI für Brücken, Gebäude und Bauanträge: Heidelberg testet die Stadt der Zukunft - Wochenblatt Reporter",
-        "source": "Wochenblatt Reporter",
-        "publishedAt": "2026-09-11T07:00:00+00:00",
-        "summary": "KI für Brücken, Gebäude und Bauanträge: Heidelberg testet die Stadt der Zukunft Wochenblatt Reporter",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQU9sUGpYV0xuTVM4RE5xWmhHVUp0RVNkTFNLYklvYXlKVFhCd2JCODhDLUJiejNaRzEwZjN6Z3FpcXFjRk1QOTNPZTJNb0NPQ1c0ZHFmTXBZRHpjMlFwLVl2RU90NFdfazlUdjl6RjZxR0VOUDFtdWRHQkJWMGNGcVg4V0QtQ2Y1cUQzbnZmRkYzVmdqbnVPeFFDRHZHZXNsUV9FREJZWEJwNmljdERiSnJrcEVHRTdHNExwMUdydmM4cWhBSGlRd3BwVXV6MzN5YXFMQlg5WFVLZ29OZnY4?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "KI-gestützte Brandschutz-Tools - elektro.net",
-        "source": "elektro.net",
-        "publishedAt": "2026-09-10T07:00:00+00:00",
-        "summary": "KI-gestützte Brandschutz-Tools elektro.net",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wQjZxRVl6LWJhTXJ1SGxsWVVNRHpPVzZtaFZhckltb2ktdU5aSzRtZlFvUUYyaWhLalRjYlQ2V0FpaU9HQTdWRnczLVljY2d2QTVCcW1CTVhyLWcxRVl4OFZsUEdYbnN0bVl3dUxjbzY?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Donnersberg: Kann Künstliche Intelligenz künftig gegen Waldbrände helfen? - SWR",
-        "source": "SWR",
-        "publishedAt": "2026-09-06T07:00:00+00:00",
-        "summary": "Donnersberg: Kann Künstliche Intelligenz künftig gegen Waldbrände helfen? SWR",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT3RXRUdxSGkzckdDSFAxem5XQmU5M3pGWW5nMjc4VUpNb1FBT2FCQTh6RXVvcThmZ3NVMGtuRFhBNHZFSlRlR09ySXNXZUFBajVMSm5zT0tocnVuWWFTZ3F2T0J6RjVpOVNBdk1OdDNpMXcxQUwxQWQ2RUdyMy1MemQ4TXA3VzdWVThPZU1oNjEweGdnTDEydE1JLVQ2UnhPbEs4YTF2aW55amZHYV9WYXhuWklCcExmWVNDejBmQmFydFkzdlJ0MjBTN19scXN4VkQxeQ?oc=5",
-        "tags": [
-          "SWR"
-        ]
-      },
-      {
-        "title": "Cursor von SpaceX: Ransomware-Hacker täuschen KI - FAZ",
-        "source": "FAZ",
-        "publishedAt": "2026-08-28T07:00:00+00:00",
-        "summary": "Cursor von SpaceX: Ransomware-Hacker täuschen KI FAZ",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVW5yNFNTcEdGYlZSV05JTGJlNm5wRnVlZUtSdS1VR3NfSEtoN1R3dkNMc1luM3VPM3lrQWJ4akFDcTlaWE13RFhwUnI3QXNvQ0QxNXJxek9ZeUJMLXR3SDBRZ19aQ0d1TXNzTmVqLU04NmRid2p2VTdOcmdiOTl4V2dsRXZuYWdLemNGelpLRG4ycTRjQ0NZOGRsT291dURGaGxCa2FoQnRzMzVvUWd5azktZEYwMDFwRmtzNWQ2M3VfU0t5Q1BYNTRIQQ?oc=5",
-        "tags": [
-          "KI"
+          "Retrofit",
+          "Cybersecurity"
         ]
       }
     ]
