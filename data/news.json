@@ -1,14 +1,25 @@
 {
-  "generatedAt": "2026-11-30T12:48:07.853111+00:00",
+  "generatedAt": "2026-12-01T03:27:10.166927+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
       {
-        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
-        "source": "Wirtschaftszeit",
-        "publishedAt": "2026-11-20T09:53:00+00:00",
-        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "title": "Siemens Introduces New Fire Control Panels For Fire Safety Systems - finanzen.ch",
+        "source": "finanzen.ch",
+        "publishedAt": "2026-11-30T12:40:37+00:00",
+        "summary": "Siemens Introduces New Fire Control Panels For Fire Safety Systems finanzen.ch",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlAzdmZqLWIxZHY3ZTItN2hyckUzYWd1REw0UTAwRjVXLUVaQzd2VGpRdXFWUTB2TUsxLW4xUFBJelV6SjI5bXkxY1d6NUdCV0IxTU5USVBHRVBoZmtnTGhURklPb3JMVGlrS21fSjNua2RqM3UzT1F2VTNna0JuMnRPV1ZHMlhpS1RBS2p6bE55VE5TRVRvUTZmMmdUUllIUUEtSlJ2U2ZlZmVzVmk1TVIzdldyMUV2TXE0QQ?oc=5",
+        "tags": [
+          "Siemens",
+          "Fire Safety"
+        ]
+      },
+      {
+        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-30T10:58:37+00:00",
+        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmpQZGdOdkZfb1drZWpDbGEtdDl4NEpoOWNkTFFvZWUwVVV5ZHpjeVBoVHhrR2tvR1Uxc21VT09NM2U2am90aTZGQmVyWS02eDJZYVZDVmJGRjhTVmpjWlZUam1zSWlQbTliakNfU014Q1R5dE82SjBBVF9LcFVIR2xXQVlHMmdRZFRCZDJfZUs3MzNlSDA5S0RBZzMzQmxEZUdXbTg1b18xRmpZUjFsUS1XSkw1VVA5WVlaNHV0VU5kQlEwWEZlMUUxNFJMUQ?oc=5",
         "tags": [
           "Siemens"
         ]
@@ -35,26 +46,6 @@
         ]
       },
       {
-        "title": "Nach Schlägereien: Sicherheitsdienst bleibt an Ulmer Berufsschulen weiter im Einsatz - Augsburger Allgemeine",
-        "source": "Augsburger Allgemeine",
-        "publishedAt": "2026-08-17T07:00:00+00:00",
-        "summary": "Nach Schlägereien: Sicherheitsdienst bleibt an Ulmer Berufsschulen weiter im Einsatz Augsburger Allgemeine",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUXBzbTRMNHk4N1ZFa0d1NHdHclYzd3NxU1ZhZjlZTV9PUndZVHRVRmdSNWNCd1I0Zmw1ZGlQbFR6WDVERUxuSWxzandEOFpVa1ZyWlF0WDBxbWxJTERWVHF5Z2UzVXoybWRsUFpYLXVJSVRvOXhBdl8yRTB6aFExUU94Q2N2b1IySnh0eFFpbmJCaWlyVUYxT055c1J6NktIYnM1WGVFVmlrdGR3bkQyMHJZNjhtemVTOGNmN1J6b3hwXy1sTUZ3WG11NG9CV0RmVFhqdFRYVGp6TGdPNEE?oc=5",
-        "tags": [
-          "Augsburger Allgemeine"
-        ]
-      },
-      {
-        "title": "Sicher wohnen: tink rabattiert Eufy & Bosch - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-07-29T07:00:00+00:00",
-        "summary": "Sicher wohnen: tink rabattiert Eufy & Bosch Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmZNTmI4aXdhVzY3cEVRUEtsYU5xcEpEV0I3TUc3OXlsTDVlcUJOY0tmS2drbGNYWll3dDBJcXVqZ2ZuMmh5dzViX2g5aXg1ZDFiZFJTMU5LbUdlaTBEbnNWdnZqTm92XzVBVzRXakVkSGU0Ml9FWTk3S1d2SW1nd09XWTduZ3dRUmlXbE1pamI?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
         "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
         "source": "Baulinks",
         "publishedAt": "2026-07-13T07:00:00+00:00",
@@ -62,6 +53,16 @@
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
         "tags": [
           "Siemens"
+        ]
+      },
+      {
+        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-06-04T07:00:00+00:00",
+        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
+        "tags": [
+          "Teltarif"
         ]
       },
       {
@@ -95,13 +96,13 @@
         ]
       },
       {
-        "title": "10 Jahre Bosch Smart Home: Bei tink gibt’s jetzt kräftige Rabatte - IMTEST",
-        "source": "IMTEST",
-        "publishedAt": "2026-04-14T07:00:00+00:00",
-        "summary": "10 Jahre Bosch Smart Home: Bei tink gibt’s jetzt kräftige Rabatte IMTEST",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mOUhkQnNHd21IS1NRN1pkY19aeUd5UmttVy1BakFBbVNwQ1JqR2RTc1lRalE2dHBieElCQlNycFBmSEV6NU1PRlJrN0pwYTVkbFhPUVBLejQ0WFNZcXp0UWhKZDIwZ3JjWXBsN1VZS0NTcUZXbjZoZHVyMG4?oc=5",
+        "title": "Handlungsbedarf bei Brandmeldeanlagen - Landkreis Diepholz",
+        "source": "Landkreis Diepholz",
+        "publishedAt": "2026-04-20T15:31:58+00:00",
+        "summary": "Handlungsbedarf bei Brandmeldeanlagen Landkreis Diepholz",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3FiM3JkaDQxSHR3V1JlZ3d3XzNUeWFtZEp5QV9LQ0plb1FQNGpYNGlrU2V4M204dEVMVTVPbXBILXNGRi11dTNJY29obndOeS1GT1VsclNIblN1SmtFVjJtMGxEaV9LaFhkS1NaeUxmLUJUaWVoZDhXZm1TdGd1OXphSWpDY3dDQ3pSMWFwWlFKdDdLcGc1VHZmSldyOUYw?oc=5",
         "tags": [
-          "Bosch"
+          "Landkreis Diepholz"
         ]
       },
       {
@@ -126,6 +127,17 @@
       }
     ],
     "pfs": [
+      {
+        "title": "Bosch Smart Home Controller | Update bringt Verbindung am Speedport zurück - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-11-30T18:05:00+00:00",
+        "summary": "Bosch Smart Home Controller | Update bringt Verbindung am Speedport zurück SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUtSSVpoMS1QLUYxc0pRM3hpU0JNVl9PN00yU1FYLTI0M25aakFncFF2VTRvNUh1ZnNOMTJUMHc1WDd5QXJKRmt2RER0a2o5bmRjWFROX0JZeEtzTmdqSEU2T1J1U1NQVVdrNXRBdEVPaU02Z0I2Y2V2TFdaZVc3TFVZN2hkZw?oc=5",
+        "tags": [
+          "Bosch",
+          "Smart Home"
+        ]
+      },
       {
         "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
         "source": "n-tv.de",
@@ -228,24 +240,13 @@
         ]
       },
       {
-        "title": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro - FAZ",
-        "source": "FAZ",
-        "publishedAt": "2026-11-27T00:00:00+00:00",
-        "summary": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro FAZ",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW45S0xVRENuT3FfWFpzcTlwczBPVzNiMUlERENsdVJiMnFaZ2dRWlNtR3BhanFqQ25vMTVZZTVhNGFETGFpZ0JjNEdnWDM0bHZ2QmF4STRJNTJkcktCTl9yRTBfLWUtdlBteVpQeDYybHpHbV92U2p4OUVXZ3lWQXdvWVhZc1diVmI4REUydU4yVXJLSzZSYVhHSk9DaUp5N1NmMQ?oc=5",
+        "title": "IKEA GRILLPLATS: Update behebt Messdaten-Fehler - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-11-27T07:45:51+00:00",
+        "summary": "IKEA GRILLPLATS: Update behebt Messdaten-Fehler Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVGFqaktRcm1OSnM5X1J2WnJ2alR3YlBGc1c5ZWZxRFFvMUstV2tmRG9nOTF0cXZ5OWxfSnc0MGw2R2pzUUJIRlQxdV9Bc3lma1JlMF9PWF9rWTREZzVEcE14MkJsVnZZa0FxN0x0QV9xSDgzcE1yVmFBR0luX1ZUWFFn?oc=5",
         "tags": [
-          "X-Sense"
-        ]
-      },
-      {
-        "title": "Tink Black Friday 2026: Die besten Deals für Heimkino, Smart Home und mehr - HIFI.DE",
-        "source": "HIFI.DE",
-        "publishedAt": "2026-11-25T08:00:00+00:00",
-        "summary": "Tink Black Friday 2026: Die besten Deals für Heimkino, Smart Home und mehr HIFI.DE",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zeXF4VWVQd3lvUG82TWswa1VMNld1eXdFZlZwUzlCZG9XcTlyVGc1NDFlaEE5czRub3lpMkRNUXBRSzZvX1ZhQXk4b1hSZ3Z5NGpUS0VCUjJJb3J0bjk1am9OYklEX2NsdWxPcEstUUp4cUx1SXJR?oc=5",
-        "tags": [
-          "Ei",
-          "Smart Home"
+          "Caschys Blog"
         ]
       }
     ],
@@ -361,37 +362,17 @@
         ]
       },
       {
-        "title": "Revolut öffnet die Welt der Milliardäre für jedermann: Private-Equity-Investments schon ab einem Euro - InvestmentWeek",
-        "source": "InvestmentWeek",
-        "publishedAt": "2026-07-30T07:00:00+00:00",
-        "summary": "Revolut öffnet die Welt der Milliardäre für jedermann: Private-Equity-Investments schon ab einem Euro InvestmentWeek",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWFJHYW5LM2RMakRreFg5Wm45LVFETjhNMk5iSEZUM0V3Rm8yMkxrSFVYMmRDcTBXMlpqMTYtN1VjME9VSTZVcG5VNXpLMTdmMHRyTWJkOXhiR3EycHY1X3VrQWl1QWplOFd6bVk2UGlyWlpVajRaSFdwMnltSjRlZm5FeTlibkpNSm1vd2IyUGg0d1JUODFzUm93dllRQWZjU0NnRWYtQTJXam8xN1p0b21aYXFPbVJnNzZXR2RiNVJ3LUppOUo3WXYtRmc?oc=5",
+        "title": "Berliner Volksbad erlaubt Zugang nur für Schwarze - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-08-13T07:00:00+00:00",
+        "summary": "Berliner Volksbad erlaubt Zugang nur für Schwarze Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlZDdGQyN2tsWGpWT2pLX3JZTlZUbjFvRFFkN3pOZUl3SUxieV90bG42enY1N1dlZFcya2t6azAyell5TENkcVdtallnWDh3TDNHWVh5LWF0OGZYUE1DN2FaSjJ6SHVuVW1ZWi1RMWhhT05sWkd1S1lyVTBlNnlWb0Rnc0hZdVRrQVlzYzZZRmNfRnhLVnVQMUZFLWpaVl84?oc=5",
         "tags": [
-          "InvestmentWeek"
+          "Apollo"
         ]
       }
     ],
     "trends": [
-      {
-        "title": "Umzug in alte FH geplatzt: Was wird nun aus der Leihbar und dem Reparaturcafé? - Augsburger Allgemeine",
-        "source": "Augsburger Allgemeine",
-        "publishedAt": "2026-11-29T05:34:00+00:00",
-        "summary": "Umzug in alte FH geplatzt: Was wird nun aus der Leihbar und dem Reparaturcafé? Augsburger Allgemeine",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPblRxOWdRakI5SlZyeGltcmxadVFzTWF5TTJCN3I2VHdLZDVkOXB6LVNqVk5DemNFcWFnVVZMVGpUY2lRNlhibGc4bkdEbW9xOUl3bzN2RWhrVHh0aF8yZEUzMk5xYUw3eHFnRlJ4aFprZlJoaFRCODRiOXZTbHZCS3JXajZGY0RObXN0NTlHRFBud3V0R2ZFcjRHeUNDNVFaOU1tWVJDZTl2eDRvV1R0UzhqQ0IybEdpVnc1OXRwbWd6VTFJeVR4Y0JYRDhoaFJo?oc=5",
-        "tags": [
-          "Augsburger Allgemeine"
-        ]
-      },
-      {
-        "title": "Die Regulierung In der Praxis - Institutional Money",
-        "source": "Institutional Money",
-        "publishedAt": "2026-11-28T00:46:15+00:00",
-        "summary": "Die Regulierung In der Praxis Institutional Money",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZU1l1aXNVc0Jkd3NReENuUWwtUUpwdzBDX2RJQlJXRXdQYkVBWk1WMDRwN25zZzJzLTNsQ29jQkhJa2Q3b2hoOEQ1M2JwOEc1Wld4VW03Rm84LUQtRE94XzM1bU1PcFJ6UjRIdFZpd2hJZFZLZkE?oc=5",
-        "tags": [
-          "Regulierung"
-        ]
-      },
       {
         "title": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling - Computer&Automation",
         "source": "Computer&Automation",
@@ -474,6 +455,16 @@
         ]
       },
       {
+        "title": "Erste Nachhaltigkeitsstrategie: Paderborner Uni kann Abwärme von Supercomputer in Gebäude leiten - Neue Westfälische",
+        "source": "Neue Westfälische",
+        "publishedAt": "2026-10-26T07:00:00+00:00",
+        "summary": "Erste Nachhaltigkeitsstrategie: Paderborner Uni kann Abwärme von Supercomputer in Gebäude leiten Neue Westfälische",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa2NoeDVwQmUwRGNfeUJqeDdQWHJ6ZUIyV01DbmxiLW5BbC1QSS1val9iS0h4SXJhdHdYb2x1Y2NZMkhwdFJHbWt3Y3ZwVm82aGRhWmlrSkstMjhlVW9KTXQ0ak9iYTcyaWFDUVM0emNqZFFWV2YwVnhMUFlUZEJYX1NqbHpUUEs4N0hhNEJkdjJHSE1fUG4zTTF3WHQ3aUJoai1DVGQ5M2E0Qm1fS1VkYnplTWhtcXhnWGxKZ2xjZjNLRFBQUWI3ZHA5VllPYkFfNHpXamVwYlpCd2RadE9mSExUalZtRkw2S0dfNHQ2UDNSQmc?oc=5",
+        "tags": [
+          "Nachhaltigkeit"
+        ]
+      },
+      {
         "title": "Elektroberufe eröffnen Jugendlichen viele Wege in die Zukunft - Nau",
         "source": "Nau",
         "publishedAt": "2026-10-13T07:00:00+00:00",
@@ -492,6 +483,16 @@
         "tags": [
           "Retrofit",
           "AI"
+        ]
+      },
+      {
+        "title": "Werkzeugmaschinen-Retrofit für höhere Fräsleistung - produktion.de",
+        "source": "produktion.de",
+        "publishedAt": "2026-10-06T07:00:00+00:00",
+        "summary": "Werkzeugmaschinen-Retrofit für höhere Fräsleistung produktion.de",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVN1alRxeFZYUllqdEIzRlc2Z3BDcmRJOVhMOWJJblM1UkEzZDZnUkIyZXRLM0JNWkh5UVRHSEYzNGFGNG5Bd0NtOVhHZUhnRzQyb3BGVVQ5eEwtek03QzNNaUczOHowWU9pRlFYUWF4T0pQbGVwd0xsZE9fRmtUUDhYTnJLN2M0MmFTdTkyeFpnOVFuRWE4Z2VELW9oZzFOYkhyTQ?oc=5",
+        "tags": [
+          "Retrofit"
         ]
       }
     ]
