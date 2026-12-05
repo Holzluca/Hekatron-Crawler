@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:29:03.948222+00:00",
+  "generatedAt": "2026-12-05T09:39:11.699434+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -252,6 +252,26 @@
     ],
     "doors": [
       {
+        "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
+        "source": "t3n",
+        "publishedAt": "2026-12-05T09:19:24+00:00",
+        "summary": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? t3n",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTVVVG9NREFWUUtnSWN0aFA1T2wxRUZEY1JkUE1BMGozMWRSS1RhcGxRdHdrYXFWM3VITURIWjNxTF9IajB3YjJqRmFmWEZ1QjAtRFEtVWs0c1dLMEpNdUtDd2RaNnI3bUVCS2dLc2I5WnlySXdIdEJBUU5xZHE5bUlXMGUwOGdOcmFTZXJkbG0xaER3NzZCbkNtZEdDSWxhOF9qMDRrTndJSEFBdHNQaVNSQQ?oc=5",
+        "tags": [
+          "t3n"
+        ]
+      },
+      {
+        "title": "OpenAI und Apollo Research: Streit um KI-Sicherheit - KarloBag.eu",
+        "source": "KarloBag.eu",
+        "publishedAt": "2026-12-04T22:25:14+00:00",
+        "summary": "OpenAI und Apollo Research: Streit um KI-Sicherheit KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWNMbWFnUDNMVVdDT2ZRZGZvamZIaHJnTXBNOWd6U25vM0l1RzNPUmVBWVE2TDRadTFRbXhvU1Z6aUlQZ0tZRjlBbHFMOTVTdW5hZjVqTmRfTFhUNWFpZjBzM2E0SUstWWk1V0pkaUQ3R01scWJWZ2c1T1FoNXdzYnVaY1A1ZFBYcmFIVXhBRHVnVTRZQWE5WG9FVTM0d2F2OVpCc2ZfTDFGUmNQejYzd1NfOGIxZ3V2cmc?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
         "title": "OpenAI: externe Sicherheitsprüfung im Überblick - NeoTeo",
         "source": "NeoTeo",
         "publishedAt": "2026-11-19T08:00:00+00:00",
@@ -350,29 +370,30 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
-        "source": "Spiegel",
-        "publishedAt": "2026-09-01T07:00:00+00:00",
-        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
-        "tags": [
-          "Spiegel"
-        ]
-      },
-      {
-        "title": "A&O Shearman berät AUTODOC beim Erwerb der Minderheitsbeteiligung von Apollo - RWS Verlag",
-        "source": "RWS Verlag",
-        "publishedAt": "2026-08-21T07:00:00+00:00",
-        "summary": "A&O Shearman berät AUTODOC beim Erwerb der Minderheitsbeteiligung von Apollo RWS Verlag",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdW5NdkRTc25ObUJEcWhEMHNEZWRCX19JSmFPY08wdXVhSkZITTlwaEZiSExrQmJQLVpFU2JpVzJSSnZrSHpCaFVrQmFSSlZrM3VZX1FaQ0doa3MtbVJRdmJzYy1wSXd3aTJiY1lMUmFtRTJfYV9aS2QxeTVsa25uZ1hkaTVDNm9PWW4xT3QxQTBhaTZEWGg4NGJfUlhQNFB5dlZUYjh5dmlPb0dpMzB4d3I4TGZRaEhCekdQdVllMUdwdUVMZjN3OUM3dUxoVVFSSWc?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
+      {
+        "title": "formicon: Stärkt Nachhaltigkeits- und ESG-Kompetenz mit Kraft.Raum - Gabot.de",
+        "source": "Gabot.de",
+        "publishedAt": "2026-12-04T16:07:11+00:00",
+        "summary": "formicon: Stärkt Nachhaltigkeits- und ESG-Kompetenz mit Kraft.Raum Gabot.de",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEo2bUctX2NRT3ppNnB1V2V2V2M0OWZibVFnVFBtQ3VmeTdTVW54cEc1VG84TDJoQk9JNjA1bmQ2OEpBWjFFNERGdlFnaDNuREVFS195OV82d2ZoZnQyNnhxYy0xamY3TzNuMDdZOTh1SUlUUkxQZTZuaER6em5ZLWNfcS1HeGM5c1FzdEhzN1ZTMjdac0FRTlc5RHF0ZjFIeW9xb0RkN2c?oc=5",
+        "tags": [
+          "ESG",
+          "Nachhaltigkeit"
+        ]
+      },
+      {
+        "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
+        "source": "GBG Gebäude- und Baumanagement Graz GmbH",
+        "publishedAt": "2026-12-03T08:26:13+00:00",
+        "summary": "Nachhaltigkeit mit Wirkung GBG Gebäude- und Baumanagement Graz GmbH",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
+        "tags": [
+          "Nachhaltigkeit"
+        ]
+      },
       {
         "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
         "source": "Stuttgarter Nachrichten",
@@ -381,16 +402,6 @@
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Cybersicherheit: Cyber Resilience Act 2027, SAUTER Deutschland, Story - lifePR",
-        "source": "lifePR",
-        "publishedAt": "2026-12-01T07:30:00+00:00",
-        "summary": "Cybersicherheit: Cyber Resilience Act 2027, SAUTER Deutschland, Story lifePR",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXJUQ3FFamNFNzVRN2lLV0Zkd0c2QWZBTm03d2poeDJLTVF2MUtzdGVVc3hDXzhRWjNMTm5qT3BjS09lTkxrODlxdjB0Z0JxQTI3MzgzYWk5RU1mWVVINTkySU9tdzB0djI4MXoxVDRTVlYyWjN0QWJiS2lMQUVtU1UtaFpqSTdvaENmSjJpZnlmeFIxd0FRUVA4R1JTckVJQ0wzQnJRN0ctWGxvYjNaaGs2dw?oc=5",
-        "tags": [
-          "lifePR"
         ]
       },
       {
@@ -480,16 +491,6 @@
         "publishedAt": "2026-11-13T08:00:00+00:00",
         "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
-        "source": "Business Geomatics",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
         "tags": [
           "KI"
         ]
