@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:39:11.699434+00:00",
+  "generatedAt": "2026-12-05T18:34:15.071185+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -252,6 +252,16 @@
     ],
     "doors": [
       {
+        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
+        "source": "Dosya Haber",
+        "publishedAt": "2026-12-05T11:04:00+00:00",
+        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
+        "tags": [
+          "Dosya Haber"
+        ]
+      },
+      {
         "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-05T09:19:24+00:00",
@@ -259,6 +269,16 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTVVVG9NREFWUUtnSWN0aFA1T2wxRUZEY1JkUE1BMGozMWRSS1RhcGxRdHdrYXFWM3VITURIWjNxTF9IajB3YjJqRmFmWEZ1QjAtRFEtVWs0c1dLMEpNdUtDd2RaNnI3bUVCS2dLc2I5WnlySXdIdEJBUU5xZHE5bUlXMGUwOGdOcmFTZXJkbG0xaER3NzZCbkNtZEdDSWxhOF9qMDRrTndJSEFBdHNQaVNSQQ?oc=5",
         "tags": [
           "t3n"
+        ]
+      },
+      {
+        "title": "OpenAI und Apollo Research streiten über KI-Sicherheit - KarloBag.eu",
+        "source": "KarloBag.eu",
+        "publishedAt": "2026-12-05T08:27:21+00:00",
+        "summary": "OpenAI und Apollo Research streiten über KI-Sicherheit KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3FTWlRwd1lqOTNSejVuYm4yYUlJNWFnYlpNdVUxSmxPTUgxcnFxdldZTmtwa0xjVzFTdThJOHFqRlRIREFkTC1QQmZuZXUyRl9zWktWOFBqSm9jTDU5eURBQUVxaHZQdnpBNWpIMW5DcENUUDVVRU1WR2RCR09CajhIa0VPWDRaU2tKbVlKR3Y0ZjNhZDlVWWdqYVB5NXExUGVJZlg4QjQ2LW1oZ0JWanRaOHZiR0dmSlE?oc=5",
+        "tags": [
+          "Apollo"
         ]
       },
       {
@@ -342,31 +362,11 @@
         ]
       },
       {
-        "title": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-11-07T01:57:57+00:00",
-        "summary": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmRTVkRJTk5pejNPaDZUTy1fc0NRVVREUU90T0xFNGdaRFgwMUlidlF0ZGJZa0ZnQW56dmU2TlBiZTZJTGtWTW83c0duXzdtNzNXUkhIOVFTeW9LcGZZLXVPWFREZElzT1ZzNDk2SVQtUkd6VkQ2Sjhia2oxT3NwVzkxLU1uYUN0d3pXSXJzU01QWGdDQVlCRm5B?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
         "source": "Goldesel.de",
         "publishedAt": "2026-10-02T07:00:00+00:00",
         "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-09-14T07:00:00+00:00",
-        "summary": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtiaEJRZVFjUTZWaUxXUzJacG5YclVKV1FIWkVkeVNmLUlRRjdJQVNNMjNPLXVWNzBkdlJZNGVtM2FvNkNGRjNtc2czSG5IX0VqQ1B5am8wYTUwdTBrc1pkcVpLTzJfSmF2M3d0UU9XRGN5TkJOMm5ZaHc3U0ltSG1oZ3hPM2tSOHRJWTVtVG5WXzZ5aUw4cE83LTE4bzJHbzA1MnpTRFo4UEtJdjVrOTdtUnV4SldBWThJNjFUWm8xMzM4UE9CdkhIS08zUTk0X3c?oc=5",
         "tags": [
           "Apollo"
         ]
