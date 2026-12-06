@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:43:09.151256+00:00",
+  "generatedAt": "2026-12-06T08:27:34.077297+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -65,6 +65,16 @@
         ]
       },
       {
+        "title": "Fernzugriff auf Brandmeldeanlagen: Wie sicher ist er? - drweb.de",
+        "source": "drweb.de",
+        "publishedAt": "2026-07-29T07:00:00+00:00",
+        "summary": "Fernzugriff auf Brandmeldeanlagen: Wie sicher ist er? drweb.de",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0c3aFpjUzFUamFnZjE5QUl0ZWdkVE85RnM3U081bHgxMk1CSGhFM0dUbHZ3d3E5SWNIQzRXUFh3Q0J1a0M2aUpMajdhbzNMTFZCYkRqX2lmRHN3WGdRWFhRNmtmZE9JQ3RXQjdUWGZ4WjZpSlFmY1JpZnNCX3RYbw?oc=5",
+        "tags": [
+          "drweb.de"
+        ]
+      },
+      {
         "title": "Sicher wohnen: tink rabattiert Eufy & Bosch - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-07-29T07:00:00+00:00",
@@ -112,17 +122,6 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRjFMV3laRUJPMmIyVlpmOWctZDJrc2tYS2xhTDNFeFJQTWlpRTNtUVZJTjZEYk8zNUMwazJrbmVrOHNHOUluM2xac2xKSEVlWU0zZFczbUhTcWVhTmVaNmszTFdyMGNTZUlRNkhNQTFNNjgzVVE?oc=5",
         "tags": [
           "elektro.net"
-        ]
-      },
-      {
-        "title": "Das BovenIJ-Krankenhaus entscheidet sich für ein intelligentes Brandschutzsystem - Siemens",
-        "source": "Siemens",
-        "publishedAt": "2026-05-05T12:32:58+00:00",
-        "summary": "Das BovenIJ-Krankenhaus entscheidet sich für ein intelligentes Brandschutzsystem Siemens",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzByTllhTjM5MElFWFJPSHdaaVJHZ21aZktUS2EzVDUxN3Q5ZFpvUUQtbGlPMmVMMnA1emUydDBCLUtlTnFiNzM1bG41TGZCX1VtaVhVZmVTN21LSTlhRzVWWGkwaUlNN2R3Wmp1c1h2UjJid1FaNlAweUZ6Nk5GbDRXc2taSEczU3c3RnozWllRcHlwanFaMkhzRDNKZjB3UkhWZ2oyQUQ?oc=5",
-        "tags": [
-          "Siemens",
-          "Brandschutz"
         ]
       }
     ],
@@ -363,11 +362,11 @@
         ]
       },
       {
-        "title": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-11-07T01:57:57+00:00",
-        "summary": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmRTVkRJTk5pejNPaDZUTy1fc0NRVVREUU90T0xFNGdaRFgwMUlidlF0ZGJZa0ZnQW56dmU2TlBiZTZJTGtWTW83c0duXzdtNzNXUkhIOVFTeW9LcGZZLXVPWFREZElzT1ZzNDk2SVQtUkd6VkQ2Sjhia2oxT3NwVzkxLU1uYUN0d3pXSXJzU01QWGdDQVlCRm5B?oc=5",
+        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-10-02T07:00:00+00:00",
+        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
         "tags": [
           "Apollo"
         ]
