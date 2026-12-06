@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:34:15.071185+00:00",
+  "generatedAt": "2026-12-06T00:43:09.151256+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -65,16 +65,6 @@
         ]
       },
       {
-        "title": "Fernzugriff auf Brandmeldeanlagen: Wie sicher ist er? - drweb.de",
-        "source": "drweb.de",
-        "publishedAt": "2026-07-29T07:00:00+00:00",
-        "summary": "Fernzugriff auf Brandmeldeanlagen: Wie sicher ist er? drweb.de",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0c3aFpjUzFUamFnZjE5QUl0ZWdkVE85RnM3U081bHgxMk1CSGhFM0dUbHZ3d3E5SWNIQzRXUFh3Q0J1a0M2aUpMajdhbzNMTFZCYkRqX2lmRHN3WGdRWFhRNmtmZE9JQ3RXQjdUWGZ4WjZpSlFmY1JpZnNCX3RYbw?oc=5",
-        "tags": [
-          "drweb.de"
-        ]
-      },
-      {
         "title": "Sicher wohnen: tink rabattiert Eufy & Bosch - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-07-29T07:00:00+00:00",
@@ -122,6 +112,17 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRjFMV3laRUJPMmIyVlpmOWctZDJrc2tYS2xhTDNFeFJQTWlpRTNtUVZJTjZEYk8zNUMwazJrbmVrOHNHOUluM2xac2xKSEVlWU0zZFczbUhTcWVhTmVaNmszTFdyMGNTZUlRNkhNQTFNNjgzVVE?oc=5",
         "tags": [
           "elektro.net"
+        ]
+      },
+      {
+        "title": "Das BovenIJ-Krankenhaus entscheidet sich für ein intelligentes Brandschutzsystem - Siemens",
+        "source": "Siemens",
+        "publishedAt": "2026-05-05T12:32:58+00:00",
+        "summary": "Das BovenIJ-Krankenhaus entscheidet sich für ein intelligentes Brandschutzsystem Siemens",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzByTllhTjM5MElFWFJPSHdaaVJHZ21aZktUS2EzVDUxN3Q5ZFpvUUQtbGlPMmVMMnA1emUydDBCLUtlTnFiNzM1bG41TGZCX1VtaVhVZmVTN21LSTlhRzVWWGkwaUlNN2R3Wmp1c1h2UjJid1FaNlAweUZ6Nk5GbDRXc2taSEczU3c3RnozWllRcHlwanFaMkhzRDNKZjB3UkhWZ2oyQUQ?oc=5",
+        "tags": [
+          "Siemens",
+          "Brandschutz"
         ]
       }
     ],
@@ -362,28 +363,17 @@
         ]
       },
       {
-        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-10-02T07:00:00+00:00",
-        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
+        "title": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital - it boltwise",
+        "source": "it boltwise",
+        "publishedAt": "2026-11-07T01:57:57+00:00",
+        "summary": "vVardis plant US-IPO mit 228,6 Mio. Dollar – Apollo bringt Kapital it boltwise",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmRTVkRJTk5pejNPaDZUTy1fc0NRVVREUU90T0xFNGdaRFgwMUlidlF0ZGJZa0ZnQW56dmU2TlBiZTZJTGtWTW83c0duXzdtNzNXUkhIOVFTeW9LcGZZLXVPWFREZElzT1ZzNDk2SVQtUkd6VkQ2Sjhia2oxT3NwVzkxLU1uYUN0d3pXSXJzU01QWGdDQVlCRm5B?oc=5",
         "tags": [
           "Apollo"
         ]
       }
     ],
     "trends": [
-      {
-        "title": "formicon: Stärkt Nachhaltigkeits- und ESG-Kompetenz mit Kraft.Raum - Gabot.de",
-        "source": "Gabot.de",
-        "publishedAt": "2026-12-04T16:07:11+00:00",
-        "summary": "formicon: Stärkt Nachhaltigkeits- und ESG-Kompetenz mit Kraft.Raum Gabot.de",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWEo2bUctX2NRT3ppNnB1V2V2V2M0OWZibVFnVFBtQ3VmeTdTVW54cEc1VG84TDJoQk9JNjA1bmQ2OEpBWjFFNERGdlFnaDNuREVFS195OV82d2ZoZnQyNnhxYy0xamY3TzNuMDdZOTh1SUlUUkxQZTZuaER6em5ZLWNfcS1HeGM5c1FzdEhzN1ZTMjdac0FRTlc5RHF0ZjFIeW9xb0RkN2c?oc=5",
-        "tags": [
-          "ESG",
-          "Nachhaltigkeit"
-        ]
-      },
       {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
@@ -392,6 +382,16 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
         "tags": [
           "Nachhaltigkeit"
+        ]
+      },
+      {
+        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-12-02T18:58:02+00:00",
+        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
+        "tags": [
+          "AI"
         ]
       },
       {
@@ -405,6 +405,16 @@
         ]
       },
       {
+        "title": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling - Computer&Automation",
+        "source": "Computer&Automation",
+        "publishedAt": "2026-11-25T08:00:00+00:00",
+        "summary": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling Computer&Automation",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkdCRlRENGtTdmtoeElnU3dMX2ZaVWVxclF1LXJhV05NZWdsTTVfdUxNWkZOTGRJUHp0cmZXdlhuQ1VuazZ5YlB2bG1aNjBYVVNlandMZGlaQW9qYVlGa2R3RE1jYVFKUEhlb0I1S0pNcHNSQll4TnB6bVJ0THBlWUx2TFM5dElTREtIMVdQdkgwWkZUeEhsS3ZvWlJNRnJ6NlpWMGdZbWdqTHduNWlXU3hxRHczQ05rb0NHbmM4aFk0YXc?oc=5",
+        "tags": [
+          "Retrofit"
+        ]
+      },
+      {
         "title": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau - Blick",
         "source": "Blick",
         "publishedAt": "2026-11-25T08:00:00+00:00",
@@ -412,16 +422,6 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmNTSHlONXpJcWR1UTZONGpmUGNfcDlKZ3VVckZRbE5VbGVmMjZLdTF0OUpWb0x3N3N3Z3A5THNaT1p4TkFyXzhYUEJLT3JkRzVMQW9FeVRUYlAwdmtrWWFnYkFIQ2VodlRJQ3lZdm0wbjRyalhHMUVQNzJnYTI4RFBpbjlya1VvSjkwdHo0RkloclpCUFk2U0tKT0JBNHFmdlp2bEhhbw?oc=5",
         "tags": [
           "Blick"
-        ]
-      },
-      {
-        "title": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling - Computer&Automation",
-        "source": "Computer&Automation",
-        "publishedAt": "2026-11-25T04:20:00+00:00",
-        "summary": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling Computer&Automation",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkdCRlRENGtTdmtoeElnU3dMX2ZaVWVxclF1LXJhV05NZWdsTTVfdUxNWkZOTGRJUHp0cmZXdlhuQ1VuazZ5YlB2bG1aNjBYVVNlandMZGlaQW9qYVlGa2R3RE1jYVFKUEhlb0I1S0pNcHNSQll4TnB6bVJ0THBlWUx2TFM5dElTREtIMVdQdkgwWkZUeEhsS3ZvWlJNRnJ6NlpWMGdZbWdqTHduNWlXU3hxRHczQ05rb0NHbmM4aFk0YXc?oc=5",
-        "tags": [
-          "Retrofit"
         ]
       },
       {
