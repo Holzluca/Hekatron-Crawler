@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:27:34.077297+00:00",
+  "generatedAt": "2026-12-06T17:22:43.282070+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -242,7 +242,7 @@
       {
         "title": "Black Friday: Die besten Smart-Home-Angebote - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-11-27T08:20:00+00:00",
+        "publishedAt": "2026-11-27T08:00:00+00:00",
         "summary": "Black Friday: Die besten Smart-Home-Angebote Teltarif",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0VfVVpJejREZllJZXc4Wnd1Z2d6N2FpaTluM0pLSURnVjZyNWcwNHQwV3V3Ujd1dGhYanVzakhQOGlWXzBEZFA1dGxCaU5HNDBrVlMwQ2UtRjdlYkUzMkZybG1vcmtfNXk2MG9yZlktRGxudG9UY2RGbGhkWWh3OG9QYWFyQjlpaFhB?oc=5",
         "tags": [
@@ -287,6 +287,16 @@
         "publishedAt": "2026-12-04T22:25:14+00:00",
         "summary": "OpenAI und Apollo Research: Streit um KI-Sicherheit KarloBag.eu",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWNMbWFnUDNMVVdDT2ZRZGZvamZIaHJnTXBNOWd6U25vM0l1RzNPUmVBWVE2TDRadTFRbXhvU1Z6aUlQZ0tZRjlBbHFMOTVTdW5hZjVqTmRfTFhUNWFpZjBzM2E0SUstWWk1V0pkaUQ3R01scWJWZ2c1T1FoNXdzYnVaY1A1ZFBYcmFIVXhBRHVnVTRZQWE5WG9FVTM0d2F2OVpCc2ZfTDFGUmNQejYzd1NfOGIxZ3V2cmc?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "OpenAI bremst Apollo: Pilot-Zugriff reicht Forschern für unabhängige Tests nicht - it boltwise",
+        "source": "it boltwise",
+        "publishedAt": "2026-12-04T21:52:53+00:00",
+        "summary": "OpenAI bremst Apollo: Pilot-Zugriff reicht Forschern für unabhängige Tests nicht it boltwise",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEwwY2dJd2lBZWNfTGdLVjVhSjI5QjRTWF9Nbi10STZCUFh4UmdDYTN2STh1VjhoRjlIVElSWEtRS1BsZlBjeHVfQnY2enh0NTI4cG5VbzNiWFg4NE1VX0xWaDg2WXo2OGtCRW9maFBSYVRxLWVrbnRhNW5kMXd4X2U0cl9RSkNWb1ZPaS0tVWlBMzJCeDl3T1dKM0VzVDNGYVNEaEhFX1diUmxwSG5KNzBnQQ?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -360,16 +370,6 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-10-02T07:00:00+00:00",
-        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
@@ -401,6 +401,16 @@
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Cybersicherheit: Cyber Resilience Act 2027 - Deutscher Presseindex",
+        "source": "Deutscher Presseindex",
+        "publishedAt": "2026-12-01T07:30:00+00:00",
+        "summary": "Cybersicherheit: Cyber Resilience Act 2027 Deutscher Presseindex",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
+        "tags": [
+          "Deutscher Presseindex"
         ]
       },
       {
@@ -482,16 +492,6 @@
         "tags": [
           "Retrofit",
           "Cybersecurity"
-        ]
-      },
-      {
-        "title": "qapture startet KI-Agent qentin für Gebäude - Trending Topics",
-        "source": "Trending Topics",
-        "publishedAt": "2026-11-13T08:00:00+00:00",
-        "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
-        "tags": [
-          "KI"
         ]
       }
     ]
