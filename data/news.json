@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:43:54.221323+00:00",
+  "generatedAt": "2026-12-07T18:08:52.498034+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -168,17 +168,6 @@
         ]
       },
       {
-        "title": "Bosch Smart Home Controller | Update bringt Verbindung am Speedport zurück - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-11-30T18:05:00+00:00",
-        "summary": "Bosch Smart Home Controller | Update bringt Verbindung am Speedport zurück SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUtSSVpoMS1QLUYxc0pRM3hpU0JNVl9PN00yU1FYLTI0M25aakFncFF2VTRvNUh1ZnNOMTJUMHc1WDd5QXJKRmt2RER0a2o5bmRjWFROX0JZeEtzTmdqSEU2T1J1U1NQVVdrNXRBdEVPaU02Z0I2Y2V2TFdaZVc3TFVZN2hkZw?oc=5",
-        "tags": [
-          "Bosch",
-          "Smart Home"
-        ]
-      },
-      {
         "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
         "source": "n-tv.de",
         "publishedAt": "2026-11-30T08:00:00+00:00",
@@ -189,16 +178,6 @@
         ]
       },
       {
-        "title": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-11-29T13:10:00+00:00",
-        "summary": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkVDZVVxUEhCbnIyVlNaQ0RjZmhsOEZWazZvbGtCSUVFQVpKUnVpUHB5UmZIa3c2bmFjb1hiMGlTT3d4XzFhQzRSV19fRmpKcjY4VHR4bXBmOFdIMkx1SVg1NXp2eXVRSXNmdks3NTRmS0FGTnhERjV4Z1REN0JmVC1uQQ?oc=5",
-        "tags": [
-          "Teltarif"
-        ]
-      },
-      {
         "title": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-11-29T09:00:00+00:00",
@@ -206,6 +185,16 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwODNtUGU5b0RCeHBFa1dDZ09uOTZyRUIyMUNLbmNZZjBnWFV3bTRlSWtGYnFDZTJfNUU3NTBGN0J5TG9EOFI1Nk5yd1Y2OG9zdXVjN3lyVDNfMWtrcjZPZl9rQXNnRExQSmdMSUVXaGhDT2pPS1JMVmpkbWNFbndfM3dueFpwXzdaZkNuS0hpYkRYakxhOEtR?oc=5",
         "tags": [
           "Bosch"
+        ]
+      },
+      {
+        "title": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-11-29T08:00:00+00:00",
+        "summary": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkVDZVVxUEhCbnIyVlNaQ0RjZmhsOEZWazZvbGtCSUVFQVpKUnVpUHB5UmZIa3c2bmFjb1hiMGlTT3d4XzFhQzRSV19fRmpKcjY4VHR4bXBmOFdIMkx1SVg1NXp2eXVRSXNmdks3NTRmS0FGTnhERjV4Z1REN0JmVC1uQQ?oc=5",
+        "tags": [
+          "Teltarif"
         ]
       },
       {
@@ -247,6 +236,16 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0VfVVpJejREZllJZXc4Wnd1Z2d6N2FpaTluM0pLSURnVjZyNWcwNHQwV3V3Ujd1dGhYanVzakhQOGlWXzBEZFA1dGxCaU5HNDBrVlMwQ2UtRjdlYkUzMkZybG1vcmtfNXk2MG9yZlktRGxudG9UY2RGbGhkWWh3OG9QYWFyQjlpaFhB?oc=5",
         "tags": [
           "Teltarif"
+        ]
+      },
+      {
+        "title": "Black Friday 2026: Smart-Home-Deals mit Hue, Echo & Co. - HouseControllers",
+        "source": "HouseControllers",
+        "publishedAt": "2026-11-27T08:00:00+00:00",
+        "summary": "Black Friday 2026: Smart-Home-Deals mit Hue, Echo & Co. HouseControllers",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vMzZwT2J3TEdlanpSQ0VrT3dtaFczTEJmTVFLQXdEbmpaZHZoVDFsWjRlVUl6SEo2RWFHdUtlWk9CdUdZZU03SlpHUHlEU1o0MUJObzdJRzZKcW91SG03M0RBWjlZckU2QzhxYjFxZw?oc=5",
+        "tags": [
+          "HouseControllers"
         ]
       }
     ],
@@ -374,6 +373,16 @@
     ],
     "trends": [
       {
+        "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
+        "source": "t3n",
+        "publishedAt": "2026-12-07T12:30:22+00:00",
+        "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:26:13+00:00",
@@ -481,17 +490,6 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Cybersecurity, Maschinenverordnung 2027 und Retrofit - Deutscher Presseindex",
-        "source": "Deutscher Presseindex",
-        "publishedAt": "2026-11-18T13:24:00+00:00",
-        "summary": "Cybersecurity, Maschinenverordnung 2027 und Retrofit Deutscher Presseindex",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHowWm5DelVFaE5hSk5UblkxdVQ1RmR2QVpHenZidHlXTkFWenR4SDM3ajlKVUVCcmRkRVUxWDNoQnFBX2NRZl8wckNvSmplanBFeDNvaWdURzRtcW5kRHVJLWU4TWVSSF9TY2RrOGlFZTJtZW9mODZnT3VDRlU2cTV5bHpsUDlubEhnSUZ5NmFReml4MGhpOVI2RjBINmVQ?oc=5",
-        "tags": [
-          "Retrofit",
-          "Cybersecurity"
         ]
       }
     ]
