@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:30:15.413637+00:00",
+  "generatedAt": "2026-12-07T05:43:54.221323+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -179,16 +179,6 @@
         ]
       },
       {
-        "title": "Amazon Black Friday Woche: Anker SOLIX 4 Pro, X-Sense Rauchmelder, WISO Steuer 2027 und mehr - Macerkopf",
-        "source": "Macerkopf",
-        "publishedAt": "2026-11-30T09:22:22+00:00",
-        "summary": "Amazon Black Friday Woche: Anker SOLIX 4 Pro, X-Sense Rauchmelder, WISO Steuer 2027 und mehr Macerkopf",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oOWhuNWc0NEN1X3kyR2ZCUndMR0NiTlAxUVpNWXJobVBXQ3hoQ21GaTRUb0REUzFfSmJueWp0SjNRRl9rQU50YzZHTnFnMEg4UmhPUy1LOGhqUzRla1QxLUdhZ3pPX18ybW5tWGpkVVRQZmNiX1l3VnZ3?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
-      },
-      {
         "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
         "source": "n-tv.de",
         "publishedAt": "2026-11-30T08:00:00+00:00",
@@ -221,7 +211,7 @@
       {
         "title": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt - HouseControllers",
         "source": "HouseControllers",
-        "publishedAt": "2026-11-28T16:14:40+00:00",
+        "publishedAt": "2026-11-28T08:00:00+00:00",
         "summary": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt HouseControllers",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcUxHaE9fQ3lZUVZuMnYtTkZ5VGt2VndyVXRockUzckJjUW4xNkdkbllUbEVYMmpBbnRwU3R4Vy1lMkxqMEE3Q0kteklLa3FoMlNRNzR3UkFaNnNTVVA3RG92SmN5MThyR1FuQ2hiMzZfY1FBTXEw?oc=5",
         "tags": [
@@ -237,6 +227,16 @@
         "tags": [
           "Ei",
           "Bosch"
+        ]
+      },
+      {
+        "title": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro - FAZ",
+        "source": "FAZ",
+        "publishedAt": "2026-11-27T08:00:00+00:00",
+        "summary": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro FAZ",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW45S0xVRENuT3FfWFpzcTlwczBPVzNiMUlERENsdVJiMnFaZ2dRWlNtR3BhanFqQ25vMTVZZTVhNGFETGFpZ0JjNEdnWDM0bHZ2QmF4STRJNTJkcktCTl9yRTBfLWUtdlBteVpQeDYybHpHbV92U2p4OUVXZ3lWQXdvWVhZc1diVmI4REUydU4yVXJLSzZSYVhHSk9DaUp5N1NmMQ?oc=5",
+        "tags": [
+          "X-Sense"
         ]
       },
       {
@@ -277,26 +277,6 @@
         "publishedAt": "2026-12-05T08:27:21+00:00",
         "summary": "OpenAI und Apollo Research streiten über KI-Sicherheit KarloBag.eu",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3FTWlRwd1lqOTNSejVuYm4yYUlJNWFnYlpNdVUxSmxPTUgxcnFxdldZTmtwa0xjVzFTdThJOHFqRlRIREFkTC1QQmZuZXUyRl9zWktWOFBqSm9jTDU5eURBQUVxaHZQdnpBNWpIMW5DcENUUDVVRU1WR2RCR09CajhIa0VPWDRaU2tKbVlKR3Y0ZjNhZDlVWWdqYVB5NXExUGVJZlg4QjQ2LW1oZ0JWanRaOHZiR0dmSlE?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "OpenAI und Apollo Research: Streit um KI-Sicherheit - KarloBag.eu",
-        "source": "KarloBag.eu",
-        "publishedAt": "2026-12-04T22:25:14+00:00",
-        "summary": "OpenAI und Apollo Research: Streit um KI-Sicherheit KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWNMbWFnUDNMVVdDT2ZRZGZvamZIaHJnTXBNOWd6U25vM0l1RzNPUmVBWVE2TDRadTFRbXhvU1Z6aUlQZ0tZRjlBbHFMOTVTdW5hZjVqTmRfTFhUNWFpZjBzM2E0SUstWWk1V0pkaUQ3R01scWJWZ2c1T1FoNXdzYnVaY1A1ZFBYcmFIVXhBRHVnVTRZQWE5WG9FVTM0d2F2OVpCc2ZfTDFGUmNQejYzd1NfOGIxZ3V2cmc?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "OpenAI bremst Apollo: Pilot-Zugriff reicht Forschern für unabhängige Tests nicht - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-12-04T21:52:53+00:00",
-        "summary": "OpenAI bremst Apollo: Pilot-Zugriff reicht Forschern für unabhängige Tests nicht it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEwwY2dJd2lBZWNfTGdLVjVhSjI5QjRTWF9Nbi10STZCUFh4UmdDYTN2STh1VjhoRjlIVElSWEtRS1BsZlBjeHVfQnY2enh0NTI4cG5VbzNiWFg4NE1VX0xWaDg2WXo2OGtCRW9maFBSYVRxLWVrbnRhNW5kMXd4X2U0cl9RSkNWb1ZPaS0tVWlBMzJCeDl3T1dKM0VzVDNGYVNEaEhFX1diUmxwSG5KNzBnQQ?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -367,6 +347,26 @@
         "publishedAt": "2026-11-10T08:00:00+00:00",
         "summary": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World e-fundresearch.com",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZDaG5IT3czNmZxMWF3czAtUmxLcjBVOHVBT0VMckw3TXEtbDJaLWhpZjhSb3E1ZFRqcjNpdHhhRG1aUVBQYy1NR0NIUG5qT2s1RnNMeGxsWHBBYWNySXpoRnNZZ3hXODNNZVA3TUNhbFByMzVwM21BOThzWDBZTlN6Yjl4RC02eHpPQldvM1BDTmsxZHY4VEVsZDVPNGRCNlFCZ2M1enVrbW1fU3FKc0tRX3R1MWU5TEVYTkdYdEFOWWc4MGdVUlhVQkUtTWF6WjVGUEtUTzJzdEg3OU44QXZ1ZlB2MkhI?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-10-02T07:00:00+00:00",
+        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-09-14T07:00:00+00:00",
+        "summary": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtiaEJRZVFjUTZWaUxXUzJacG5YclVKV1FIWkVkeVNmLUlRRjdJQVNNMjNPLXVWNzBkdlJZNGVtM2FvNkNGRjNtc2czSG5IX0VqQ1B5am8wYTUwdTBrc1pkcVpLTzJfSmF2M3d0UU9XRGN5TkJOMm5ZaHc3U0ltSG1oZ3hPM2tSOHRJWTVtVG5WXzZ5aUw4cE83LTE4bzJHbzA1MnpTRFo4UEtJdjVrOTdtUnV4SldBWThJNjFUWm8xMzM4UE9CdkhIS08zUTk0X3c?oc=5",
         "tags": [
           "Apollo"
         ]
