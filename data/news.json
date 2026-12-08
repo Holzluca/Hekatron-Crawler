@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:10:19.673878+00:00",
+  "generatedAt": "2026-12-08T18:54:05.385989+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -85,6 +85,16 @@
         ]
       },
       {
+        "title": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel - ingenieur.de",
+        "source": "ingenieur.de",
+        "publishedAt": "2026-07-28T07:00:00+00:00",
+        "summary": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel ingenieur.de",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2s2clVhdjVtTzZ3Q1VFQUZiNkFySWhJS2dTZW10V3VwNmJZUGxaWFdLOXRMRmpzTnpzMmdjellENXlXXy1zZEY5eU93Zk13Z2x2YWh4X3l1cTVVZ3VPZ0pybWJKQjczQTJiLTN4QlJCNXZvUjZjb0ZyZkhvM0FRLUZpYmVhOWw5dXJhWHd5NF9QN2I3bmFmQXZhengzOE5fczQxSVhGMGZjYjJJc0c4Q0NoMkptQjJzcjFMR1VQQTJfeGdBY1FqZ1lVbDBSVHlkcFpaNW55YmQxUWlCZEhv?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
         "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
         "source": "Baulinks",
         "publishedAt": "2026-07-13T07:00:00+00:00",
@@ -113,23 +123,13 @@
         "tags": [
           "Siemens"
         ]
-      },
-      {
-        "title": "Brandmelder mit Cloud-Anbindung - elektro.net",
-        "source": "elektro.net",
-        "publishedAt": "2026-05-22T07:00:00+00:00",
-        "summary": "Brandmelder mit Cloud-Anbindung elektro.net",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRjFMV3laRUJPMmIyVlpmOWctZDJrc2tYS2xhTDNFeFJQTWlpRTNtUVZJTjZEYk8zNUMwazJrbmVrOHNHOUluM2xac2xKSEVlWU0zZFczbUhTcWVhTmVaNmszTFdyMGNTZUlRNkhNQTFNNjgzVVE?oc=5",
-        "tags": [
-          "elektro.net"
-        ]
       }
     ],
     "pfs": [
       {
         "title": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-08T02:42:09+00:00",
+        "publishedAt": "2026-12-08T16:11:08+00:00",
         "summary": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte Teltarif",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVTF6MmVtQ29rVkZ6LXhxczFTb2ZOZWRXR3JuYlNjallhQ2MtQldtcWh2Mnk1a2dWa1lscThHZUI4Y0UwRmlnNUJHOEJ5WFByS3JmMXhQMFR4SXdJRnQ2U0JuUWFDV2hzaEttbjNOVi1lWm1zRzhBRWhacFdhYVU?oc=5",
         "tags": [
@@ -188,6 +188,16 @@
         ]
       },
       {
+        "title": "Test: Das beste smarte Thermostat - FAZ",
+        "source": "FAZ",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
+        "summary": "Test: Das beste smarte Thermostat FAZ",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrdXA2bGI4am80T1hnOWVOcmwxUHFIVE9pT1ltWjJtb1JiOWpGXzZhX0JZVkNKblFmZkJyemhrX2F5ZEFjVEFaUjV0ekFTaVByTzFaLU90MDl2RmtvNjhTOEZSeWh4ZlcyYlNMNlp6NEZEblE?oc=5",
+        "tags": [
+          "FAZ"
+        ]
+      },
+      {
         "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
         "source": "n-tv.de",
         "publishedAt": "2026-11-30T08:00:00+00:00",
@@ -237,19 +247,19 @@
           "Ei",
           "Bosch"
         ]
-      },
-      {
-        "title": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro - FAZ",
-        "source": "FAZ",
-        "publishedAt": "2026-11-27T08:00:00+00:00",
-        "summary": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro FAZ",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW45S0xVRENuT3FfWFpzcTlwczBPVzNiMUlERENsdVJiMnFaZ2dRWlNtR3BhanFqQ25vMTVZZTVhNGFETGFpZ0JjNEdnWDM0bHZ2QmF4STRJNTJkcktCTl9yRTBfLWUtdlBteVpQeDYybHpHbV92U2p4OUVXZ3lWQXdvWVhZc1diVmI4REUydU4yVXJLSzZSYVhHSk9DaUp5N1NmMQ?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
       }
     ],
     "doors": [
+      {
+        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
+        "source": "Dosya Haber",
+        "publishedAt": "2026-12-05T11:04:00+00:00",
+        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
+        "tags": [
+          "Dosya Haber"
+        ]
+      },
       {
         "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
         "source": "t3n",
@@ -266,16 +276,6 @@
         "publishedAt": "2026-12-05T08:27:21+00:00",
         "summary": "OpenAI und Apollo Research streiten über KI-Sicherheit KarloBag.eu",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3FTWlRwd1lqOTNSejVuYm4yYUlJNWFnYlpNdVUxSmxPTUgxcnFxdldZTmtwa0xjVzFTdThJOHFqRlRIREFkTC1QQmZuZXUyRl9zWktWOFBqSm9jTDU5eURBQUVxaHZQdnpBNWpIMW5DcENUUDVVRU1WR2RCR09CajhIa0VPWDRaU2tKbVlKR3Y0ZjNhZDlVWWdqYVB5NXExUGVJZlg4QjQ2LW1oZ0JWanRaOHZiR0dmSlE?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "OpenAI bremst Apollo: Pilot-Zugriff reicht Forschern für unabhängige Tests nicht - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-12-04T21:52:53+00:00",
-        "summary": "OpenAI bremst Apollo: Pilot-Zugriff reicht Forschern für unabhängige Tests nicht it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEwwY2dJd2lBZWNfTGdLVjVhSjI5QjRTWF9Nbi10STZCUFh4UmdDYTN2STh1VjhoRjlIVElSWEtRS1BsZlBjeHVfQnY2enh0NTI4cG5VbzNiWFg4NE1VX0xWaDg2WXo2OGtCRW9maFBSYVRxLWVrbnRhNW5kMXd4X2U0cl9RSkNWb1ZPaS0tVWlBMzJCeDl3T1dKM0VzVDNGYVNEaEhFX1diUmxwSG5KNzBnQQ?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -373,6 +373,26 @@
     ],
     "trends": [
       {
+        "title": "Die NATO ist besorgt, dass KI militärische Sicherheitssysteme bedroht. - Vietnam.vn",
+        "source": "Vietnam.vn",
+        "publishedAt": "2026-12-08T09:22:20+00:00",
+        "summary": "Die NATO ist besorgt, dass KI militärische Sicherheitssysteme bedroht. Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hbF84NWUyWGZmSU44dUUyeVkwazQ4ak80NWNTVS1jdHEwSVpvdm11eThQb2p5eEZHVDZiMmotbTVSV1c2clAzclJGUGFlZF91Rl9hLWJidngySXFRVzlJOXRMZlk4NUdkZUJvMktnN3hKbUQ2dG1ySlpzUXZ1Zw?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
+        "source": "Vogel Communications Group",
+        "publishedAt": "2026-12-08T06:00:00+00:00",
+        "summary": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" Vogel Communications Group",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTI0SnlOeERHYXVKOHZOS3BQUy1rQ3pUWWNLYms1NDBCazhqRmtvT1VoMjhzU1ZCZmszNEg4TmxkM01aMnVjOENuODJtR3dTVmVDa3A1TzBEUEdUWFp6aEdyM21TWVBGaTkwTldKQlp0U0d6UnZDeU9VU3ZDQVdyTC1xd0hiODVMUXdRUjZqODhMczZHcXhCN2ItYmgzSEQ0TTRIS2JTX0VuQlluMEMwUVFvN2JJcmNFUGZEUW5XLWJNMnRkdzhfclZB?oc=5",
+        "tags": [
+          "Vogel Communications Group"
+        ]
+      },
+      {
         "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-07T12:30:22+00:00",
@@ -403,11 +423,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T12:43:17+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
@@ -453,16 +473,6 @@
         ]
       },
       {
-        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-11-20T18:35:14+00:00",
-        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
-        "tags": [
-          "Siemens Press"
-        ]
-      },
-      {
         "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
         "source": "a3BAU",
         "publishedAt": "2026-11-20T13:43:08+00:00",
@@ -473,23 +483,13 @@
         ]
       },
       {
-        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
-        "source": "Wirtschaftszeit",
+        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
+        "source": "Siemens Press",
         "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
-          "Wirtschaftszeit"
-        ]
-      },
-      {
-        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
-        "source": "a3BAU",
-        "publishedAt": "2026-11-19T08:00:00+00:00",
-        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
-        "tags": [
-          "KI"
+          "Siemens Press"
         ]
       }
     ]
