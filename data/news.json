@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:54:05.385989+00:00",
+  "generatedAt": "2026-12-09T03:58:30.912252+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -137,10 +137,10 @@
         ]
       },
       {
-        "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro steuert die Hausgeräte jetzt lokal - SmarthomeAssistent",
+        "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-07T20:16:23+00:00",
-        "summary": "Bosch, Siemens und Neff ohne Cloud | Homey Pro steuert die Hausgeräte jetzt lokal SmarthomeAssistent",
+        "summary": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal SmarthomeAssistent",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXZmcWFiQVNPWHJFbmlLNmotajN3NkVZZl9CR3JWbXk5RGtibVFMN294Smh3Mml5bWtoM1ZBVF9GMUZfejhvdHp3cWJsQnBSYmF6bUZQWGhucC14WXAzZGlHSFVGVmtFd3RiUWgzS21ldm1nOHpJZnJqQUpybW90R1BSak0?oc=5",
         "tags": [
           "Bosch"
@@ -373,16 +373,6 @@
     ],
     "trends": [
       {
-        "title": "Die NATO ist besorgt, dass KI militärische Sicherheitssysteme bedroht. - Vietnam.vn",
-        "source": "Vietnam.vn",
-        "publishedAt": "2026-12-08T09:22:20+00:00",
-        "summary": "Die NATO ist besorgt, dass KI militärische Sicherheitssysteme bedroht. Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hbF84NWUyWGZmSU44dUUyeVkwazQ4ak80NWNTVS1jdHEwSVpvdm11eThQb2p5eEZHVDZiMmotbTVSV1c2clAzclJGUGFlZF91Rl9hLWJidngySXFRVzlJOXRMZlk4NUdkZUJvMktnN3hKbUQ2dG1ySlpzUXZ1Zw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
         "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
         "source": "Vogel Communications Group",
         "publishedAt": "2026-12-08T06:00:00+00:00",
@@ -393,16 +383,6 @@
         ]
       },
       {
-        "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
-        "source": "t3n",
-        "publishedAt": "2026-12-07T12:30:22+00:00",
-        "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:26:13+00:00",
@@ -410,26 +390,6 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
         "tags": [
           "Nachhaltigkeit"
-        ]
-      },
-      {
-        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-12-02T18:58:02+00:00",
-        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
-        "tags": [
-          "AI"
-        ]
-      },
-      {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
-        "source": "MOZ.de",
-        "publishedAt": "2026-12-01T12:43:17+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
-        "tags": [
-          "KI"
         ]
       },
       {
@@ -453,26 +413,6 @@
         ]
       },
       {
-        "title": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau - Blick",
-        "source": "Blick",
-        "publishedAt": "2026-11-25T08:00:00+00:00",
-        "summary": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau Blick",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmNTSHlONXpJcWR1UTZONGpmUGNfcDlKZ3VVckZRbE5VbGVmMjZLdTF0OUpWb0x3N3N3Z3A5THNaT1p4TkFyXzhYUEJLT3JkRzVMQW9FeVRUYlAwdmtrWWFnYkFIQ2VodlRJQ3lZdm0wbjRyalhHMUVQNzJnYTI4RFBpbjlya1VvSjkwdHo0RkloclpCUFk2U0tKT0JBNHFmdlp2bEhhbw?oc=5",
-        "tags": [
-          "Blick"
-        ]
-      },
-      {
-        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
-        "source": "LTO.de",
-        "publishedAt": "2026-11-23T08:00:00+00:00",
-        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate LTO.de",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
         "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
         "source": "a3BAU",
         "publishedAt": "2026-11-20T13:43:08+00:00",
@@ -490,6 +430,68 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
           "Siemens Press"
+        ]
+      },
+      {
+        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
+        "source": "Wirtschaftszeit",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "tags": [
+          "Wirtschaftszeit"
+        ]
+      },
+      {
+        "title": "Cybersecurity, Maschinenverordnung 2027 und Retrofit - Deutscher Presseindex",
+        "source": "Deutscher Presseindex",
+        "publishedAt": "2026-11-18T13:24:00+00:00",
+        "summary": "Cybersecurity, Maschinenverordnung 2027 und Retrofit Deutscher Presseindex",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHowWm5DelVFaE5hSk5UblkxdVQ1RmR2QVpHenZidHlXTkFWenR4SDM3ajlKVUVCcmRkRVUxWDNoQnFBX2NRZl8wckNvSmplanBFeDNvaWdURzRtcW5kRHVJLWU4TWVSSF9TY2RrOGlFZTJtZW9mODZnT3VDRlU2cTV5bHpsUDlubEhnSUZ5NmFReml4MGhpOVI2RjBINmVQ?oc=5",
+        "tags": [
+          "Retrofit",
+          "Cybersecurity"
+        ]
+      },
+      {
+        "title": "Elektroberufe eröffnen Jugendlichen viele Wege in die Zukunft - Nau",
+        "source": "Nau",
+        "publishedAt": "2026-10-13T07:00:00+00:00",
+        "summary": "Elektroberufe eröffnen Jugendlichen viele Wege in die Zukunft Nau",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWk13SV83cjR5bWZBSHlmOFhzU1RqTXlyV1JsdFF2UEczUTFJZGM1UW9La2pTWFE3THdWck5jbm1qSEY0WlZGOU9NN0tsbzZxWE1kOS1xdXgtZmw1VS1wWlhPSnNZUWFuWGQyMzMtZllJTWtwdkdSY1hxeGdPdVphZFppN0V0XzhMcWJWMDlhS09QT0FzUE0wMlozZDN5YVR4QnlZRA?oc=5",
+        "tags": [
+          "Nau"
+        ]
+      },
+      {
+        "title": "Retrofit: neues Leben für bestehende Anlagen - Vogel Communications Group",
+        "source": "Vogel Communications Group",
+        "publishedAt": "2026-10-12T07:00:00+00:00",
+        "summary": "Retrofit: neues Leben für bestehende Anlagen Vogel Communications Group",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenRBSVVPZmhHSWNzSVBZaG5wTmwtdzQzdnlOTEZkVUtzRGRNOHVTWlN6cldldTdSM2hMSmpIN3JoQ2taY1pkY1dTWnVxcThqZVlyYmtkeEhHbm5mclZGQWdRVmw4Y19hZFhBWVI5MjVwM1FBUFBMVnNRNk5RZkZhd3lrb0E1dTNhc1FOSExDaTU4bDlqTXE0S2NoQ19GbFhmUGNfMUd2MnBiU3B4ajRxY21JOTdpUWM?oc=5",
+        "tags": [
+          "Retrofit"
+        ]
+      },
+      {
+        "title": "Heitec zeigt Retrofitlösungen auf der Maintenance München - Produktion Online",
+        "source": "Produktion Online",
+        "publishedAt": "2026-10-07T07:00:00+00:00",
+        "summary": "Heitec zeigt Retrofitlösungen auf der Maintenance München Produktion Online",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVB3d1pWRGUwR2h3bVhsQkowczFzWlVyRzloOU12VnJrVzFyLVh0dFplUk0wa3lEa1dBakVucGpMSGVEZHRyb0FNRTRjalRKd0FMVkx3U0Z3ck5Xei1yMld5bllRZS16NzExSHQ5Vnd4STVQRUtWSHcyU2luNWhOSld5Y1p5NWRzWkdhTXpTT09BeXFsU2Y3S1BMdTB3VVB3UnZzMkVQSFQtZzNI?oc=5",
+        "tags": [
+          "Retrofit",
+          "AI"
+        ]
+      },
+      {
+        "title": "Werkzeugmaschinen-Retrofit für höhere Fräsleistung - produktion.de",
+        "source": "produktion.de",
+        "publishedAt": "2026-10-06T07:00:00+00:00",
+        "summary": "Werkzeugmaschinen-Retrofit für höhere Fräsleistung produktion.de",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVN1alRxeFZYUllqdEIzRlc2Z3BDcmRJOVhMOWJJblM1UkEzZDZnUkIyZXRLM0JNWkh5UVRHSEYzNGFGNG5Bd0NtOVhHZUhnRzQyb3BGVVQ5eEwtek03QzNNaUczOHowWU9pRlFYUWF4T0pQbGVwd0xsZE9fRmtUUDhYTnJLN2M0MmFTdTkyeFpnOVFuRWE4Z2VELW9oZzFOYkhyTQ?oc=5",
+        "tags": [
+          "Retrofit"
         ]
       }
     ]
