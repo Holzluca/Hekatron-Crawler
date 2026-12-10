@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-09T17:42:56.142435+00:00",
+  "generatedAt": "2026-12-10T07:17:01.485279+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
+      {
+        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-30T10:58:37+00:00",
+        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmpQZGdOdkZfb1drZWpDbGEtdDl4NEpoOWNkTFFvZWUwVVV5ZHpjeVBoVHhrR2tvR1Uxc21VT09NM2U2am90aTZGQmVyWS02eDJZYVZDVmJGRjhTVmpjWlZUam1zSWlQbTliakNfU014Q1R5dE82SjBBVF9LcFVIR2xXQVlHMmdRZFRCZDJfZUs3MzNlSDA5S0RBZzMzQmxEZUdXbTg1b18xRmpZUjFsUS1XSkw1VVA5WVlaNHV0VU5kQlEwWEZlMUUxNFJMUQ?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
       {
         "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
         "source": "Wirtschaftszeit",
@@ -94,16 +104,6 @@
         ]
       },
       {
-        "title": "Neue IoT-Brandmelder präsentiert - buildingtimes.at",
-        "source": "buildingtimes.at",
-        "publishedAt": "2026-07-02T07:00:00+00:00",
-        "summary": "Neue IoT-Brandmelder präsentiert buildingtimes.at",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rRmhpVUJOYkwtZkNHQXlobHFrTVo0QlMzNG1VOURhTU5FekxmV21JaU5ieVNpVkM5a2s0eG5nZDhDRzZRRUJyQ3I4R3BiSFlmdGY1UGNBNTNOaEw4SThXZXEwQXlKX2w5QXJyVjFmckdqMEZQRTdGdzRILXlwQQ?oc=5",
-        "tags": [
-          "buildingtimes.at"
-        ]
-      },
-      {
         "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-06-04T07:00:00+00:00",
@@ -128,7 +128,7 @@
       {
         "title": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-08T16:11:08+00:00",
+        "publishedAt": "2026-12-09T11:26:00+00:00",
         "summary": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte Teltarif",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVTF6MmVtQ29rVkZ6LXhxczFTb2ZOZWRXR3JuYlNjallhQ2MtQldtcWh2Mnk1a2dWa1lscThHZUI4Y0UwRmlnNUJHOEJ5WFByS3JmMXhQMFR4SXdJRnQ2U0JuUWFDV2hzaEttbjNOVi1lWm1zRzhBRWhacFdhYVU?oc=5",
         "tags": [
@@ -187,16 +187,6 @@
         ]
       },
       {
-        "title": "Test: Das beste smarte Thermostat - FAZ",
-        "source": "FAZ",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Test: Das beste smarte Thermostat FAZ",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrdXA2bGI4am80T1hnOWVOcmwxUHFIVE9pT1ltWjJtb1JiOWpGXzZhX0JZVkNKblFmZkJyemhrX2F5ZEFjVEFaUjV0ekFTaVByTzFaLU90MDl2RmtvNjhTOEZSeWh4ZlcyYlNMNlp6NEZEblE?oc=5",
-        "tags": [
-          "FAZ"
-        ]
-      },
-      {
         "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
         "source": "n-tv.de",
         "publishedAt": "2026-11-30T08:00:00+00:00",
@@ -232,6 +222,16 @@
         "publishedAt": "2026-11-28T08:00:00+00:00",
         "summary": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt HouseControllers",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcUxHaE9fQ3lZUVZuMnYtTkZ5VGt2VndyVXRockUzckJjUW4xNkdkbllUbEVYMmpBbnRwU3R4Vy1lMkxqMEE3Q0kteklLa3FoMlNRNzR3UkFaNnNTVVA3RG92SmN5MThyR1FuQ2hiMzZfY1FBTXEw?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
+        "title": "Amazon: X-Sense FS61 – 6 smarte Rauchmelder inklusive Basisstation - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-11-27T19:38:07+00:00",
+        "summary": "Amazon: X-Sense FS61 – 6 smarte Rauchmelder inklusive Basisstation n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnVDbThKYVRTMUNHRENaN0RPT1BmdGJwOE1UQ3JhcFBFTGlzWDVsNjZyZ0hmN2o2ckhFWHd0U09FaGRFeWNmN1J1ejNoR3BDQlBPQW94UU5OaGs1NHlMM19mdXVJVUJucTctbndSRC1LcTJNOENXOGNvM1drX1RGSG1UTlNxeTZBSHdsNEFHdXhZendGdHRQdFBQd19ReWwtakt3?oc=5",
         "tags": [
           "X-Sense"
         ]
@@ -360,17 +360,27 @@
         ]
       },
       {
-        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
-        "source": "Spiegel",
-        "publishedAt": "2026-09-01T07:00:00+00:00",
-        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
+        "title": "Autodoc: Gründer kaufen Apollo-Anteile zurück s - Manager Magazin",
+        "source": "Manager Magazin",
+        "publishedAt": "2026-08-19T07:00:00+00:00",
+        "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
         "tags": [
-          "Spiegel"
+          "Apollo"
         ]
       }
     ],
     "trends": [
+      {
+        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - SAP News Center",
+        "source": "SAP News Center",
+        "publishedAt": "2026-12-09T13:30:00+00:00",
+        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude SAP News Center",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXJiT1d3Y0hpMF84cnhxLUtranZpNkpjc2dwbXFJWC15V3FndFl1SldmQ3hHZnZVVlM3WHhlQW05YU9kZ2dzSENsTElWVXFmLW9RVWJDRHhhbWFDTHZvc3BGVS1VMUh2VkRxR2dqWlNDamk2bE41ZFQwa2N2SWdaMm5ZYkVONU9aWE52X012d1BCMHlpWGRaaXF4X0NZR1BBWGl0UTc5NVl3QnJNRmkwaDd1dUJhSWhxQjRlMEZ3?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
       {
         "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
         "source": "Merkur",
@@ -392,13 +402,13 @@
         ]
       },
       {
-        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - Presseportal",
-        "source": "Presseportal",
-        "publishedAt": "2026-12-09T09:13:21+00:00",
-        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude Presseportal",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zUHZXU3I4NG1kb3QxbnpDdHR1MHVSZjRTajU4dTZWVEljeS05MEhMYlQ2UG5IbDBrMldrdlVnbXNyQTNwVkNYdzA4S0tJWTdxZHZIV2hHZw?oc=5",
+        "title": "Wie Physical AI aus Immobilien aktive Systeme macht - immobilien investment",
+        "source": "immobilien investment",
+        "publishedAt": "2026-12-09T09:38:47+00:00",
+        "summary": "Wie Physical AI aus Immobilien aktive Systeme macht immobilien investment",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOENEcnJNc29tWVZTZkJrcmlKb2pndTNoX3BRdi1vOHR0MlZJbjVYNXMwSDFGY2RHZUdpSWJEQ1l0R2stQUJGcWRRNjVhRFhNYnZnOFkyU0ZhZGh2b3JpbGI3Y0JZUlhMUDVTQTl4WWIxOUpDelQ5dGYxcVdnODJSX25xWkpSWWwwcGhQQ0VNdmhkWlNaMjRNcA?oc=5",
         "tags": [
-          "KI"
+          "AI"
         ]
       },
       {
@@ -419,16 +429,6 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hbF84NWUyWGZmSU44dUUyeVkwazQ4ak80NWNTVS1jdHEwSVpvdm11eThQb2p5eEZHVDZiMmotbTVSV1c2clAzclJGUGFlZF91Rl9hLWJidngySXFRVzlJOXRMZlk4NUdkZUJvMktnN3hKbUQ2dG1ySlpzUXZ1Zw?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
-        "source": "Vogel Communications Group",
-        "publishedAt": "2026-12-08T06:00:00+00:00",
-        "summary": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" Vogel Communications Group",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTI0SnlOeERHYXVKOHZOS3BQUy1rQ3pUWWNLYms1NDBCazhqRmtvT1VoMjhzU1ZCZmszNEg4TmxkM01aMnVjOENuODJtR3dTVmVDa3A1TzBEUEdUWFp6aEdyM21TWVBGaTkwTldKQlp0U0d6UnZDeU9VU3ZDQVdyTC1xd0hiODVMUXdRUjZqODhMczZHcXhCN2ItYmgzSEQ0TTRIS2JTX0VuQlluMEMwUVFvN2JJcmNFUGZEUW5XLWJNMnRkdzhfclZB?oc=5",
-        "tags": [
-          "Vogel Communications Group"
         ]
       },
       {
