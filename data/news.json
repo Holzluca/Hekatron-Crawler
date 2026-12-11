@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T07:17:01.485279+00:00",
+  "generatedAt": "2026-12-11T00:28:35.271892+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
         "source": "Siemens Press",
-        "publishedAt": "2026-11-30T10:58:37+00:00",
+        "publishedAt": "2026-12-10T10:46:16+00:00",
         "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmpQZGdOdkZfb1drZWpDbGEtdDl4NEpoOWNkTFFvZWUwVVV5ZHpjeVBoVHhrR2tvR1Uxc21VT09NM2U2am90aTZGQmVyWS02eDJZYVZDVmJGRjhTVmpjWlZUam1zSWlQbTliakNfU014Q1R5dE82SjBBVF9LcFVIR2xXQVlHMmdRZFRCZDJfZUs3MzNlSDA5S0RBZzMzQmxEZUdXbTg1b18xRmpZUjFsUS1XSkw1VVA5WVlaNHV0VU5kQlEwWEZlMUUxNFJMUQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
         "tags": [
           "Siemens"
         ]
@@ -104,16 +104,6 @@
         ]
       },
       {
-        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-06-04T07:00:00+00:00",
-        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
-        "tags": [
-          "Teltarif"
-        ]
-      },
-      {
         "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
         "source": "Siemens Press",
         "publishedAt": "2026-06-01T07:00:00+00:00",
@@ -122,9 +112,29 @@
         "tags": [
           "Siemens"
         ]
+      },
+      {
+        "title": "Brandmelder mit Cloud-Anbindung - elektro.net",
+        "source": "elektro.net",
+        "publishedAt": "2026-05-22T07:00:00+00:00",
+        "summary": "Brandmelder mit Cloud-Anbindung elektro.net",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRjFMV3laRUJPMmIyVlpmOWctZDJrc2tYS2xhTDNFeFJQTWlpRTNtUVZJTjZEYk8zNUMwazJrbmVrOHNHOUluM2xac2xKSEVlWU0zZFczbUhTcWVhTmVaNmszTFdyMGNTZUlRNkhNQTFNNjgzVVE?oc=5",
+        "tags": [
+          "elektro.net"
+        ]
       }
     ],
     "pfs": [
+      {
+        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-10T12:30:00+00:00",
+        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
+        "tags": [
+          "Teltarif"
+        ]
+      },
       {
         "title": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte - Teltarif",
         "source": "Teltarif",
@@ -235,17 +245,6 @@
         "tags": [
           "X-Sense"
         ]
-      },
-      {
-        "title": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-11-27T15:00:00+00:00",
-        "summary": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXVsSkh5QnhUSHJGMGQtckNTdmZVdkoxZWQ4Z2ZKXzJFZUhrWTl5bHdxM2NUTXVXLWhIQUdJUHR2dlVBelRwa2ZrOV9Ic0Y2Z1dtd0VtX0EtYkVNdFBDMHdtT2xGYjc5Ymp3VFZsdVBXN3Y2ck1KRmxuWWdPMzN1bjEtMUYxWkJubXo4YU5xSVUwaWpTMHc?oc=5",
-        "tags": [
-          "Ei",
-          "Bosch"
-        ]
       }
     ],
     "doors": [
@@ -277,16 +276,6 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMW1CMWVYN3RIQ1AwdnhUbDFTaExoR00yUmhjeFBtUWFMSmFlYXp4Qm1JYVpqOF91cXFOeElQOERkcU5XQU05SkNJeEc4Umh0TU5MYmtLU21YSHUwYUdSaVVGckktMnpnenFwU0xHcHFnRHh4SmprR3ZBU0xfVy02MXY5TjV0dmhMWjktSnpmcGQ?oc=5",
         "tags": [
           "NeoTeo"
-        ]
-      },
-      {
-        "title": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine - marineforum",
-        "source": "marineforum",
-        "publishedAt": "2026-11-19T07:59:49+00:00",
-        "summary": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine marineforum",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
-        "tags": [
-          "marineforum"
         ]
       },
       {
@@ -360,27 +349,27 @@
         ]
       },
       {
-        "title": "Autodoc: Gründer kaufen Apollo-Anteile zurück s - Manager Magazin",
-        "source": "Manager Magazin",
-        "publishedAt": "2026-08-19T07:00:00+00:00",
-        "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
+        "title": "Berliner Volksbad erlaubt Zugang nur für Schwarze - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-08-13T07:00:00+00:00",
+        "summary": "Berliner Volksbad erlaubt Zugang nur für Schwarze Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlZDdGQyN2tsWGpWT2pLX3JZTlZUbjFvRFFkN3pOZUl3SUxieV90bG42enY1N1dlZFcya2t6azAyell5TENkcVdtallnWDh3TDNHWVh5LWF0OGZYUE1DN2FaSjJ6SHVuVW1ZWi1RMWhhT05sWkd1S1lyVTBlNnlWb0Rnc0hZdVRrQVlzYzZZRmNfRnhLVnVQMUZFLWpaVl84?oc=5",
         "tags": [
           "Apollo"
+        ]
+      },
+      {
+        "title": "Revolut öffnet die Welt der Milliardäre für jedermann: Private-Equity-Investments schon ab einem Euro - InvestmentWeek",
+        "source": "InvestmentWeek",
+        "publishedAt": "2026-07-30T07:00:00+00:00",
+        "summary": "Revolut öffnet die Welt der Milliardäre für jedermann: Private-Equity-Investments schon ab einem Euro InvestmentWeek",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWFJHYW5LM2RMakRreFg5Wm45LVFETjhNMk5iSEZUM0V3Rm8yMkxrSFVYMmRDcTBXMlpqMTYtN1VjME9VSTZVcG5VNXpLMTdmMHRyTWJkOXhiR3EycHY1X3VrQWl1QWplOFd6bVk2UGlyWlpVajRaSFdwMnltSjRlZm5FeTlibkpNSm1vd2IyUGg0d1JUODFzUm93dllRQWZjU0NnRWYtQTJXam8xN1p0b21aYXFPbVJnNzZXR2RiNVJ3LUppOUo3WXYtRmc?oc=5",
+        "tags": [
+          "InvestmentWeek"
         ]
       }
     ],
     "trends": [
-      {
-        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - SAP News Center",
-        "source": "SAP News Center",
-        "publishedAt": "2026-12-09T13:30:00+00:00",
-        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude SAP News Center",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXJiT1d3Y0hpMF84cnhxLUtranZpNkpjc2dwbXFJWC15V3FndFl1SldmQ3hHZnZVVlM3WHhlQW05YU9kZ2dzSENsTElWVXFmLW9RVWJDRHhhbWFDTHZvc3BGVS1VMUh2VkRxR2dqWlNDamk2bE41ZFQwa2N2SWdaMm5ZYkVONU9aWE52X012d1BCMHlpWGRaaXF4X0NZR1BBWGl0UTc5NVl3QnJNRmkwaDd1dUJhSWhxQjRlMEZ3?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
       {
         "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
         "source": "Merkur",
@@ -402,13 +391,13 @@
         ]
       },
       {
-        "title": "Wie Physical AI aus Immobilien aktive Systeme macht - immobilien investment",
-        "source": "immobilien investment",
-        "publishedAt": "2026-12-09T09:38:47+00:00",
-        "summary": "Wie Physical AI aus Immobilien aktive Systeme macht immobilien investment",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOENEcnJNc29tWVZTZkJrcmlKb2pndTNoX3BRdi1vOHR0MlZJbjVYNXMwSDFGY2RHZUdpSWJEQ1l0R2stQUJGcWRRNjVhRFhNYnZnOFkyU0ZhZGh2b3JpbGI3Y0JZUlhMUDVTQTl4WWIxOUpDelQ5dGYxcVdnODJSX25xWkpSWWwwcGhQQ0VNdmhkWlNaMjRNcA?oc=5",
+        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - Presseportal",
+        "source": "Presseportal",
+        "publishedAt": "2026-12-09T09:13:21+00:00",
+        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude Presseportal",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zUHZXU3I4NG1kb3QxbnpDdHR1MHVSZjRTajU4dTZWVEljeS05MEhMYlQ2UG5IbDBrMldrdlVnbXNyQTNwVkNYdzA4S0tJWTdxZHZIV2hHZw?oc=5",
         "tags": [
-          "AI"
+          "KI"
         ]
       },
       {
@@ -422,13 +411,13 @@
         ]
       },
       {
-        "title": "Die NATO ist besorgt, dass KI militärische Sicherheitssysteme bedroht. - Vietnam.vn",
-        "source": "Vietnam.vn",
-        "publishedAt": "2026-12-08T09:22:20+00:00",
-        "summary": "Die NATO ist besorgt, dass KI militärische Sicherheitssysteme bedroht. Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hbF84NWUyWGZmSU44dUUyeVkwazQ4ak80NWNTVS1jdHEwSVpvdm11eThQb2p5eEZHVDZiMmotbTVSV1c2clAzclJGUGFlZF91Rl9hLWJidngySXFRVzlJOXRMZlk4NUdkZUJvMktnN3hKbUQ2dG1ySlpzUXZ1Zw?oc=5",
+        "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
+        "source": "Vogel Communications Group",
+        "publishedAt": "2026-12-08T06:00:00+00:00",
+        "summary": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" Vogel Communications Group",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTI0SnlOeERHYXVKOHZOS3BQUy1rQ3pUWWNLYms1NDBCazhqRmtvT1VoMjhzU1ZCZmszNEg4TmxkM01aMnVjOENuODJtR3dTVmVDa3A1TzBEUEdUWFp6aEdyM21TWVBGaTkwTldKQlp0U0d6UnZDeU9VU3ZDQVdyTC1xd0hiODVMUXdRUjZqODhMczZHcXhCN2ItYmgzSEQ0TTRIS2JTX0VuQlluMEMwUVFvN2JJcmNFUGZEUW5XLWJNMnRkdzhfclZB?oc=5",
         "tags": [
-          "KI"
+          "Vogel Communications Group"
         ]
       },
       {
@@ -449,6 +438,16 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
         "tags": [
           "Nachhaltigkeit"
+        ]
+      },
+      {
+        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-12-02T18:58:02+00:00",
+        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
+        "tags": [
+          "AI"
         ]
       },
       {
