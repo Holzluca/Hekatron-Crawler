@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:35:35.499644+00:00",
+  "generatedAt": "2026-12-12T07:58:18.048705+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -126,6 +126,16 @@
     ],
     "pfs": [
       {
+        "title": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen - BILD",
+        "source": "BILD",
+        "publishedAt": "2026-12-11T15:46:46+00:00",
+        "summary": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen BILD",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDh3LUx2TU1GOUt2TENWRUxJc3ROdmdDWmFqRDJfbHJJOVBDR3R3NGxqaWZtdEV1d1FqeFVLeEZlYlhUdDE4bFhyZlJ1Ukl1Nm52OG85YmktUmJ6XzZsUHBOZVJWbHZPY1ZISHpNcFBSRF9rVk05WUI2dC1zVmI3Sw?oc=5",
+        "tags": [
+          "Ei"
+        ]
+      },
+      {
         "title": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-12-11T08:40:00+00:00",
@@ -143,16 +153,6 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
         "tags": [
           "Teltarif"
-        ]
-      },
-      {
-        "title": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-09T11:26:00+00:00",
-        "summary": "Tink-Gutscheine: Bis zu 25 Prozent Rabatt auf Smart-Home-Produkte Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVTF6MmVtQ29rVkZ6LXhxczFTb2ZOZWRXR3JuYlNjallhQ2MtQldtcWh2Mnk1a2dWa1lscThHZUI4Y0UwRmlnNUJHOEJ5WFByS3JmMXhQMFR4SXdJRnQ2U0JuUWFDV2hzaEttbjNOVi1lWm1zRzhBRWhacFdhYVU?oc=5",
-        "tags": [
-          "Ei"
         ]
       },
       {
@@ -248,6 +248,16 @@
       }
     ],
     "doors": [
+      {
+        "title": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro - Handelsblatt",
+        "source": "Handelsblatt",
+        "publishedAt": "2026-12-08T19:09:00+00:00",
+        "summary": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODduanFfb3RhUjNDZzFpNUNKZUhEVFZIYmRwWjNZSVRXODRpS21weVJYdWRhOXpCNDZfbERyYl95VEc0SEUwMzY0eWpQc3pIcy1tMmJCMFhLS2Z0ZU1peVViQTVrVVo1R2pHenlubE9EaC1xUjd6bXBQNVcwZWM0NHFqeHNjWktsYWVDVnEzeXNuUDIyZWVUS0VTbXpGLS1lRlpYWkJNZ0FURVU?oc=5",
+        "tags": [
+          "Handelsblatt"
+        ]
+      },
       {
         "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
         "source": "t3n",
@@ -357,19 +367,19 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Berliner Volksbad erlaubt Zugang nur für Schwarze - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-08-13T07:00:00+00:00",
-        "summary": "Berliner Volksbad erlaubt Zugang nur für Schwarze Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlZDdGQyN2tsWGpWT2pLX3JZTlZUbjFvRFFkN3pOZUl3SUxieV90bG42enY1N1dlZFcya2t6azAyell5TENkcVdtallnWDh3TDNHWVh5LWF0OGZYUE1DN2FaSjJ6SHVuVW1ZWi1RMWhhT05sWkd1S1lyVTBlNnlWb0Rnc0hZdVRrQVlzYzZZRmNfRnhLVnVQMUZFLWpaVl84?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
+      {
+        "title": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer - energiezukunft",
+        "source": "energiezukunft",
+        "publishedAt": "2026-12-10T05:03:08+00:00",
+        "summary": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer energiezukunft",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYXVWbVlJWjNObFRHM3dBQWxZdmY0clJObUNmTy1vRWlMVFNMNHBPbGFpV2w3VllTTXhKZ0ZGVmc2anFGZ1lRRXNsY3NkRGk5WTVCcmhWaTFRcUpWOHh0aV9JQXBwOFJLc25seFdvcUstUVd6OGlwUFpXaF9wZw?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
       {
         "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
         "source": "Merkur",
@@ -386,6 +396,16 @@
         "publishedAt": "2026-12-09T11:01:46+00:00",
         "summary": "KI in der Immobilienwirtschaft: Fluch und Segen a3BAU",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1VHczJfc1VzbHNBRHFGM01fWFlHZFJaenhNeVFzV2NBbmlwR3dQeGRoLUdmVmhLdm0zUzg4M09oNmVvU0ZUNl80THRQXzJEODVLbXI3MHhvZEdHVF84clhUeHMzMm9kZUVpdQ?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - Presseportal",
+        "source": "Presseportal",
+        "publishedAt": "2026-12-09T09:13:21+00:00",
+        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude Presseportal",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zUHZXU3I4NG1kb3QxbnpDdHR1MHVSZjRTajU4dTZWVEljeS05MEhMYlQ2UG5IbDBrMldrdlVnbXNyQTNwVkNYdzA4S0tJWTdxZHZIV2hHZw?oc=5",
         "tags": [
           "KI"
         ]
@@ -468,26 +488,6 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmNTSHlONXpJcWR1UTZONGpmUGNfcDlKZ3VVckZRbE5VbGVmMjZLdTF0OUpWb0x3N3N3Z3A5THNaT1p4TkFyXzhYUEJLT3JkRzVMQW9FeVRUYlAwdmtrWWFnYkFIQ2VodlRJQ3lZdm0wbjRyalhHMUVQNzJnYTI4RFBpbjlya1VvSjkwdHo0RkloclpCUFk2U0tKT0JBNHFmdlp2bEhhbw?oc=5",
         "tags": [
           "Blick"
-        ]
-      },
-      {
-        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
-        "source": "kma Online",
-        "publishedAt": "2026-11-24T08:00:00+00:00",
-        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
-        "tags": [
-          "Gebäudeautomation"
-        ]
-      },
-      {
-        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
-        "source": "LTO.de",
-        "publishedAt": "2026-11-23T08:00:00+00:00",
-        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate LTO.de",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
-        "tags": [
-          "KI"
         ]
       }
     ]
