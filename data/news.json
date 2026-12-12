@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:58:18.048705+00:00",
+  "generatedAt": "2026-12-12T23:46:22.493517+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -166,17 +166,6 @@
         ]
       },
       {
-        "title": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-02T10:30:00+00:00",
-        "summary": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnl6Tlg4NlRFRktLWFFQbUJCOW9VS09ZMHRKMU9KR1hqSk1UYzE3MUhkTG1kX3pyTHlDbk9wZVJWWm0tRDQ1MnFMc3FOeHhRTFdfUzZ6VzlSMFZ2bk5nUDZMb01uTzljVTljOHBJLWJoQm8zc3VGV2lGaU0xYUE?oc=5",
-        "tags": [
-          "Ei",
-          "Bosch"
-        ]
-      },
-      {
         "title": "Otto geht auf Nummer sicher: Gleich 6 Rauchmelder samt Basisstation für 159,99 Euro - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-12-01T13:45:00+00:00",
@@ -245,6 +234,17 @@
         "tags": [
           "X-Sense"
         ]
+      },
+      {
+        "title": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-11-27T15:00:00+00:00",
+        "summary": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXVsSkh5QnhUSHJGMGQtckNTdmZVdkoxZWQ4Z2ZKXzJFZUhrWTl5bHdxM2NUTXVXLWhIQUdJUHR2dlVBelRwa2ZrOV9Ic0Y2Z1dtd0VtX0EtYkVNdFBDMHdtT2xGYjc5Ymp3VFZsdVBXN3Y2ck1KRmxuWWdPMzN1bjEtMUYxWkJubXo4YU5xSVUwaWpTMHc?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
       }
     ],
     "doors": [
@@ -286,6 +286,16 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMW1CMWVYN3RIQ1AwdnhUbDFTaExoR00yUmhjeFBtUWFMSmFlYXp4Qm1JYVpqOF91cXFOeElQOERkcU5XQU05SkNJeEc4Umh0TU5MYmtLU21YSHUwYUdSaVVGckktMnpnenFwU0xHcHFnRHh4SmprR3ZBU0xfVy02MXY5TjV0dmhMWjktSnpmcGQ?oc=5",
         "tags": [
           "NeoTeo"
+        ]
+      },
+      {
+        "title": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine - marineforum",
+        "source": "marineforum",
+        "publishedAt": "2026-11-19T07:59:49+00:00",
+        "summary": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine marineforum",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
+        "tags": [
+          "marineforum"
         ]
       },
       {
@@ -339,31 +349,21 @@
         ]
       },
       {
+        "title": "Apollo World vs. Genie 4: Ein Spezialist gegen einen Generalisten - OrcaRouter",
+        "source": "OrcaRouter",
+        "publishedAt": "2026-11-04T08:00:00+00:00",
+        "summary": "Apollo World vs. Genie 4: Ein Spezialist gegen einen Generalisten OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zOVJkVmFBRU10a0dsM1R2SmpJaUZweGt0eG5sN0FTb192akQwcU1JQUFzb2FadkdHckpMV0RBTEN5dmprZlVKMWZ0RGctZkJOMzBER2VNRGdTRU9NT2JwUkt0WDhNZVBE?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
         "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
         "source": "Goldesel.de",
         "publishedAt": "2026-10-02T07:00:00+00:00",
         "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab - ad-hoc-news.de",
-        "source": "ad-hoc-news.de",
-        "publishedAt": "2026-09-17T07:00:00+00:00",
-        "summary": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab ad-hoc-news.de",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2hCMjZIRlRGYjY5YzU2ZGJZODltdjJvYXRCQU5sWi14ZURfSm0yVTBzVk03c1hHeGlWYUlSU2RIYUJSVWtETHNURS00b1BUeHJQTldEZE1PT24tUlNfdzRFRlhTTDVYa3RTMjE4SThvNGZoVEluOTA1ajgzTFdGblVtSjZIZGdYanBwWXJFWU8xRm5TZ2ZvTFFYTWczOWJ4ZTlzODhMTFdJMkZJTkt0N1Vpc01mclJmX1BreUxmeTlzTmw5ek04T2ctanl0S1RX?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-09-14T07:00:00+00:00",
-        "summary": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtiaEJRZVFjUTZWaUxXUzJacG5YclVKV1FIWkVkeVNmLUlRRjdJQVNNMjNPLXVWNzBkdlJZNGVtM2FvNkNGRjNtc2czSG5IX0VqQ1B5am8wYTUwdTBrc1pkcVpLTzJfSmF2M3d0UU9XRGN5TkJOMm5ZaHc3U0ltSG1oZ3hPM2tSOHRJWTVtVG5WXzZ5aUw4cE83LTE4bzJHbzA1MnpTRFo4UEtJdjVrOTdtUnV4SldBWThJNjFUWm8xMzM4UE9CdkhIS08zUTk0X3c?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -396,16 +396,6 @@
         "publishedAt": "2026-12-09T11:01:46+00:00",
         "summary": "KI in der Immobilienwirtschaft: Fluch und Segen a3BAU",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1VHczJfc1VzbHNBRHFGM01fWFlHZFJaenhNeVFzV2NBbmlwR3dQeGRoLUdmVmhLdm0zUzg4M09oNmVvU0ZUNl80THRQXzJEODVLbXI3MHhvZEdHVF84clhUeHMzMm9kZUVpdQ?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - Presseportal",
-        "source": "Presseportal",
-        "publishedAt": "2026-12-09T09:13:21+00:00",
-        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude Presseportal",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zUHZXU3I4NG1kb3QxbnpDdHR1MHVSZjRTajU4dTZWVEljeS05MEhMYlQ2UG5IbDBrMldrdlVnbXNyQTNwVkNYdzA4S0tJWTdxZHZIV2hHZw?oc=5",
         "tags": [
           "KI"
         ]
@@ -488,6 +478,16 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmNTSHlONXpJcWR1UTZONGpmUGNfcDlKZ3VVckZRbE5VbGVmMjZLdTF0OUpWb0x3N3N3Z3A5THNaT1p4TkFyXzhYUEJLT3JkRzVMQW9FeVRUYlAwdmtrWWFnYkFIQ2VodlRJQ3lZdm0wbjRyalhHMUVQNzJnYTI4RFBpbjlya1VvSjkwdHo0RkloclpCUFk2U0tKT0JBNHFmdlp2bEhhbw?oc=5",
         "tags": [
           "Blick"
+        ]
+      },
+      {
+        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
+        "source": "kma Online",
+        "publishedAt": "2026-11-24T08:00:00+00:00",
+        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
+        "tags": [
+          "Gebäudeautomation"
         ]
       }
     ]
