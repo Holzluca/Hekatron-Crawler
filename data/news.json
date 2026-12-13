@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:46:22.493517+00:00",
+  "generatedAt": "2026-12-13T11:12:23.551531+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -176,16 +176,6 @@
         ]
       },
       {
-        "title": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-01T12:49:34+00:00",
-        "summary": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkF1Wk9sZVR5QUs4VERtQUpEWGZ4aW9NSzMzX2NUeHlQY2g5ZnJ2Nks3Q2hEWFVFdUlCeHpXOHk2SW51ZWVVajRYcW5BLW05V2ZOLTlDUWREdHpaVVgyQmxFTXZTRGVtMjVPbXJJZk12MUJhVjh3TWN6cFk5eE9uTlhhT1A2d2ptR09icmhWTWM?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
         "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
         "source": "n-tv.de",
         "publishedAt": "2026-11-30T08:00:00+00:00",
@@ -196,16 +186,6 @@
         ]
       },
       {
-        "title": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-11-29T09:00:00+00:00",
-        "summary": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwODNtUGU5b0RCeHBFa1dDZ09uOTZyRUIyMUNLbmNZZjBnWFV3bTRlSWtGYnFDZTJfNUU3NTBGN0J5TG9EOFI1Nk5yd1Y2OG9zdXVjN3lyVDNfMWtrcjZPZl9rQXNnRExQSmdMSUVXaGhDT2pPS1JMVmpkbWNFbndfM3dueFpwXzdaZkNuS0hpYkRYakxhOEtR?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
         "title": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-11-29T08:00:00+00:00",
@@ -213,6 +193,16 @@
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkVDZVVxUEhCbnIyVlNaQ0RjZmhsOEZWazZvbGtCSUVFQVpKUnVpUHB5UmZIa3c2bmFjb1hiMGlTT3d4XzFhQzRSV19fRmpKcjY4VHR4bXBmOFdIMkx1SVg1NXp2eXVRSXNmdks3NTRmS0FGTnhERjV4Z1REN0JmVC1uQQ?oc=5",
         "tags": [
           "Teltarif"
+        ]
+      },
+      {
+        "title": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-11-29T08:00:00+00:00",
+        "summary": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwODNtUGU5b0RCeHBFa1dDZ09uOTZyRUIyMUNLbmNZZjBnWFV3bTRlSWtGYnFDZTJfNUU3NTBGN0J5TG9EOFI1Nk5yd1Y2OG9zdXVjN3lyVDNfMWtrcjZPZl9rQXNnRExQSmdMSUVXaGhDT2pPS1JMVmpkbWNFbndfM3dueFpwXzdaZkNuS0hpYkRYakxhOEtR?oc=5",
+        "tags": [
+          "Bosch"
         ]
       },
       {
@@ -245,6 +235,16 @@
           "Ei",
           "Bosch"
         ]
+      },
+      {
+        "title": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro - FAZ",
+        "source": "FAZ",
+        "publishedAt": "2026-11-27T08:00:00+00:00",
+        "summary": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro FAZ",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW45S0xVRENuT3FfWFpzcTlwczBPVzNiMUlERENsdVJiMnFaZ2dRWlNtR3BhanFqQ25vMTVZZTVhNGFETGFpZ0JjNEdnWDM0bHZ2QmF4STRJNTJkcktCTl9yRTBfLWUtdlBteVpQeDYybHpHbV92U2p4OUVXZ3lWQXdvWVhZc1diVmI4REUydU4yVXJLSzZSYVhHSk9DaUp5N1NmMQ?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
       }
     ],
     "doors": [
@@ -266,16 +266,6 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTVVVG9NREFWUUtnSWN0aFA1T2wxRUZEY1JkUE1BMGozMWRSS1RhcGxRdHdrYXFWM3VITURIWjNxTF9IajB3YjJqRmFmWEZ1QjAtRFEtVWs0c1dLMEpNdUtDd2RaNnI3bUVCS2dLc2I5WnlySXdIdEJBUU5xZHE5bUlXMGUwOGdOcmFTZXJkbG0xaER3NzZCbkNtZEdDSWxhOF9qMDRrTndJSEFBdHNQaVNSQQ?oc=5",
         "tags": [
           "t3n"
-        ]
-      },
-      {
-        "title": "OpenAI und Apollo Research streiten über KI-Sicherheit - KarloBag.eu",
-        "source": "KarloBag.eu",
-        "publishedAt": "2026-12-05T08:27:21+00:00",
-        "summary": "OpenAI und Apollo Research streiten über KI-Sicherheit KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3FTWlRwd1lqOTNSejVuYm4yYUlJNWFnYlpNdVUxSmxPTUgxcnFxdldZTmtwa0xjVzFTdThJOHFqRlRIREFkTC1QQmZuZXUyRl9zWktWOFBqSm9jTDU5eURBQUVxaHZQdnpBNWpIMW5DcENUUDVVRU1WR2RCR09CajhIa0VPWDRaU2tKbVlKR3Y0ZjNhZDlVWWdqYVB5NXExUGVJZlg4QjQ2LW1oZ0JWanRaOHZiR0dmSlE?oc=5",
-        "tags": [
-          "Apollo"
         ]
       },
       {
@@ -319,16 +309,6 @@
         ]
       },
       {
-        "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFtRXRvNG1SdDhNSVE0Uno3SlVFVlRtenUtR2ozLTI5STVGMnJ3eWppa2xjVlQ2bmRXZXZ0S2VabzZBWFQ1QS1YVDNGXzBiQnNvUENiUGFKTEVjRHRvQVhrS1ZIamRPVmdVbkpYQTJDODNnazZ6bWdLTHVJZ0RKX1AzanRjV1VGbFdLazFtQVZYbVRqdzlZ?oc=5",
-        "tags": [
-          "Unite.AI"
-        ]
-      },
-      {
         "title": "Völlige Wende bei easyJet: Der Fonds Apollo (nicht Castlelake) übernimmt die Führung und strebt ein Treueprogramm sowie Premium-Dienstleistungen an - The Flight Club",
         "source": "The Flight Club",
         "publishedAt": "2026-11-14T08:00:00+00:00",
@@ -359,13 +339,33 @@
         ]
       },
       {
-        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-10-02T07:00:00+00:00",
-        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
+        "title": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab - ad-hoc-news.de",
+        "source": "ad-hoc-news.de",
+        "publishedAt": "2026-09-17T07:00:00+00:00",
+        "summary": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab ad-hoc-news.de",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2hCMjZIRlRGYjY5YzU2ZGJZODltdjJvYXRCQU5sWi14ZURfSm0yVTBzVk03c1hHeGlWYUlSU2RIYUJSVWtETHNURS00b1BUeHJQTldEZE1PT24tUlNfdzRFRlhTTDVYa3RTMjE4SThvNGZoVEluOTA1ajgzTFdGblVtSjZIZGdYanBwWXJFWU8xRm5TZ2ZvTFFYTWczOWJ4ZTlzODhMTFdJMkZJTkt0N1Vpc01mclJmX1BreUxmeTlzTmw5ek04T2ctanl0S1RX?oc=5",
         "tags": [
           "Apollo"
+        ]
+      },
+      {
+        "title": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-09-14T07:00:00+00:00",
+        "summary": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtiaEJRZVFjUTZWaUxXUzJacG5YclVKV1FIWkVkeVNmLUlRRjdJQVNNMjNPLXVWNzBkdlJZNGVtM2FvNkNGRjNtc2czSG5IX0VqQ1B5am8wYTUwdTBrc1pkcVpLTzJfSmF2M3d0UU9XRGN5TkJOMm5ZaHc3U0ltSG1oZ3hPM2tSOHRJWTVtVG5WXzZ5aUw4cE83LTE4bzJHbzA1MnpTRFo4UEtJdjVrOTdtUnV4SldBWThJNjFUWm8xMzM4UE9CdkhIS08zUTk0X3c?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
+        "source": "Spiegel",
+        "publishedAt": "2026-09-01T07:00:00+00:00",
+        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
+        "tags": [
+          "Spiegel"
         ]
       }
     ],
