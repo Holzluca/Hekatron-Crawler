@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:12:23.551531+00:00",
+  "generatedAt": "2026-12-14T02:34:23.901647+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -31,6 +31,16 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXV0T2dJSGFtdkZKMEFvU0hMWW91Z1pVQWlpSXV5SkFnR0RoM0VNSzhSYk55NmdZNXA4anRCaHFjVXYwZ2hfX3E1dlF5WEhLaTBPQVJaajFuVjc1dnBSN2p5ODA2dW1WRjc5d1ZoMXo0TzByNEp2Nnl2Q05OZFpoZDd3di1SRHQtVXUxejVSVkxyUQ?oc=5",
         "tags": [
           "Bosch"
+        ]
+      },
+      {
+        "title": "Cybersecurity in Automatisierungslösungen für die Industrie - Siemens",
+        "source": "Siemens",
+        "publishedAt": "2026-11-04T16:41:54+00:00",
+        "summary": "Cybersecurity in Automatisierungslösungen für die Industrie Siemens",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3RUU09VWUlDMWZEU24wdzFoQ2s2V2VzZkh4RDNZVWxka3pwWTlxcnFybWtPZ3U1ZmR0VWs4WW9aN0ZXZnFUb1hOWGtTRGxiVmFoZGdCVFduMmx5Nk11WkhXS05DWFo0YXNpZzhxRU1HdC1BQ2xiUFhlcm1ZN3dOWThGQk8?oc=5",
+        "tags": [
+          "Siemens"
         ]
       },
       {
@@ -112,19 +122,21 @@
         "tags": [
           "Teltarif"
         ]
-      },
-      {
-        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-06-01T07:00:00+00:00",
-        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDBGaWpTUkxHMi1GdUQxNjhXdkJCSEM5cG5BWTBESmZ0b21IRFQ0cWJOQ3pWaUZRajlsYVMwUEVWUkdRYThCRm02TUo1bHRlTGJIQk9saTdPNmFPaDJjdUo3S09vcHRUZTQ5ZEplRm9TOTYyUEE0NEVXMFJ6andMS3JKaW1yclpiV2Q0R25Vcm12eGgwbmRjdkFZMTNoVG9ycDB2Q2V4ZzdhQU42aVM1Vy1zdVJ3ZGlsLS1lYzVrWG1JbGg0SFE?oc=5",
-        "tags": [
-          "Siemens"
-        ]
       }
     ],
     "pfs": [
+      {
+        "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
+        "source": "Netz Trends",
+        "publishedAt": "2026-12-13T11:54:00+00:00",
+        "summary": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen Netz Trends",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uTXFpdnNHNW5sYlJGRzJ3VDUzcDZKTWtmZUUyUVZnX3luVE5LRVhHTHFqQ1JZNzhLMzdJcnMxZmpCMXZ5YThqdnhKazBkR2V5S2t4RnhYTzdRYXpLcHNiWFFiRnczNENiNjBBQWpnUWJjRXlGVjcwcnBn?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch",
+          "Smart Home"
+        ]
+      },
       {
         "title": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen - BILD",
         "source": "BILD",
@@ -234,16 +246,6 @@
         "tags": [
           "Ei",
           "Bosch"
-        ]
-      },
-      {
-        "title": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro - FAZ",
-        "source": "FAZ",
-        "publishedAt": "2026-11-27T08:00:00+00:00",
-        "summary": "Black Week: Sechs vernetzte und smarte Rauchmelder von X-Sense für 99,69 Euro FAZ",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcW45S0xVRENuT3FfWFpzcTlwczBPVzNiMUlERENsdVJiMnFaZ2dRWlNtR3BhanFqQ25vMTVZZTVhNGFETGFpZ0JjNEdnWDM0bHZ2QmF4STRJNTJkcktCTl9yRTBfLWUtdlBteVpQeDYybHpHbV92U2p4OUVXZ3lWQXdvWVhZc1diVmI4REUydU4yVXJLSzZSYVhHSk9DaUp5N1NmMQ?oc=5",
-        "tags": [
-          "X-Sense"
         ]
       }
     ],
@@ -359,13 +361,13 @@
         ]
       },
       {
-        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
-        "source": "Spiegel",
-        "publishedAt": "2026-09-01T07:00:00+00:00",
-        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
+        "title": "Autodoc: Gründer kaufen Apollo-Anteile zurück s - Manager Magazin",
+        "source": "Manager Magazin",
+        "publishedAt": "2026-08-19T07:00:00+00:00",
+        "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
         "tags": [
-          "Spiegel"
+          "Apollo"
         ]
       }
     ],
