@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:34:23.901647+00:00",
+  "generatedAt": "2026-12-14T18:19:31.024154+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -114,17 +114,37 @@
         ]
       },
       {
-        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-06-04T07:00:00+00:00",
-        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
+        "title": "Neue IoT-Brandmelder präsentiert - buildingtimes.at",
+        "source": "buildingtimes.at",
+        "publishedAt": "2026-07-02T07:00:00+00:00",
+        "summary": "Neue IoT-Brandmelder präsentiert buildingtimes.at",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rRmhpVUJOYkwtZkNHQXlobHFrTVo0QlMzNG1VOURhTU5FekxmV21JaU5ieVNpVkM5a2s0eG5nZDhDRzZRRUJyQ3I4R3BiSFlmdGY1UGNBNTNOaEw4SThXZXEwQXlKX2w5QXJyVjFmckdqMEZQRTdGdzRILXlwQQ?oc=5",
         "tags": [
-          "Teltarif"
+          "buildingtimes.at"
         ]
       }
     ],
     "pfs": [
+      {
+        "title": "Waschmaschinen von Bosch und Siemens melden Verbrauch jetzt lokal an Home Assistant - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-14T09:00:07+00:00",
+        "summary": "Waschmaschinen von Bosch und Siemens melden Verbrauch jetzt lokal an Home Assistant SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVC1iZVExZG80YXZwcHBoY1BWUnVEQ2szckNYQ19Yemk5TUExczJidEFhczYtYktWUF9sOE9zZWZkUUhUSjRtbnI4cHNpZWVWS3Z3R2ZZZ0hvWTJadExtTlN5WkwzVlRHNDZ1RE5R?oc=5",
+        "tags": [
+          "Bosch"
+        ]
+      },
+      {
+        "title": "Dein Minol-Verbrauch | Home Assistant zeigt Heizung und Wasser im Energie-Dashboard - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-14T08:20:35+00:00",
+        "summary": "Dein Minol-Verbrauch | Home Assistant zeigt Heizung und Wasser im Energie-Dashboard SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UV2FzM0ktVVZkNVVtc3FjRWREYnpCbWNVaGdKSDJsZGdTNUFzcjVjaWJaTmdvUVNtTTdSVzc3b0Fqc3FiR0VONzJzTzFlLUhwWjFGU2xubjV3TDJESTM4Y1V4NjVOSXhKSkdwTTlyRkJicTRELVE?oc=5",
+        "tags": [
+          "Ei"
+        ]
+      },
       {
         "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
         "source": "Netz Trends",
@@ -226,27 +246,6 @@
         "tags": [
           "X-Sense"
         ]
-      },
-      {
-        "title": "Amazon: X-Sense FS61 – 6 smarte Rauchmelder inklusive Basisstation - n-tv.de",
-        "source": "n-tv.de",
-        "publishedAt": "2026-11-27T19:38:07+00:00",
-        "summary": "Amazon: X-Sense FS61 – 6 smarte Rauchmelder inklusive Basisstation n-tv.de",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnVDbThKYVRTMUNHRENaN0RPT1BmdGJwOE1UQ3JhcFBFTGlzWDVsNjZyZ0hmN2o2ckhFWHd0U09FaGRFeWNmN1J1ejNoR3BDQlBPQW94UU5OaGs1NHlMM19mdXVJVUJucTctbndSRC1LcTJNOENXOGNvM1drX1RGSG1UTlNxeTZBSHdsNEFHdXhZendGdHRQdFBQd19ReWwtakt3?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
-      },
-      {
-        "title": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-11-27T15:00:00+00:00",
-        "summary": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXVsSkh5QnhUSHJGMGQtckNTdmZVdkoxZWQ4Z2ZKXzJFZUhrWTl5bHdxM2NUTXVXLWhIQUdJUHR2dlVBelRwa2ZrOV9Ic0Y2Z1dtd0VtX0EtYkVNdFBDMHdtT2xGYjc5Ymp3VFZsdVBXN3Y2ck1KRmxuWWdPMzN1bjEtMUYxWkJubXo4YU5xSVUwaWpTMHc?oc=5",
-        "tags": [
-          "Ei",
-          "Bosch"
-        ]
       }
     ],
     "doors": [
@@ -288,16 +287,6 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
         "tags": [
           "marineforum"
-        ]
-      },
-      {
-        "title": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-11-16T17:38:04+00:00",
-        "summary": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWxzLTlwbmtlQWNVcWlaVUtiR3VnQVVheFFvSkNPcGE5VEtKc0dkQVR3OG1HOHF1YmpUMTVaMDZLY0lwZXNGTmdJVGRpX3BxOUh0LWxqODhadUQyRlRHUV84YXlNTjVONlhVeWVQZ2tHamItYjFuSng5bUR4ZG9XZVl5UGVITVJDM2cwdWdhUmVuYVpVaGc?oc=5",
-        "tags": [
-          "Apollo"
         ]
       },
       {
@@ -366,6 +355,16 @@
         "publishedAt": "2026-08-19T07:00:00+00:00",
         "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Berliner Volksbad erlaubt Zugang nur für Schwarze - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-08-13T07:00:00+00:00",
+        "summary": "Berliner Volksbad erlaubt Zugang nur für Schwarze Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlZDdGQyN2tsWGpWT2pLX3JZTlZUbjFvRFFkN3pOZUl3SUxieV90bG42enY1N1dlZFcya2t6azAyell5TENkcVdtallnWDh3TDNHWVh5LWF0OGZYUE1DN2FaSjJ6SHVuVW1ZWi1RMWhhT05sWkd1S1lyVTBlNnlWb0Rnc0hZdVRrQVlzYzZZRmNfRnhLVnVQMUZFLWpaVl84?oc=5",
         "tags": [
           "Apollo"
         ]
