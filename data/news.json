@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:19:31.024154+00:00",
+  "generatedAt": "2026-12-15T14:15:35.666458+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -74,26 +74,6 @@
         ]
       },
       {
-        "title": "Fernzugriff auf Brandmeldeanlagen: Wie sicher ist er? - drweb.de",
-        "source": "drweb.de",
-        "publishedAt": "2026-07-29T11:08:06+00:00",
-        "summary": "Fernzugriff auf Brandmeldeanlagen: Wie sicher ist er? drweb.de",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0c3aFpjUzFUamFnZjE5QUl0ZWdkVE85RnM3U081bHgxMk1CSGhFM0dUbHZ3d3E5SWNIQzRXUFh3Q0J1a0M2aUpMajdhbzNMTFZCYkRqX2lmRHN3WGdRWFhRNmtmZE9JQ3RXQjdUWGZ4WjZpSlFmY1JpZnNCX3RYbw?oc=5",
-        "tags": [
-          "drweb.de"
-        ]
-      },
-      {
-        "title": "Sicher wohnen: tink rabattiert Eufy & Bosch - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-07-29T07:00:00+00:00",
-        "summary": "Sicher wohnen: tink rabattiert Eufy & Bosch Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmZNTmI4aXdhVzY3cEVRUEtsYU5xcEpEV0I3TUc3OXlsTDVlcUJOY0tmS2drbGNYWll3dDBJcXVqZ2ZuMmh5dzViX2g5aXg1ZDFiZFJTMU5LbUdlaTBEbnNWdnZqTm92XzVBVzRXakVkSGU0Ml9FWTk3S1d2SW1nd09XWTduZ3dRUmlXbE1pamI?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
         "title": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel - ingenieur.de",
         "source": "ingenieur.de",
         "publishedAt": "2026-07-28T07:00:00+00:00",
@@ -122,9 +102,62 @@
         "tags": [
           "buildingtimes.at"
         ]
+      },
+      {
+        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-06-04T07:00:00+00:00",
+        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
+        "tags": [
+          "Teltarif"
+        ]
+      },
+      {
+        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-06-01T07:00:00+00:00",
+        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDBGaWpTUkxHMi1GdUQxNjhXdkJCSEM5cG5BWTBESmZ0b21IRFQ0cWJOQ3pWaUZRajlsYVMwUEVWUkdRYThCRm02TUo1bHRlTGJIQk9saTdPNmFPaDJjdUo3S09vcHRUZTQ5ZEplRm9TOTYyUEE0NEVXMFJ6andMS3JKaW1yclpiV2Q0R25Vcm12eGgwbmRjdkFZMTNoVG9ycDB2Q2V4ZzdhQU42aVM1Vy1zdVJ3ZGlsLS1lYzVrWG1JbGg0SFE?oc=5",
+        "tags": [
+          "Siemens"
+        ]
       }
     ],
     "pfs": [
+      {
+        "title": "Bosch Smart Home Controller II | Kritische Lücke in der Matter-Bridge, ein Firmware-Update schließt sie - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-15T11:24:01+00:00",
+        "summary": "Bosch Smart Home Controller II | Kritische Lücke in der Matter-Bridge, ein Firmware-Update schließt sie SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOThySzN0Z01VMU9WSm1iMXhKaVBCUGlSZUlXcjBMZjZIUUV4end1OGwxNXBpOGRiRTJYUWlGWDVJRU1QSzZQWmFOMENLQlRXalJOdHZ0TElZWUtPbkpNV2ZTZnZYNDVhanlLQ2Rvd3JFeWJMWV9hVGR4MWZYYTJZLTFkUUx0eDNfZDJWZi1scjRMWmlG?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch",
+          "Smart Home"
+        ]
+      },
+      {
+        "title": "Bosch Heizkörper-Thermostat ermöglicht automatischen hydraulischen Abgleich - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2026-12-15T06:38:20+00:00",
+        "summary": "Bosch Heizkörper-Thermostat ermöglicht automatischen hydraulischen Abgleich Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BeFcwVXZwZTFqSkNvd0FYNEhhWTMzTERGTWpwMFc0T3lJTU02eEpwWEZLWkRrT19ZZGlJSXl6ZVJtVjVSN3MtbE1UUFA0STV6dERiRDhGQ1hCQXJi?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
+      },
+      {
+        "title": "Sechs Jahre später: Sonos führt Homescreen-Widgets ein - iTopnews",
+        "source": "iTopnews",
+        "publishedAt": "2026-12-15T06:26:00+00:00",
+        "summary": "Sechs Jahre später: Sonos führt Homescreen-Widgets ein iTopnews",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTNBb3dlbVJXdTVSdUdtRWZseEJlVnZJRFpHVGVUR0hMUkdkY0xhUWU1dGpMS2JodGJ1VlJBNDdUQTJyWHQ4V0dRVS1XOUlwaDFHR1lNYnVOM19lMUx6YmNiaDR1SFlmM21ZNTVZaVIzRG5tSXBHR1VnelJmZk5icUhFcXZQbVNJTW9aci1rVGN6UQ?oc=5",
+        "tags": [
+          "Ei"
+        ]
+      },
       {
         "title": "Waschmaschinen von Bosch und Siemens melden Verbrauch jetzt lokal an Home Assistant - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
@@ -216,36 +249,6 @@
         "tags": [
           "n-tv.de"
         ]
-      },
-      {
-        "title": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-11-29T08:00:00+00:00",
-        "summary": "Cyber Weekend: Die 15 besten Smart-Home-Angebote unter 100 Euro Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVkVDZVVxUEhCbnIyVlNaQ0RjZmhsOEZWazZvbGtCSUVFQVpKUnVpUHB5UmZIa3c2bmFjb1hiMGlTT3d4XzFhQzRSV19fRmpKcjY4VHR4bXBmOFdIMkx1SVg1NXp2eXVRSXNmdks3NTRmS0FGTnhERjV4Z1REN0JmVC1uQQ?oc=5",
-        "tags": [
-          "Teltarif"
-        ]
-      },
-      {
-        "title": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-11-29T08:00:00+00:00",
-        "summary": "Rückblick KW 48 2026 | News von Home Assistant, Home.io & Bosch SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwODNtUGU5b0RCeHBFa1dDZ09uOTZyRUIyMUNLbmNZZjBnWFV3bTRlSWtGYnFDZTJfNUU3NTBGN0J5TG9EOFI1Nk5yd1Y2OG9zdXVjN3lyVDNfMWtrcjZPZl9rQXNnRExQSmdMSUVXaGhDT2pPS1JMVmpkbWNFbndfM3dueFpwXzdaZkNuS0hpYkRYakxhOEtR?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
-        "title": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt - HouseControllers",
-        "source": "HouseControllers",
-        "publishedAt": "2026-11-28T08:00:00+00:00",
-        "summary": "X-Sense Rauchmelder im Test: Sie sagen, in welchem Raum es brennt HouseControllers",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcUxHaE9fQ3lZUVZuMnYtTkZ5VGt2VndyVXRockUzckJjUW4xNkdkbllUbEVYMmpBbnRwU3R4Vy1lMkxqMEE3Q0kteklLa3FoMlNRNzR3UkFaNnNTVVA3RG92SmN5MThyR1FuQ2hiMzZfY1FBTXEw?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
       }
     ],
     "doors": [
@@ -277,16 +280,6 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMW1CMWVYN3RIQ1AwdnhUbDFTaExoR00yUmhjeFBtUWFMSmFlYXp4Qm1JYVpqOF91cXFOeElQOERkcU5XQU05SkNJeEc4Umh0TU5MYmtLU21YSHUwYUdSaVVGckktMnpnenFwU0xHcHFnRHh4SmprR3ZBU0xfVy02MXY5TjV0dmhMWjktSnpmcGQ?oc=5",
         "tags": [
           "NeoTeo"
-        ]
-      },
-      {
-        "title": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine - marineforum",
-        "source": "marineforum",
-        "publishedAt": "2026-11-19T07:59:49+00:00",
-        "summary": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine marineforum",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
-        "tags": [
-          "marineforum"
         ]
       },
       {
@@ -368,6 +361,16 @@
         "tags": [
           "Apollo"
         ]
+      },
+      {
+        "title": "Partners Group erhält Zugang zu 75 Millionen Revolut-Kunden - tippinpoint.ch",
+        "source": "tippinpoint.ch",
+        "publishedAt": "2026-07-28T07:00:00+00:00",
+        "summary": "Partners Group erhält Zugang zu 75 Millionen Revolut-Kunden tippinpoint.ch",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYl9jcWtxTEppbE0tZmZLQkY1a1dIX1pMelhtcEprN1lKOGVBeWUyOGFlbGRLM0h0cGVzZlZFRGNUNDVsdmlxSkY3cXBtNGxHRlFuZWhpS0R6dEJmN3pHWW5hdzhLVmtYLUpiM2ZoUGd4U280S09aTzVMdTBzNmR5QkhoN3ZGdXEwTHUwZHlndGs?oc=5",
+        "tags": [
+          "tippinpoint.ch"
+        ]
       }
     ],
     "trends": [
@@ -412,16 +415,6 @@
         ]
       },
       {
-        "title": "München setzt Förderung für klimaneutrale Gebäude vorerst aus - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-12-07T21:40:58+00:00",
-        "summary": "München setzt Förderung für klimaneutrale Gebäude vorerst aus it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
-        "tags": [
-          "it boltwise"
-        ]
-      },
-      {
         "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-07T12:30:22+00:00",
@@ -444,7 +437,7 @@
       {
         "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
         "source": "MOZ.de",
-        "publishedAt": "2026-12-01T12:43:17+00:00",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
         "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
@@ -459,16 +452,6 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
         "tags": [
           "Deutscher Presseindex"
-        ]
-      },
-      {
-        "title": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling - Computer&Automation",
-        "source": "Computer&Automation",
-        "publishedAt": "2026-11-25T08:00:00+00:00",
-        "summary": "Anlagenmodernisierung: Heitec zeigt Retrofit mit digitalem Zwilling Computer&Automation",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkdCRlRENGtTdmtoeElnU3dMX2ZaVWVxclF1LXJhV05NZWdsTTVfdUxNWkZOTGRJUHp0cmZXdlhuQ1VuazZ5YlB2bG1aNjBYVVNlandMZGlaQW9qYVlGa2R3RE1jYVFKUEhlb0I1S0pNcHNSQll4TnB6bVJ0THBlWUx2TFM5dElTREtIMVdQdkgwWkZUeEhsS3ZvWlJNRnJ6NlpWMGdZbWdqTHduNWlXU3hxRHczQ05rb0NHbmM4aFk0YXc?oc=5",
-        "tags": [
-          "Retrofit"
         ]
       },
       {
@@ -489,6 +472,26 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
         "tags": [
           "Gebäudeautomation"
+        ]
+      },
+      {
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-20T13:43:08+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "tags": [
+          "a3BAU"
+        ]
+      },
+      {
+        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
+        "tags": [
+          "Siemens Press"
         ]
       }
     ]
