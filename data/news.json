@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:15:35.666458+00:00",
+  "generatedAt": "2026-12-16T07:04:33.833500+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -11,6 +11,16 @@
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
         "tags": [
           "Siemens"
+        ]
+      },
+      {
+        "title": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-11-27T08:00:00+00:00",
+        "summary": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXVsSkh5QnhUSHJGMGQtckNTdmZVdkoxZWQ4Z2ZKXzJFZUhrWTl5bHdxM2NUTXVXLWhIQUdJUHR2dlVBelRwa2ZrOV9Ic0Y2Z1dtd0VtX0EtYkVNdFBDMHdtT2xGYjc5Ymp3VFZsdVBXN3Y2ck1KRmxuWWdPMzN1bjEtMUYxWkJubXo4YU5xSVUwaWpTMHc?oc=5",
+        "tags": [
+          "Bosch"
         ]
       },
       {
@@ -111,16 +121,6 @@
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
         "tags": [
           "Teltarif"
-        ]
-      },
-      {
-        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-06-01T07:00:00+00:00",
-        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDBGaWpTUkxHMi1GdUQxNjhXdkJCSEM5cG5BWTBESmZ0b21IRFQ0cWJOQ3pWaUZRajlsYVMwUEVWUkdRYThCRm02TUo1bHRlTGJIQk9saTdPNmFPaDJjdUo3S09vcHRUZTQ5ZEplRm9TOTYyUEE0NEVXMFJ6andMS3JKaW1yclpiV2Q0R25Vcm12eGgwbmRjdkFZMTNoVG9ycDB2Q2V4ZzdhQU42aVM1Vy1zdVJ3ZGlsLS1lYzVrWG1JbGg0SFE?oc=5",
-        "tags": [
-          "Siemens"
         ]
       }
     ],
@@ -233,7 +233,7 @@
       {
         "title": "Otto geht auf Nummer sicher: Gleich 6 Rauchmelder samt Basisstation für 159,99 Euro - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-01T13:45:00+00:00",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
         "summary": "Otto geht auf Nummer sicher: Gleich 6 Rauchmelder samt Basisstation für 159,99 Euro Teltarif",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53V1pVTmYtaWVwRTAzd1hLUDZ5WHl5YmxLbEw5Z1FaT1dLUW9uQkpwSE9VbnFaNzJkX0kzVlZzRWxtQlVGZkc0UElEWUpacnBOXzRhY3Z0VzduQTBsZGRGaWo2UFVpc19FdlVIajhyUmpXaVR3bndtbXdXbktjdw?oc=5",
         "tags": [
@@ -241,13 +241,13 @@
         ]
       },
       {
-        "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
-        "source": "n-tv.de",
-        "publishedAt": "2026-11-30T08:00:00+00:00",
-        "summary": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro n-tv.de",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVS1tX0lWb2Zycm1pNDgxbUczSm5zOEs0cS1BcTc5X1YyR1BlWTlIVGh4amJpUmh2Q25WVEszbFVGcXZXYmlvcEJmaXVSTms3eUhmZlpOanJMT0cyaU9EdlJlUklUVkJ3anV3Q2Z4aHY0STFrYWVGc0JOT0JxaHdZMEJLYzdSQW10WGRVMnM1aTA0eTB0MUw0UXgxTUdnSlhzMElWZzFXWG9NMUJQMHN3cGFLQWJNeFF5UlFaMndR?oc=5",
+        "title": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
+        "summary": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkF1Wk9sZVR5QUs4VERtQUpEWGZ4aW9NSzMzX2NUeHlQY2g5ZnJ2Nks3Q2hEWFVFdUlCeHpXOHk2SW51ZWVVajRYcW5BLW05V2ZOLTlDUWREdHpaVVgyQmxFTXZTRGVtMjVPbXJJZk12MUJhVjh3TWN6cFk5eE9uTlhhT1A2d2ptR09icmhWTWM?oc=5",
         "tags": [
-          "n-tv.de"
+          "Bosch"
         ]
       }
     ],
@@ -293,6 +293,16 @@
         ]
       },
       {
+        "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-11-16T08:00:00+00:00",
+        "summary": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFtRXRvNG1SdDhNSVE0Uno3SlVFVlRtenUtR2ozLTI5STVGMnJ3eWppa2xjVlQ2bmRXZXZ0S2VabzZBWFQ1QS1YVDNGXzBiQnNvUENiUGFKTEVjRHRvQVhrS1ZIamRPVmdVbkpYQTJDODNnazZ6bWdLTHVJZ0RKX1AzanRjV1VGbFdLazFtQVZYbVRqdzlZ?oc=5",
+        "tags": [
+          "Unite.AI"
+        ]
+      },
+      {
         "title": "Völlige Wende bei easyJet: Der Fonds Apollo (nicht Castlelake) übernimmt die Führung und strebt ein Treueprogramm sowie Premium-Dienstleistungen an - The Flight Club",
         "source": "The Flight Club",
         "publishedAt": "2026-11-14T08:00:00+00:00",
@@ -323,6 +333,16 @@
         ]
       },
       {
+        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-09-17T07:00:00+00:00",
+        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
         "title": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab - ad-hoc-news.de",
         "source": "ad-hoc-news.de",
         "publishedAt": "2026-09-17T07:00:00+00:00",
@@ -343,47 +363,17 @@
         ]
       },
       {
-        "title": "Autodoc: Gründer kaufen Apollo-Anteile zurück s - Manager Magazin",
-        "source": "Manager Magazin",
-        "publishedAt": "2026-08-19T07:00:00+00:00",
-        "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
+        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
+        "source": "Spiegel",
+        "publishedAt": "2026-09-01T07:00:00+00:00",
+        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
         "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Berliner Volksbad erlaubt Zugang nur für Schwarze - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-08-13T07:00:00+00:00",
-        "summary": "Berliner Volksbad erlaubt Zugang nur für Schwarze Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlZDdGQyN2tsWGpWT2pLX3JZTlZUbjFvRFFkN3pOZUl3SUxieV90bG42enY1N1dlZFcya2t6azAyell5TENkcVdtallnWDh3TDNHWVh5LWF0OGZYUE1DN2FaSjJ6SHVuVW1ZWi1RMWhhT05sWkd1S1lyVTBlNnlWb0Rnc0hZdVRrQVlzYzZZRmNfRnhLVnVQMUZFLWpaVl84?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Partners Group erhält Zugang zu 75 Millionen Revolut-Kunden - tippinpoint.ch",
-        "source": "tippinpoint.ch",
-        "publishedAt": "2026-07-28T07:00:00+00:00",
-        "summary": "Partners Group erhält Zugang zu 75 Millionen Revolut-Kunden tippinpoint.ch",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYl9jcWtxTEppbE0tZmZLQkY1a1dIX1pMelhtcEprN1lKOGVBeWUyOGFlbGRLM0h0cGVzZlZFRGNUNDVsdmlxSkY3cXBtNGxHRlFuZWhpS0R6dEJmN3pHWW5hdzhLVmtYLUpiM2ZoUGd4U280S09aTzVMdTBzNmR5QkhoN3ZGdXEwTHUwZHlndGs?oc=5",
-        "tags": [
-          "tippinpoint.ch"
+          "Spiegel"
         ]
       }
     ],
     "trends": [
-      {
-        "title": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer - energiezukunft",
-        "source": "energiezukunft",
-        "publishedAt": "2026-12-10T05:03:08+00:00",
-        "summary": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer energiezukunft",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYXVWbVlJWjNObFRHM3dBQWxZdmY0clJObUNmTy1vRWlMVFNMNHBPbGFpV2w3VllTTXhKZ0ZGVmc2anFGZ1lRRXNsY3NkRGk5WTVCcmhWaTFRcUpWOHh0aV9JQXBwOFJLc25seFdvcUstUVd6OGlwUFpXaF9wZw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
       {
         "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
         "source": "Merkur",
@@ -417,7 +407,7 @@
       {
         "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
         "source": "t3n",
-        "publishedAt": "2026-12-07T12:30:22+00:00",
+        "publishedAt": "2026-12-07T08:00:00+00:00",
         "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
         "tags": [
@@ -435,11 +425,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
-        "source": "MOZ.de",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
+        "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
         ]
@@ -492,6 +482,16 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
           "Siemens Press"
+        ]
+      },
+      {
+        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
+        "source": "Wirtschaftszeit",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "tags": [
+          "Wirtschaftszeit"
         ]
       }
     ]
