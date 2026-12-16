@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:04:33.833500+00:00",
+  "generatedAt": "2026-12-16T18:10:48.972665+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -9,6 +9,26 @@
         "publishedAt": "2026-12-10T10:46:16+00:00",
         "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens kündigt mit NVIDIA und STULZ ein 100-MW-Konzept für KI-Rechenzentren an - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
+        "summary": "Siemens kündigt mit NVIDIA und STULZ ein 100-MW-Konzept für KI-Rechenzentren an Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQTdDcW8tSFoyakVaTGV4YmdYUDJVNEFtN0xVMUNpd2JSSWlobEZFZHNMQVhKdTY5Q00yV1dldmN6NzVmTHlHSWI1R1huWjM5eXlqa3pmRFJ4cEwxSXQ2RWRBT3ZDYWVvUGI0QkNSZHJpRDQwTnNEaUVIcjFmVW9LRENDcnFOM3RHU19jQV92NHJ4eS1vRXc?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-30T10:58:37+00:00",
+        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmpQZGdOdkZfb1drZWpDbGEtdDl4NEpoOWNkTFFvZWUwVVV5ZHpjeVBoVHhrR2tvR1Uxc21VT09NM2U2am90aTZGQmVyWS02eDJZYVZDVmJGRjhTVmpjWlZUam1zSWlQbTliakNfU014Q1R5dE82SjBBVF9LcFVIR2xXQVlHMmdRZFRCZDJfZUs3MzNlSDA5S0RBZzMzQmxEZUdXbTg1b18xRmpZUjFsUS1XSkw1VVA5WVlaNHV0VU5kQlEwWEZlMUUxNFJMUQ?oc=5",
         "tags": [
           "Siemens"
         ]
@@ -102,29 +122,19 @@
         "tags": [
           "Siemens"
         ]
-      },
-      {
-        "title": "Neue IoT-Brandmelder präsentiert - buildingtimes.at",
-        "source": "buildingtimes.at",
-        "publishedAt": "2026-07-02T07:00:00+00:00",
-        "summary": "Neue IoT-Brandmelder präsentiert buildingtimes.at",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rRmhpVUJOYkwtZkNHQXlobHFrTVo0QlMzNG1VOURhTU5FekxmV21JaU5ieVNpVkM5a2s0eG5nZDhDRzZRRUJyQ3I4R3BiSFlmdGY1UGNBNTNOaEw4SThXZXEwQXlKX2w5QXJyVjFmckdqMEZQRTdGdzRILXlwQQ?oc=5",
-        "tags": [
-          "buildingtimes.at"
-        ]
-      },
-      {
-        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-06-04T07:00:00+00:00",
-        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
-        "tags": [
-          "Teltarif"
-        ]
       }
     ],
     "pfs": [
+      {
+        "title": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-16T09:15:24+00:00",
+        "summary": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWN0NW8tY1psLXFxaFRvZnV5WUxEQTZrcDZaMDNlTnlSem1SSDhRcHJpaUY4bTdZWXhmRFBVQ29rYUxDY3dULWVhLTlvQ202czIzbGtjN3RHVTVleFEtREdUenU1cW1MbFJwemdZbFpkVHhzUkNqUkNnYkFrRk1lWWJDVENtMzlSMU81QTY1dFNxZk5KUEk5ZlFmX3hVYzVSLTRaS3ZiaHdfRVVmdG1tWXhSanlVeE9udngybVZadGQ?oc=5",
+        "tags": [
+          "Ei"
+        ]
+      },
       {
         "title": "Bosch Smart Home Controller II | Kritische Lücke in der Matter-Bridge, ein Firmware-Update schließt sie - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
@@ -169,16 +179,6 @@
         ]
       },
       {
-        "title": "Dein Minol-Verbrauch | Home Assistant zeigt Heizung und Wasser im Energie-Dashboard - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-14T08:20:35+00:00",
-        "summary": "Dein Minol-Verbrauch | Home Assistant zeigt Heizung und Wasser im Energie-Dashboard SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UV2FzM0ktVVZkNVVtc3FjRWREYnpCbWNVaGdKSDJsZGdTNUFzcjVjaWJaTmdvUVNtTTdSVzc3b0Fqc3FiR0VONzJzTzFlLUhwWjFGU2xubjV3TDJESTM4Y1V4NjVOSXhKSkdwTTlyRkJicTRELVE?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
         "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
         "source": "Netz Trends",
         "publishedAt": "2026-12-13T11:54:00+00:00",
@@ -211,16 +211,6 @@
         ]
       },
       {
-        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-10T12:30:00+00:00",
-        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
-        "tags": [
-          "Teltarif"
-        ]
-      },
-      {
         "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-07T20:16:23+00:00",
@@ -248,6 +238,16 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkF1Wk9sZVR5QUs4VERtQUpEWGZ4aW9NSzMzX2NUeHlQY2g5ZnJ2Nks3Q2hEWFVFdUlCeHpXOHk2SW51ZWVVajRYcW5BLW05V2ZOLTlDUWREdHpaVVgyQmxFTXZTRGVtMjVPbXJJZk12MUJhVjh3TWN6cFk5eE9uTlhhT1A2d2ptR09icmhWTWM?oc=5",
         "tags": [
           "Bosch"
+        ]
+      },
+      {
+        "title": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-11-30T08:00:00+00:00",
+        "summary": "Black Friday im Endspurt: Sechs smarte Rauchmelder unter 100 Euro n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVS1tX0lWb2Zycm1pNDgxbUczSm5zOEs0cS1BcTc5X1YyR1BlWTlIVGh4amJpUmh2Q25WVEszbFVGcXZXYmlvcEJmaXVSTms3eUhmZlpOanJMT0cyaU9EdlJlUklUVkJ3anV3Q2Z4aHY0STFrYWVGc0JOT0JxaHdZMEJLYzdSQW10WGRVMnM1aTA0eTB0MUw0UXgxTUdnSlhzMElWZzFXWG9NMUJQMHN3cGFLQWJNeFF5UlFaMndR?oc=5",
+        "tags": [
+          "n-tv.de"
         ]
       }
     ],
@@ -333,6 +333,16 @@
         ]
       },
       {
+        "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-10-13T07:00:00+00:00",
+        "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
         "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
         "source": "Goldesel.de",
         "publishedAt": "2026-09-17T07:00:00+00:00",
@@ -361,16 +371,6 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
-        "source": "Spiegel",
-        "publishedAt": "2026-09-01T07:00:00+00:00",
-        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
-        "tags": [
-          "Spiegel"
-        ]
       }
     ],
     "trends": [
@@ -395,13 +395,13 @@
         ]
       },
       {
-        "title": "Retrofit: neues Leben für bestehende Anlagen - Vogel Communications Group",
-        "source": "Vogel Communications Group",
-        "publishedAt": "2026-12-08T11:55:31+00:00",
-        "summary": "Retrofit: neues Leben für bestehende Anlagen Vogel Communications Group",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenRBSVVPZmhHSWNzSVBZaG5wTmwtdzQzdnlOTEZkVUtzRGRNOHVTWlN6cldldTdSM2hMSmpIN3JoQ2taY1pkY1dTWnVxcThqZVlyYmtkeEhHbm5mclZGQWdRVmw4Y19hZFhBWVI5MjVwM1FBUFBMVnNRNk5RZkZhd3lrb0E1dTNhc1FOSExDaTU4bDlqTXE0S2NoQ19GbFhmUGNfMUd2MnBiU3B4ajRxY21JOTdpUWM?oc=5",
+        "title": "München setzt Förderung für klimaneutrale Gebäude vorerst aus - it boltwise",
+        "source": "it boltwise",
+        "publishedAt": "2026-12-07T21:40:58+00:00",
+        "summary": "München setzt Förderung für klimaneutrale Gebäude vorerst aus it boltwise",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
         "tags": [
-          "Retrofit"
+          "it boltwise"
         ]
       },
       {
@@ -425,11 +425,21 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
+        "source": "Logistik Heute",
+        "publishedAt": "2026-12-03T08:00:00+00:00",
+        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
@@ -482,16 +492,6 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
           "Siemens Press"
-        ]
-      },
-      {
-        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
-        "source": "Wirtschaftszeit",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
-        "tags": [
-          "Wirtschaftszeit"
         ]
       }
     ]
