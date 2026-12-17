@@ -1,16 +1,17 @@
 {
-  "generatedAt": "2026-12-17T00:27:00.106335+00:00",
+  "generatedAt": "2026-12-17T06:21:34.425007+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
       {
-        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-12-10T10:46:16+00:00",
-        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
+        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
+        "source": "SAVE AG",
+        "publishedAt": "2026-12-14T09:19:12+00:00",
+        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor SAVE AG",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmJSb2hxcGo0c2o5Z2FUTHd5a3pMM1BTWVNZblZFN2s2ZkxsNm9qVlN6eUg1Z3dvSjBCcFk4SUVwQjlQOHZVM0ZSb0N6T09GYldJVG5vNUo4NUg4QlA0OWE1Zi1tU0wxRUtOZ1llbm5IVDI0T05aNnZvRkRNcEtyYnMxMEtjSUxiUnhHakFZMzl1RUREdXd2Nkk4cnFEbElIaG4zbjhKZGlHcV9kLUZr?oc=5",
         "tags": [
-          "Siemens"
+          "Siemens",
+          "Brandschutz"
         ]
       },
       {
@@ -126,13 +127,12 @@
     ],
     "pfs": [
       {
-        "title": "Im Set nun günstiger als einzeln: tink senkt Thermostate von Bosch, tado und Homematic - PC Games Hardware",
+        "title": "Smarte Thermostate von Bosch, tado und Homematic: tink wirft sie nun im Set besonders billig raus - PC Games Hardware",
         "source": "PC Games Hardware",
         "publishedAt": "2026-12-16T19:35:00+00:00",
-        "summary": "Im Set nun günstiger als einzeln: tink senkt Thermostate von Bosch, tado und Homematic PC Games Hardware",
+        "summary": "Smarte Thermostate von Bosch, tado und Homematic: tink wirft sie nun im Set besonders billig raus PC Games Hardware",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmJXNEE2cjJvQmszSUZnLW55WWdGVThJRElqN1E1VmxxYzZZaktHZ1l2NDNvaHp6NW9HTjk5bjU1RWdNNmtKQ1c4XzRUMEZqZ3dDU2plWXpfWFI5bDZjTUh5ajdtcmxwblB4QXRJREpOaWp5bDVUOFdiVlRGUnhRVzN3blE2UTg5dWFWRFpLUHZZYnh1NDNvdXRHT2dIdkllUEp4VjZXMjVkMFV4TXpqX0MteGx6Wm12cVBjYmFIN0JBdw?oc=5",
         "tags": [
-          "Ei",
           "Bosch"
         ]
       },
@@ -314,6 +314,16 @@
         ]
       },
       {
+        "title": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-11-16T08:00:00+00:00",
+        "summary": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWxzLTlwbmtlQWNVcWlaVUtiR3VnQVVheFFvSkNPcGE5VEtKc0dkQVR3OG1HOHF1YmpUMTVaMDZLY0lwZXNGTmdJVGRpX3BxOUh0LWxqODhadUQyRlRHUV84YXlNTjVONlhVeWVQZ2tHamItYjFuSng5bUR4ZG9XZVl5UGVITVJDM2cwdWdhUmVuYVpVaGc?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
         "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
         "source": "Unite.AI",
         "publishedAt": "2026-11-16T08:00:00+00:00",
@@ -362,16 +372,6 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab - ad-hoc-news.de",
-        "source": "ad-hoc-news.de",
-        "publishedAt": "2026-09-17T07:00:00+00:00",
-        "summary": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab ad-hoc-news.de",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2hCMjZIRlRGYjY5YzU2ZGJZODltdjJvYXRCQU5sWi14ZURfSm0yVTBzVk03c1hHeGlWYUlSU2RIYUJSVWtETHNURS00b1BUeHJQTldEZE1PT24tUlNfdzRFRlhTTDVYa3RTMjE4SThvNGZoVEluOTA1ajgzTFdGblVtSjZIZGdYanBwWXJFWU8xRm5TZ2ZvTFFYTWczOWJ4ZTlzODhMTFdJMkZJTkt0N1Vpc01mclJmX1BreUxmeTlzTmw5ek04T2ctanl0S1RX?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
@@ -403,16 +403,6 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
         "tags": [
           "it boltwise"
-        ]
-      },
-      {
-        "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
-        "source": "t3n",
-        "publishedAt": "2026-12-07T08:00:00+00:00",
-        "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
-        "tags": [
-          "KI"
         ]
       },
       {
@@ -493,6 +483,16 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
           "Siemens Press"
+        ]
+      },
+      {
+        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
+        "source": "Wirtschaftszeit",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "tags": [
+          "Wirtschaftszeit"
         ]
       }
     ]
