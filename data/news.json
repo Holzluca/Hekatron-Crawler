@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:10:48.972665+00:00",
+  "generatedAt": "2026-12-17T00:27:00.106335+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -126,6 +126,17 @@
     ],
     "pfs": [
       {
+        "title": "Im Set nun günstiger als einzeln: tink senkt Thermostate von Bosch, tado und Homematic - PC Games Hardware",
+        "source": "PC Games Hardware",
+        "publishedAt": "2026-12-16T19:35:00+00:00",
+        "summary": "Im Set nun günstiger als einzeln: tink senkt Thermostate von Bosch, tado und Homematic PC Games Hardware",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmJXNEE2cjJvQmszSUZnLW55WWdGVThJRElqN1E1VmxxYzZZaktHZ1l2NDNvaHp6NW9HTjk5bjU1RWdNNmtKQ1c4XzRUMEZqZ3dDU2plWXpfWFI5bDZjTUh5ajdtcmxwblB4QXRJREpOaWp5bDVUOFdiVlRGUnhRVzN3blE2UTg5dWFWRFpLUHZZYnh1NDNvdXRHT2dIdkllUEp4VjZXMjVkMFV4TXpqX0MteGx6Wm12cVBjYmFIN0JBdw?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
+      },
+      {
         "title": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten - Caschys Blog",
         "source": "Caschys Blog",
         "publishedAt": "2026-12-16T09:15:24+00:00",
@@ -166,16 +177,6 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTNBb3dlbVJXdTVSdUdtRWZseEJlVnZJRFpHVGVUR0hMUkdkY0xhUWU1dGpMS2JodGJ1VlJBNDdUQTJyWHQ4V0dRVS1XOUlwaDFHR1lNYnVOM19lMUx6YmNiaDR1SFlmM21ZNTVZaVIzRG5tSXBHR1VnelJmZk5icUhFcXZQbVNJTW9aci1rVGN6UQ?oc=5",
         "tags": [
           "Ei"
-        ]
-      },
-      {
-        "title": "Waschmaschinen von Bosch und Siemens melden Verbrauch jetzt lokal an Home Assistant - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-14T09:00:07+00:00",
-        "summary": "Waschmaschinen von Bosch und Siemens melden Verbrauch jetzt lokal an Home Assistant SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVC1iZVExZG80YXZwcHBoY1BWUnVEQ2szckNYQ19Yemk5TUExczJidEFhczYtYktWUF9sOE9zZWZkUUhUSjRtbnI4cHNpZWVWS3Z3R2ZZZ0hvWTJadExtTlN5WkwzVlRHNDZ1RE5R?oc=5",
-        "tags": [
-          "Bosch"
         ]
       },
       {
@@ -273,6 +274,16 @@
         ]
       },
       {
+        "title": "Apollo Research zufolge hat OpenAI den Zugang zu seinen Sicherheitstests eingeschränkt. - FourWeekMBA",
+        "source": "FourWeekMBA",
+        "publishedAt": "2026-12-04T08:00:00+00:00",
+        "summary": "Apollo Research zufolge hat OpenAI den Zugang zu seinen Sicherheitstests eingeschränkt. FourWeekMBA",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXhGQUMzNGVFQjFMMDdhNW1Pdl85Tk1OTTlHU05RcEZNWVRkVjFXWnd3dEdpNG5pVWREM1RkbzdiaHlhTFJpQTJXdGRMVDdoUEc5ZmdZMDFWMmU1U0JBcW5TMXpJVlVLbVB3Zy1XeVdzQzIyZ25uRUxRZzg5cnpJeVZ4Wnc3OWRzU2RTQWltVEJRZkxtYzNJOTl4NTdvNGplWTRWb0JRaVBMOGwtWGJnT3M0Z2EwaWhnMDhkOQ?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
         "title": "OpenAI: externe Sicherheitsprüfung im Überblick - NeoTeo",
         "source": "NeoTeo",
         "publishedAt": "2026-11-19T08:00:00+00:00",
@@ -293,6 +304,16 @@
         ]
       },
       {
+        "title": "Unsere erste Phase eingebetteter Prüfungen - OpenAI",
+        "source": "OpenAI",
+        "publishedAt": "2026-11-16T08:00:00+00:00",
+        "summary": "Unsere erste Phase eingebetteter Prüfungen OpenAI",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uWHEzUU1uUjlQd3gxTW9FQWQtLXBEeEh5VUhpTk1WS0t5RE1QLUdVUHo2aTNURFZEekd1RTFPNVQ1a0MxLWNqcmxwX3FYcWNCdkg2LWFOU2VUWmNyS2FFZUUta0gxM2F3bkJSeE01bUdtMWw0djRaRXNHcw?oc=5",
+        "tags": [
+          "OpenAI"
+        ]
+      },
+      {
         "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
         "source": "Unite.AI",
         "publishedAt": "2026-11-16T08:00:00+00:00",
@@ -308,16 +329,6 @@
         "publishedAt": "2026-11-14T08:00:00+00:00",
         "summary": "Völlige Wende bei easyJet: Der Fonds Apollo (nicht Castlelake) übernimmt die Führung und strebt ein Treueprogramm sowie Premium-Dienstleistungen an The Flight Club",
         "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTFdYQ181Wk1qU1RKU1piaXNyUnRLRndiQ243ZmFYMzFMTF84ZUhvWFlTeGVQY0R6OU05Q1RaTkVqaXNmZUExdUlENzhZRVpRRXdSVEFvdzNPSWY5U0s2S29KakxtZGdXVkJ3OUxhZV9oYURhSnB5ZWtPTG9vN0ZzZDVVNkVrUW9rQ0x1WHQ4UjBROXBSM0RJMXNqYXd0ZGVKUWwyVTBTdmRiVlYwN21Bbks2aWR0cW9lWl9aRnNQdzBXc2pjY1VMU05SOWVsS0NudV81QWotMzFqUXo0TWdqbmRpamJGU3dXZ1NBTlhSaFhKTkd4WnQ0YVZITnFmd2JXbkloTzNYMlkwTnZEbzZ5YWZiSlJ6VVFNZW84?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World - e-fundresearch.com",
-        "source": "e-fundresearch.com",
-        "publishedAt": "2026-11-10T08:00:00+00:00",
-        "summary": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World e-fundresearch.com",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZDaG5IT3czNmZxMWF3czAtUmxLcjBVOHVBT0VMckw3TXEtbDJaLWhpZjhSb3E1ZFRqcjNpdHhhRG1aUVBQYy1NR0NIUG5qT2s1RnNMeGxsWHBBYWNySXpoRnNZZ3hXODNNZVA3TUNhbFByMzVwM21BOThzWDBZTlN6Yjl4RC02eHpPQldvM1BDTmsxZHY4VEVsZDVPNGRCNlFCZ2M1enVrbW1fU3FKc0tRX3R1MWU5TEVYTkdYdEFOWWc4MGdVUlhVQkUtTWF6WjVGUEtUTzJzdEg3OU44QXZ1ZlB2MkhI?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -358,16 +369,6 @@
         "publishedAt": "2026-09-17T07:00:00+00:00",
         "summary": "Apollo Silver Aktie: Gemeinde stimmt über Bergbau-Moratorium ab ad-hoc-news.de",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2hCMjZIRlRGYjY5YzU2ZGJZODltdjJvYXRCQU5sWi14ZURfSm0yVTBzVk03c1hHeGlWYUlSU2RIYUJSVWtETHNURS00b1BUeHJQTldEZE1PT24tUlNfdzRFRlhTTDVYa3RTMjE4SThvNGZoVEluOTA1ajgzTFdGblVtSjZIZGdYanBwWXJFWU8xRm5TZ2ZvTFFYTWczOWJ4ZTlzODhMTFdJMkZJTkt0N1Vpc01mclJmX1BreUxmeTlzTmw5ek04T2ctanl0S1RX?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-09-14T07:00:00+00:00",
-        "summary": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtiaEJRZVFjUTZWaUxXUzJacG5YclVKV1FIWkVkeVNmLUlRRjdJQVNNMjNPLXVWNzBkdlJZNGVtM2FvNkNGRjNtc2czSG5IX0VqQ1B5am8wYTUwdTBrc1pkcVpLTzJfSmF2M3d0UU9XRGN5TkJOMm5ZaHc3U0ltSG1oZ3hPM2tSOHRJWTVtVG5WXzZ5aUw4cE83LTE4bzJHbzA1MnpTRFo4UEtJdjVrOTdtUnV4SldBWThJNjFUWm8xMzM4UE9CdkhIS08zUTk0X3c?oc=5",
         "tags": [
           "Apollo"
         ]
