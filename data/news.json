@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:53:43.323819+00:00",
+  "generatedAt": "2026-12-18T07:38:12.178303+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -242,13 +242,14 @@
         ]
       },
       {
-        "title": "Otto geht auf Nummer sicher: Gleich 6 Rauchmelder samt Basisstation für 159,99 Euro - Teltarif",
+        "title": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Otto geht auf Nummer sicher: Gleich 6 Rauchmelder samt Basisstation für 159,99 Euro Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53V1pVTmYtaWVwRTAzd1hLUDZ5WHl5YmxLbEw5Z1FaT1dLUW9uQkpwSE9VbnFaNzJkX0kzVlZzRWxtQlVGZkc0UElEWUpacnBOXzRhY3Z0VzduQTBsZGRGaWo2UFVpc19FdlVIajhyUmpXaVR3bndtbXdXbktjdw?oc=5",
+        "publishedAt": "2026-12-02T08:00:00+00:00",
+        "summary": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnl6Tlg4NlRFRktLWFFQbUJCOW9VS09ZMHRKMU9KR1hqSk1UYzE3MUhkTG1kX3pyTHlDbk9wZVJWWm0tRDQ1MnFMc3FOeHhRTFdfUzZ6VzlSMFZ2bk5nUDZMb01uTzljVTljOHBJLWJoQm8zc3VGV2lGaU0xYUE?oc=5",
         "tags": [
-          "Ei"
+          "Ei",
+          "Bosch"
         ]
       }
     ],
@@ -354,21 +355,21 @@
         ]
       },
       {
-        "title": "Apollo World vs. Genie 4: Ein Spezialist gegen einen Generalisten - OrcaRouter",
-        "source": "OrcaRouter",
-        "publishedAt": "2026-11-04T08:00:00+00:00",
-        "summary": "Apollo World vs. Genie 4: Ein Spezialist gegen einen Generalisten OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zOVJkVmFBRU10a0dsM1R2SmpJaUZweGt0eG5sN0FTb192akQwcU1JQUFzb2FadkdHckpMV0RBTEN5dmprZlVKMWZ0RGctZkJOMzBER2VNRGdTRU9NT2JwUkt0WDhNZVBE?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
         "source": "Apollo News",
         "publishedAt": "2026-10-13T07:00:00+00:00",
         "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-09-17T07:00:00+00:00",
+        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -384,16 +385,6 @@
         "tags": [
           "KI",
           "AI"
-        ]
-      },
-      {
-        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
-        "source": "Merkur",
-        "publishedAt": "2026-12-09T12:00:00+00:00",
-        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0NxTGJmWWNlVUViWWFGZlVDd1NvQjVJdVgtd0NGNHNqUlVmOXZ5RkJkSVFFOGYxUFpvV21yd01oYkVUMnZfX3A5UlZVRW5QcTQtcHA3OHV0U0gyRU0ybG1aZElTcVRMeW53MXVZS3FselYzZ011NHpuelhITWtXcnR6THhJMzNNdFdyd19oS3E3amZUckhodDg4TFgwMG5uVkxsazYwX1RISWpxcXpVUHFxZm42SlgtX0RKSDZIQVZJMzdFOGFOMVlfUlFDOGxyaGVxYVJTclVmZw?oc=5",
-        "tags": [
-          "Merkur"
         ]
       },
       {
@@ -417,16 +408,6 @@
         ]
       },
       {
-        "title": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet - Cornelius Ober GmbH",
-        "source": "Cornelius Ober GmbH",
-        "publishedAt": "2026-12-07T08:00:00+00:00",
-        "summary": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet Cornelius Ober GmbH",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnY1d3NTdm9FNDYyYlRLS0hESTkyOTFfVW1sYmh6Qlk5YU1aLWcwSWVxZmNITU1USWJvdkNna1k0cnRISjhfWTU3WFE5akZmdEduRElOWVR5eTN4dXFlaWxLM1FDeGNmZTNpa1NDZ25FOFRKdVhuR3BXbzFFSm5Tc2xHYXdlWnhGQUwyWVFsc2Q?oc=5",
-        "tags": [
-          "Cornelius Ober GmbH"
-        ]
-      },
-      {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:26:13+00:00",
@@ -447,23 +428,13 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
-        "source": "MOZ.de",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
+        "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Cybersicherheit: Cyber Resilience Act 2027 - Deutscher Presseindex",
-        "source": "Deutscher Presseindex",
-        "publishedAt": "2026-12-01T07:30:00+00:00",
-        "summary": "Cybersicherheit: Cyber Resilience Act 2027 Deutscher Presseindex",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
-        "tags": [
-          "Deutscher Presseindex"
         ]
       },
       {
@@ -477,23 +448,53 @@
         ]
       },
       {
-        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
-        "source": "kma Online",
-        "publishedAt": "2026-11-24T08:00:00+00:00",
-        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
+        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-19T08:00:00+00:00",
+        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
         "tags": [
-          "Gebäudeautomation"
+          "KI"
         ]
       },
       {
-        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
-        "source": "a3BAU",
-        "publishedAt": "2026-11-20T13:43:08+00:00",
-        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "title": "qapture startet KI-Agent qentin für Gebäude - Trending Topics",
+        "source": "Trending Topics",
+        "publishedAt": "2026-11-13T08:00:00+00:00",
+        "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
         "tags": [
-          "a3BAU"
+          "KI"
+        ]
+      },
+      {
+        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
+        "source": "Business Geomatics",
+        "publishedAt": "2026-11-12T08:00:00+00:00",
+        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus - NIEDERLAUSITZ aktuell",
+        "source": "NIEDERLAUSITZ aktuell",
+        "publishedAt": "2026-11-12T08:00:00+00:00",
+        "summary": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus NIEDERLAUSITZ aktuell",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHU2cDRBMzFRR25WM1dlWHdtSzBmeFJQTVBFLVFlbjM3TmNPNFRpQTNzbTZfYVAzMERCZzgxM2pNX2p3OUhKeTBaNm1WMU1ia2h4elhmV0paUVY4Rm5nZmhGTnlEcGNQTHNwY1RDRmRRQ3ZZc1AtUWZlcjI2SE04dGx5Y3haNWxUNkQ4VWRwTDlkR0ZEeHBlcnpFNDRwU04zS3l4V0NyX0IwRDRPQjBCaGFKWlhldGEtYXQ1RVUyODBVZDVmbTBVVVJPNVZYUmJzTDlVemhoeWRWcW1JSk8tOFJBbjFvYWhsRUhv?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Wohnungsbrand in Schwabing: Eine Person schwer verletzt, Gebäude evakuiert - BSAktuell",
+        "source": "BSAktuell",
+        "publishedAt": "2026-11-08T08:00:00+00:00",
+        "summary": "Wohnungsbrand in Schwabing: Eine Person schwer verletzt, Gebäude evakuiert BSAktuell",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWhWdHdOQXpON2FTTkhpd1JSLUt0dWF2OERqSmZjalI0NXNZTEZmNzR1cVd0UHZhaENTc19LNmFuQXJIVVZ3aHh0R1JqQ01kaTZXR05DeEs4V01NRW5CSUxMT1ZKcW1JZERMNTRVcmpDTWlnR1ptcmVjVzMyU3VEd3hJYnZlZ01MMG5CUVE3SW40ZXNocFpLUzNXUTlROU9yYWs4M3hRdGd2aVEzaXZ3c1hyNTIxNVlqcXA0cXhkNXA?oc=5",
+        "tags": [
+          "BSAktuell"
         ]
       }
     ]
