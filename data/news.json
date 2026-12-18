@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:38:12.178303+00:00",
+  "generatedAt": "2026-12-18T14:36:42.234831+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,27 @@
     ],
     "pfs": [
       {
+        "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-18T11:29:10+00:00",
+        "summary": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGg0UXU2eHMwZUd0djJmQmh4YjBNUW15NkpMTG1CVnlvdkI4Ym0ydlNNdjdwTXFaQmxETjU3dG41UjM0OEtOYU1CN3B1b01mQUt6Y0drOFhJSllDZnBqRi1WcGwzTFJqQy1EZzhiR3RNN3VVVHhLSjBBQ0h5UFp0SWxR?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
+        "title": "Hager Matter-Schaltersystem: Aufsteckmodul fürs Smart Home - elektro.net",
+        "source": "elektro.net",
+        "publishedAt": "2026-12-18T10:34:00+00:00",
+        "summary": "Hager Matter-Schaltersystem: Aufsteckmodul fürs Smart Home elektro.net",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yaWdTOUoyQlpRVTVUMmJVVW1RY2xlalFRVTV2eXVPZGRkb2w3WmU2X2VCM1RIeVZ6TW1ZaEFXVDRVSlJ3UkdWVVlEbmdmeUpNM0s1RFlaby1JSW1uT2w0enluU3dKTjAzVm55dEpZOWRmcFJiUFEw?oc=5",
+        "tags": [
+          "Hager",
+          "Smart Home"
+        ]
+      },
+      {
         "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-12-17T10:45:00+00:00",
@@ -230,30 +251,19 @@
         "tags": [
           "Bosch"
         ]
-      },
-      {
-        "title": "Rauch, Wasser und Kohlenmonoxid: X-Sense vernetzt Gefahrenmelder - ifun.de",
-        "source": "ifun.de",
-        "publishedAt": "2026-12-04T08:00:00+00:00",
-        "summary": "Rauch, Wasser und Kohlenmonoxid: X-Sense vernetzt Gefahrenmelder ifun.de",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV21vREd5OWJrMDBfenBYQXhna0dWTUF2bXhQVkNnclpNd2ZyNE9PSXpWeWU1ckxMRkhFRUNXWVBWUmVENzZKN1pHRHF0YVB0aUl6VlpWZFZ0RkRCbjczb3NjZUVvajlHOWp3aUhPWUhJbnlVeUUzX2VVV0NDVklQcVJBdDUtRGtuUW1Vcjh5RVk5WTNu?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
-      },
-      {
-        "title": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-02T08:00:00+00:00",
-        "summary": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnl6Tlg4NlRFRktLWFFQbUJCOW9VS09ZMHRKMU9KR1hqSk1UYzE3MUhkTG1kX3pyTHlDbk9wZVJWWm0tRDQ1MnFMc3FOeHhRTFdfUzZ6VzlSMFZ2bk5nUDZMb01uTzljVTljOHBJLWJoQm8zc3VGV2lGaU0xYUE?oc=5",
-        "tags": [
-          "Ei",
-          "Bosch"
-        ]
       }
     ],
     "doors": [
+      {
+        "title": "Tharisa Aktie: Reserven wachsen kräftig - AktienCheck.de",
+        "source": "AktienCheck.de",
+        "publishedAt": "2026-12-18T11:33:06+00:00",
+        "summary": "Tharisa Aktie: Reserven wachsen kräftig AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yVGRhNjA4elpfbmR4ZGRmR1UtTk9GTW1KZmtiLXlUelFKUHNwUkJwWjVJY3prdjJEeGxZQ01uSm1ncjdxalRWY2lrZi1GVjVvVzYzeGdoYjMycUVGXy1hZHpvcElJM1U0VEFMeHhUdlI5R3FPZTkzdFd3?oc=5",
+        "tags": [
+          "AktienCheck.de"
+        ]
+      },
       {
         "title": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro - Handelsblatt",
         "source": "Handelsblatt",
@@ -265,16 +275,6 @@
         ]
       },
       {
-        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
-        "source": "Dosya Haber",
-        "publishedAt": "2026-12-05T11:04:00+00:00",
-        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
-        "tags": [
-          "Dosya Haber"
-        ]
-      },
-      {
         "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-05T09:19:24+00:00",
@@ -282,6 +282,16 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTVVVG9NREFWUUtnSWN0aFA1T2wxRUZEY1JkUE1BMGozMWRSS1RhcGxRdHdrYXFWM3VITURIWjNxTF9IajB3YjJqRmFmWEZ1QjAtRFEtVWs0c1dLMEpNdUtDd2RaNnI3bUVCS2dLc2I5WnlySXdIdEJBUU5xZHE5bUlXMGUwOGdOcmFTZXJkbG0xaER3NzZCbkNtZEdDSWxhOF9qMDRrTndJSEFBdHNQaVNSQQ?oc=5",
         "tags": [
           "t3n"
+        ]
+      },
+      {
+        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
+        "source": "Dosya Haber",
+        "publishedAt": "2026-12-05T08:00:00+00:00",
+        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
+        "tags": [
+          "Dosya Haber"
         ]
       },
       {
@@ -363,16 +373,6 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-09-17T07:00:00+00:00",
-        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
@@ -388,6 +388,16 @@
         ]
       },
       {
+        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
+        "source": "Merkur",
+        "publishedAt": "2026-12-09T12:00:00+00:00",
+        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0NxTGJmWWNlVUViWWFGZlVDd1NvQjVJdVgtd0NGNHNqUlVmOXZ5RkJkSVFFOGYxUFpvV21yd01oYkVUMnZfX3A5UlZVRW5QcTQtcHA3OHV0U0gyRU0ybG1aZElTcVRMeW53MXVZS3FselYzZ011NHpuelhITWtXcnR6THhJMzNNdFdyd19oS3E3amZUckhodDg4TFgwMG5uVkxsazYwX1RISWpxcXpVUHFxZm42SlgtX0RKSDZIQVZJMzdFOGFOMVlfUlFDOGxyaGVxYVJTclVmZw?oc=5",
+        "tags": [
+          "Merkur"
+        ]
+      },
+      {
         "title": "KI in der Immobilienwirtschaft: Fluch und Segen - a3BAU",
         "source": "a3BAU",
         "publishedAt": "2026-12-09T11:01:46+00:00",
@@ -398,13 +408,13 @@
         ]
       },
       {
-        "title": "München setzt Förderung für klimaneutrale Gebäude vorerst aus - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-12-07T21:40:58+00:00",
-        "summary": "München setzt Förderung für klimaneutrale Gebäude vorerst aus it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
+        "title": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet - Cornelius Ober GmbH",
+        "source": "Cornelius Ober GmbH",
+        "publishedAt": "2026-12-07T08:00:00+00:00",
+        "summary": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet Cornelius Ober GmbH",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnY1d3NTdm9FNDYyYlRLS0hESTkyOTFfVW1sYmh6Qlk5YU1aLWcwSWVxZmNITU1USWJvdkNna1k0cnRISjhfWTU3WFE5akZmdEduRElOWVR5eTN4dXFlaWxLM1FDeGNmZTNpa1NDZ25FOFRKdVhuR3BXbzFFSm5Tc2xHYXdlWnhGQUwyWVFsc2Q?oc=5",
         "tags": [
-          "it boltwise"
+          "Cornelius Ober GmbH"
         ]
       },
       {
@@ -438,6 +448,16 @@
         ]
       },
       {
+        "title": "Cybersicherheit: Cyber Resilience Act 2027 - Deutscher Presseindex",
+        "source": "Deutscher Presseindex",
+        "publishedAt": "2026-12-01T07:30:00+00:00",
+        "summary": "Cybersicherheit: Cyber Resilience Act 2027 Deutscher Presseindex",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
+        "tags": [
+          "Deutscher Presseindex"
+        ]
+      },
+      {
         "title": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau - Blick",
         "source": "Blick",
         "publishedAt": "2026-11-25T08:00:00+00:00",
@@ -448,53 +468,33 @@
         ]
       },
       {
-        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
+        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
+        "source": "kma Online",
+        "publishedAt": "2026-11-24T08:00:00+00:00",
+        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
+        "tags": [
+          "Gebäudeautomation"
+        ]
+      },
+      {
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
         "source": "a3BAU",
-        "publishedAt": "2026-11-19T08:00:00+00:00",
-        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
+        "publishedAt": "2026-11-20T13:43:08+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
         "tags": [
-          "KI"
+          "a3BAU"
         ]
       },
       {
-        "title": "qapture startet KI-Agent qentin für Gebäude - Trending Topics",
-        "source": "Trending Topics",
-        "publishedAt": "2026-11-13T08:00:00+00:00",
-        "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
+        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
-        "source": "Business Geomatics",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus - NIEDERLAUSITZ aktuell",
-        "source": "NIEDERLAUSITZ aktuell",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus NIEDERLAUSITZ aktuell",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHU2cDRBMzFRR25WM1dlWHdtSzBmeFJQTVBFLVFlbjM3TmNPNFRpQTNzbTZfYVAzMERCZzgxM2pNX2p3OUhKeTBaNm1WMU1ia2h4elhmV0paUVY4Rm5nZmhGTnlEcGNQTHNwY1RDRmRRQ3ZZc1AtUWZlcjI2SE04dGx5Y3haNWxUNkQ4VWRwTDlkR0ZEeHBlcnpFNDRwU04zS3l4V0NyX0IwRDRPQjBCaGFKWlhldGEtYXQ1RVUyODBVZDVmbTBVVVJPNVZYUmJzTDlVemhoeWRWcW1JSk8tOFJBbjFvYWhsRUhv?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Wohnungsbrand in Schwabing: Eine Person schwer verletzt, Gebäude evakuiert - BSAktuell",
-        "source": "BSAktuell",
-        "publishedAt": "2026-11-08T08:00:00+00:00",
-        "summary": "Wohnungsbrand in Schwabing: Eine Person schwer verletzt, Gebäude evakuiert BSAktuell",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWhWdHdOQXpON2FTTkhpd1JSLUt0dWF2OERqSmZjalI0NXNZTEZmNzR1cVd0UHZhaENTc19LNmFuQXJIVVZ3aHh0R1JqQ01kaTZXR05DeEs4V01NRW5CSUxMT1ZKcW1JZERMNTRVcmpDTWlnR1ptcmVjVzMyU3VEd3hJYnZlZ01MMG5CUVE3SW40ZXNocFpLUzNXUTlROU9yYWs4M3hRdGd2aVEzaXZ3c1hyNTIxNVlqcXA0cXhkNXA?oc=5",
-        "tags": [
-          "BSAktuell"
+          "Siemens Press"
         ]
       }
     ]
