@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:38:04.124163+00:00",
+  "generatedAt": "2026-12-18T01:53:43.323819+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -232,6 +232,16 @@
         ]
       },
       {
+        "title": "Rauch, Wasser und Kohlenmonoxid: X-Sense vernetzt Gefahrenmelder - ifun.de",
+        "source": "ifun.de",
+        "publishedAt": "2026-12-04T08:00:00+00:00",
+        "summary": "Rauch, Wasser und Kohlenmonoxid: X-Sense vernetzt Gefahrenmelder ifun.de",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV21vREd5OWJrMDBfenBYQXhna0dWTUF2bXhQVkNnclpNd2ZyNE9PSXpWeWU1ckxMRkhFRUNXWVBWUmVENzZKN1pHRHF0YVB0aUl6VlpWZFZ0RkRCbjczb3NjZUVvajlHOWp3aUhPWUhJbnlVeUUzX2VVV0NDVklQcVJBdDUtRGtuUW1Vcjh5RVk5WTNu?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
         "title": "Otto geht auf Nummer sicher: Gleich 6 Rauchmelder samt Basisstation für 159,99 Euro - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-12-01T08:00:00+00:00",
@@ -239,16 +249,6 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53V1pVTmYtaWVwRTAzd1hLUDZ5WHl5YmxLbEw5Z1FaT1dLUW9uQkpwSE9VbnFaNzJkX0kzVlZzRWxtQlVGZkc0UElEWUpacnBOXzRhY3Z0VzduQTBsZGRGaWo2UFVpc19FdlVIajhyUmpXaVR3bndtbXdXbktjdw?oc=5",
         "tags": [
           "Ei"
-        ]
-      },
-      {
-        "title": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkF1Wk9sZVR5QUs4VERtQUpEWGZ4aW9NSzMzX2NUeHlQY2g5ZnJ2Nks3Q2hEWFVFdUlCeHpXOHk2SW51ZWVVajRYcW5BLW05V2ZOLTlDUWREdHpaVVgyQmxFTXZTRGVtMjVPbXJJZk12MUJhVjh3TWN6cFk5eE9uTlhhT1A2d2ptR09icmhWTWM?oc=5",
-        "tags": [
-          "Bosch"
         ]
       }
     ],
@@ -261,6 +261,16 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODduanFfb3RhUjNDZzFpNUNKZUhEVFZIYmRwWjNZSVRXODRpS21weVJYdWRhOXpCNDZfbERyYl95VEc0SEUwMzY0eWpQc3pIcy1tMmJCMFhLS2Z0ZU1peVViQTVrVVo1R2pHenlubE9EaC1xUjd6bXBQNVcwZWM0NHFqeHNjWktsYWVDVnEzeXNuUDIyZWVUS0VTbXpGLS1lRlpYWkJNZ0FURVU?oc=5",
         "tags": [
           "Handelsblatt"
+        ]
+      },
+      {
+        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
+        "source": "Dosya Haber",
+        "publishedAt": "2026-12-05T11:04:00+00:00",
+        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
+        "tags": [
+          "Dosya Haber"
         ]
       },
       {
@@ -362,16 +372,6 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-09-17T07:00:00+00:00",
-        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
@@ -417,6 +417,16 @@
         ]
       },
       {
+        "title": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet - Cornelius Ober GmbH",
+        "source": "Cornelius Ober GmbH",
+        "publishedAt": "2026-12-07T08:00:00+00:00",
+        "summary": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet Cornelius Ober GmbH",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnY1d3NTdm9FNDYyYlRLS0hESTkyOTFfVW1sYmh6Qlk5YU1aLWcwSWVxZmNITU1USWJvdkNna1k0cnRISjhfWTU3WFE5akZmdEduRElOWVR5eTN4dXFlaWxLM1FDeGNmZTNpa1NDZ25FOFRKdVhuR3BXbzFFSm5Tc2xHYXdlWnhGQUwyWVFsc2Q?oc=5",
+        "tags": [
+          "Cornelius Ober GmbH"
+        ]
+      },
+      {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:26:13+00:00",
@@ -437,11 +447,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
@@ -484,16 +494,6 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
         "tags": [
           "a3BAU"
-        ]
-      },
-      {
-        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
-        "tags": [
-          "Siemens Press"
         ]
       }
     ]
