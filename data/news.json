@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:36:42.234831+00:00",
+  "generatedAt": "2026-12-18T19:25:40.635651+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -27,7 +27,7 @@
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
         "source": "Siemens Press",
-        "publishedAt": "2026-11-30T10:58:37+00:00",
+        "publishedAt": "2026-11-30T08:00:00+00:00",
         "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmpQZGdOdkZfb1drZWpDbGEtdDl4NEpoOWNkTFFvZWUwVVV5ZHpjeVBoVHhrR2tvR1Uxc21VT09NM2U2am90aTZGQmVyWS02eDJZYVZDVmJGRjhTVmpjWlZUam1zSWlQbTliakNfU014Q1R5dE82SjBBVF9LcFVIR2xXQVlHMmdRZFRCZDJfZUs3MzNlSDA5S0RBZzMzQmxEZUdXbTg1b18xRmpZUjFsUS1XSkw1VVA5WVlaNHV0VU5kQlEwWEZlMUUxNFJMUQ?oc=5",
         "tags": [
@@ -137,17 +137,6 @@
         ]
       },
       {
-        "title": "Hager Matter-Schaltersystem: Aufsteckmodul fürs Smart Home - elektro.net",
-        "source": "elektro.net",
-        "publishedAt": "2026-12-18T10:34:00+00:00",
-        "summary": "Hager Matter-Schaltersystem: Aufsteckmodul fürs Smart Home elektro.net",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yaWdTOUoyQlpRVTVUMmJVVW1RY2xlalFRVTV2eXVPZGRkb2w3WmU2X2VCM1RIeVZ6TW1ZaEFXVDRVSlJ3UkdWVVlEbmdmeUpNM0s1RFlaby1JSW1uT2w0enluU3dKTjAzVm55dEpZOWRmcFJiUFEw?oc=5",
-        "tags": [
-          "Hager",
-          "Smart Home"
-        ]
-      },
-      {
         "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-12-17T10:45:00+00:00",
@@ -243,6 +232,16 @@
         ]
       },
       {
+        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-10T12:30:00+00:00",
+        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
+        "tags": [
+          "Teltarif"
+        ]
+      },
+      {
         "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-07T20:16:23+00:00",
@@ -255,19 +254,9 @@
     ],
     "doors": [
       {
-        "title": "Tharisa Aktie: Reserven wachsen kräftig - AktienCheck.de",
-        "source": "AktienCheck.de",
-        "publishedAt": "2026-12-18T11:33:06+00:00",
-        "summary": "Tharisa Aktie: Reserven wachsen kräftig AktienCheck.de",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yVGRhNjA4elpfbmR4ZGRmR1UtTk9GTW1KZmtiLXlUelFKUHNwUkJwWjVJY3prdjJEeGxZQ01uSm1ncjdxalRWY2lrZi1GVjVvVzYzeGdoYjMycUVGXy1hZHpvcElJM1U0VEFMeHhUdlI5R3FPZTkzdFd3?oc=5",
-        "tags": [
-          "AktienCheck.de"
-        ]
-      },
-      {
         "title": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro - Handelsblatt",
         "source": "Handelsblatt",
-        "publishedAt": "2026-12-08T19:09:00+00:00",
+        "publishedAt": "2026-12-08T08:00:00+00:00",
         "summary": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro Handelsblatt",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODduanFfb3RhUjNDZzFpNUNKZUhEVFZIYmRwWjNZSVRXODRpS21weVJYdWRhOXpCNDZfbERyYl95VEc0SEUwMzY0eWpQc3pIcy1tMmJCMFhLS2Z0ZU1peVViQTVrVVo1R2pHenlubE9EaC1xUjd6bXBQNVcwZWM0NHFqeHNjWktsYWVDVnEzeXNuUDIyZWVUS0VTbXpGLS1lRlpYWkJNZ0FURVU?oc=5",
         "tags": [
@@ -373,6 +362,16 @@
         "tags": [
           "Apollo"
         ]
+      },
+      {
+        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-09-17T07:00:00+00:00",
+        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
+        "tags": [
+          "Apollo"
+        ]
       }
     ],
     "trends": [
@@ -425,16 +424,6 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
         "tags": [
           "Nachhaltigkeit"
-        ]
-      },
-      {
-        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
-        "source": "Logistik Heute",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
-        "tags": [
-          "KI"
         ]
       },
       {
@@ -495,6 +484,16 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
           "Siemens Press"
+        ]
+      },
+      {
+        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
+        "source": "Wirtschaftszeit",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "tags": [
+          "Wirtschaftszeit"
         ]
       }
     ]
