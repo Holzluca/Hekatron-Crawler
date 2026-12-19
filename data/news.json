@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:46:48.969862+00:00",
+  "generatedAt": "2026-12-19T20:47:21.142498+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,16 @@
     ],
     "pfs": [
       {
+        "title": "Amazon: X-sense 6er-Set smarte Rauchmelder - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-18T22:26:50+00:00",
+        "summary": "Amazon: X-sense 6er-Set smarte Rauchmelder n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdVE4c2dIT0xnbHctdkFUOVA3bU92aFI2RExrMFI5emhTV2hsTVExbGtOcFNNd2c4NGlpa2VCTndLSnp3dEp4Tk1XN3h3YmhWQ2hYWEwzSGpaUGwtMDdDOHpMU0kxUE1jMGx2eERZeTdfMVF6ZjA4ZnVpdWVMckNvbGRUT0t5eTJJbEg1YnRYa29NRmJ3ZWc?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
         "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-18T11:29:10+00:00",
@@ -137,6 +147,16 @@
         ]
       },
       {
+        "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-17T10:45:00+00:00",
+        "summary": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGpaejhHbHN3TjdEY1FjUWNDZTlPVVFnZjFUdlpoRmhWYmt0NHprQ1l3bjdHQk04R2lTNm92b2lWRndJZ0pxR0xBT0lHdTBVR3JrbUNVeHhLQ1VVS196VEg1YTRQS2FwUGdvU1RadHBTQ0J4RWNDUkFoY0ZzR1dCbA?oc=5",
+        "tags": [
+          "Teltarif"
+        ]
+      },
+      {
         "title": "Smarte Thermostate von Bosch, tado und Homematic: tink wirft sie nun im Set besonders billig raus - PC Games Hardware",
         "source": "PC Games Hardware",
         "publishedAt": "2026-12-16T19:35:00+00:00",
@@ -144,6 +164,16 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQmJXNEE2cjJvQmszSUZnLW55WWdGVThJRElqN1E1VmxxYzZZaktHZ1l2NDNvaHp6NW9HTjk5bjU1RWdNNmtKQ1c4XzRUMEZqZ3dDU2plWXpfWFI5bDZjTUh5ajdtcmxwblB4QXRJREpOaWp5bDVUOFdiVlRGUnhRVzN3blE2UTg5dWFWRFpLUHZZYnh1NDNvdXRHT2dIdkllUEp4VjZXMjVkMFV4TXpqX0MteGx6Wm12cVBjYmFIN0JBdw?oc=5",
         "tags": [
           "Bosch"
+        ]
+      },
+      {
+        "title": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-16T09:15:24+00:00",
+        "summary": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWN0NW8tY1psLXFxaFRvZnV5WUxEQTZrcDZaMDNlTnlSem1SSDhRcHJpaUY4bTdZWXhmRFBVQ29rYUxDY3dULWVhLTlvQ202czIzbGtjN3RHVTVleFEtREdUenU1cW1MbFJwemdZbFpkVHhzUkNqUkNnYkFrRk1lWWJDVENtMzlSMU81QTY1dFNxZk5KUEk5ZlFmX3hVYzVSLTRaS3ZiaHdfRVVmdG1tWXhSanlVeE9udngybVZadGQ?oc=5",
+        "tags": [
+          "Ei"
         ]
       },
       {
@@ -212,45 +242,13 @@
         ]
       },
       {
-        "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-07T20:16:23+00:00",
-        "summary": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXZmcWFiQVNPWHJFbmlLNmotajN3NkVZZl9CR3JWbXk5RGtibVFMN294Smh3Mml5bWtoM1ZBVF9GMUZfejhvdHp3cWJsQnBSYmF6bUZQWGhucC14WXAzZGlHSFVGVmtFd3RiUWgzS21ldm1nOHpJZnJqQUpybW90R1BSak0?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
-        "title": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue - Teltarif",
+        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-02T08:00:00+00:00",
-        "summary": "Weihnachten wird smart: Fast tausend Smart-Home-Deals von Bosch, eufy & Philips Hue Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcnl6Tlg4NlRFRktLWFFQbUJCOW9VS09ZMHRKMU9KR1hqSk1UYzE3MUhkTG1kX3pyTHlDbk9wZVJWWm0tRDQ1MnFMc3FOeHhRTFdfUzZ6VzlSMFZ2bk5nUDZMb01uTzljVTljOHBJLWJoQm8zc3VGV2lGaU0xYUE?oc=5",
+        "publishedAt": "2026-12-10T08:00:00+00:00",
+        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
         "tags": [
-          "Ei",
-          "Bosch"
-        ]
-      },
-      {
-        "title": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Bosch Smart Camera in Home Assistant | Push-Meldungen bald per Schalter abschalten SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYkF1Wk9sZVR5QUs4VERtQUpEWGZ4aW9NSzMzX2NUeHlQY2g5ZnJ2Nks3Q2hEWFVFdUlCeHpXOHk2SW51ZWVVajRYcW5BLW05V2ZOLTlDUWREdHpaVVgyQmxFTXZTRGVtMjVPbXJJZk12MUJhVjh3TWN6cFk5eE9uTlhhT1A2d2ptR09icmhWTWM?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
-        "title": "Bosch Smart Home Controller | Update bringt Verbindung am Speedport zurück - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-11-30T08:00:00+00:00",
-        "summary": "Bosch Smart Home Controller | Update bringt Verbindung am Speedport zurück SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUtSSVpoMS1QLUYxc0pRM3hpU0JNVl9PN00yU1FYLTI0M25aakFncFF2VTRvNUh1ZnNOMTJUMHc1WDd5QXJKRmt2RER0a2o5bmRjWFROX0JZeEtzTmdqSEU2T1J1U1NQVVdrNXRBdEVPaU02Z0I2Y2V2TFdaZVc3TFVZN2hkZw?oc=5",
-        "tags": [
-          "Bosch",
-          "Smart Home"
+          "Teltarif"
         ]
       }
     ],
