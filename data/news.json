@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:57:19.670920+00:00",
+  "generatedAt": "2026-12-19T01:54:28.355160+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,16 @@
     ],
     "pfs": [
       {
+        "title": "Amazon: X-sense 6er-Set smarte Rauchmelder - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-18T22:26:50+00:00",
+        "summary": "Amazon: X-sense 6er-Set smarte Rauchmelder n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdVE4c2dIT0xnbHctdkFUOVA3bU92aFI2RExrMFI5emhTV2hsTVExbGtOcFNNd2c4NGlpa2VCTndLSnp3dEp4Tk1XN3h3YmhWQ2hYWEwzSGpaUGwtMDdDOHpMU0kxUE1jMGx2eERZeTdfMVF6ZjA4ZnVpdWVMckNvbGRUT0t5eTJJbEg1YnRYa29NRmJ3ZWc?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
         "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-18T11:29:10+00:00",
@@ -232,23 +242,13 @@
         ]
       },
       {
-        "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-07T20:16:23+00:00",
-        "summary": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXZmcWFiQVNPWHJFbmlLNmotajN3NkVZZl9CR3JWbXk5RGtibVFMN294Smh3Mml5bWtoM1ZBVF9GMUZfejhvdHp3cWJsQnBSYmF6bUZQWGhucC14WXAzZGlHSFVGVmtFd3RiUWgzS21ldm1nOHpJZnJqQUpybW90R1BSak0?oc=5",
+        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-10T12:30:00+00:00",
+        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
         "tags": [
-          "Bosch"
-        ]
-      },
-      {
-        "title": "Rauch, Wasser und Kohlenmonoxid: X-Sense vernetzt Gefahrenmelder - ifun.de",
-        "source": "ifun.de",
-        "publishedAt": "2026-12-04T08:00:00+00:00",
-        "summary": "Rauch, Wasser und Kohlenmonoxid: X-Sense vernetzt Gefahrenmelder ifun.de",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV21vREd5OWJrMDBfenBYQXhna0dWTUF2bXhQVkNnclpNd2ZyNE9PSXpWeWU1ckxMRkhFRUNXWVBWUmVENzZKN1pHRHF0YVB0aUl6VlpWZFZ0RkRCbjczb3NjZUVvajlHOWp3aUhPWUhJbnlVeUUzX2VVV0NDVklQcVJBdDUtRGtuUW1Vcjh5RVk5WTNu?oc=5",
-        "tags": [
-          "X-Sense"
+          "Teltarif"
         ]
       }
     ],
