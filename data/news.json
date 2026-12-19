@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:19:06.714894+00:00",
+  "generatedAt": "2026-12-19T13:27:38.486336+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -65,16 +65,6 @@
         ]
       },
       {
-        "title": "Cybersecurity in Automatisierungslösungen für die Industrie - Siemens",
-        "source": "Siemens",
-        "publishedAt": "2026-11-04T16:41:54+00:00",
-        "summary": "Cybersecurity in Automatisierungslösungen für die Industrie Siemens",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3RUU09VWUlDMWZEU24wdzFoQ2s2V2VzZkh4RDNZVWxka3pwWTlxcnFybWtPZ3U1ZmR0VWs4WW9aN0ZXZnFUb1hOWGtTRGxiVmFoZGdCVFduMmx5Nk11WkhXS05DWFo0YXNpZzhxRU1HdC1BQ2xiUFhlcm1ZN3dOWThGQk8?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
-      {
         "title": "Globaler Schutz und Schutz 2026 - Siemens",
         "source": "Siemens",
         "publishedAt": "2026-10-03T07:00:00+00:00",
@@ -122,6 +112,16 @@
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
         "tags": [
           "Siemens"
+        ]
+      },
+      {
+        "title": "Diese Rauchmelder machen das Zuhause selbstständig sicher - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-06-04T07:00:00+00:00",
+        "summary": "Diese Rauchmelder machen das Zuhause selbstständig sicher Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWpyVS1SSHZkZFJzWlVJNTVJd3IzbEd2T1o1WWQwU3N2anhGdlRvV2V0VnhiOWpPZUJqelRiTGhvTDVlR2d4QWtJdVVzVDhsTWpNRVpHV2RyOHFWYi1fdFlDZW1BQWlTUmdZQzQ3MmRVY3pBeUYwSHFOUFgxdjdKcFV6U1VVZw?oc=5",
+        "tags": [
+          "Teltarif"
         ]
       }
     ],
@@ -244,7 +244,7 @@
       {
         "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-10T12:30:00+00:00",
+        "publishedAt": "2026-12-10T08:00:00+00:00",
         "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
         "tags": [
@@ -387,6 +387,16 @@
         ]
       },
       {
+        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
+        "source": "Merkur",
+        "publishedAt": "2026-12-09T12:00:00+00:00",
+        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0NxTGJmWWNlVUViWWFGZlVDd1NvQjVJdVgtd0NGNHNqUlVmOXZ5RkJkSVFFOGYxUFpvV21yd01oYkVUMnZfX3A5UlZVRW5QcTQtcHA3OHV0U0gyRU0ybG1aZElTcVRMeW53MXVZS3FselYzZ011NHpuelhITWtXcnR6THhJMzNNdFdyd19oS3E3amZUckhodDg4TFgwMG5uVkxsazYwX1RISWpxcXpVUHFxZm42SlgtX0RKSDZIQVZJMzdFOGFOMVlfUlFDOGxyaGVxYVJTclVmZw?oc=5",
+        "tags": [
+          "Merkur"
+        ]
+      },
+      {
         "title": "KI in der Immobilienwirtschaft: Fluch und Segen - a3BAU",
         "source": "a3BAU",
         "publishedAt": "2026-12-09T11:01:46+00:00",
@@ -394,6 +404,26 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1VHczJfc1VzbHNBRHFGM01fWFlHZFJaenhNeVFzV2NBbmlwR3dQeGRoLUdmVmhLdm0zUzg4M09oNmVvU0ZUNl80THRQXzJEODVLbXI3MHhvZEdHVF84clhUeHMzMm9kZUVpdQ?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - SAP News Center",
+        "source": "SAP News Center",
+        "publishedAt": "2026-12-09T08:00:00+00:00",
+        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude SAP News Center",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXJiT1d3Y0hpMF84cnhxLUtranZpNkpjc2dwbXFJWC15V3FndFl1SldmQ3hHZnZVVlM3WHhlQW05YU9kZ2dzSENsTElWVXFmLW9RVWJDRHhhbWFDTHZvc3BGVS1VMUh2VkRxR2dqWlNDamk2bE41ZFQwa2N2SWdaMm5ZYkVONU9aWE52X012d1BCMHlpWGRaaXF4X0NZR1BBWGl0UTc5NVl3QnJNRmkwaDd1dUJhSWhxQjRlMEZ3?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet - Cornelius Ober GmbH",
+        "source": "Cornelius Ober GmbH",
+        "publishedAt": "2026-12-07T08:00:00+00:00",
+        "summary": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet Cornelius Ober GmbH",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnY1d3NTdm9FNDYyYlRLS0hESTkyOTFfVW1sYmh6Qlk5YU1aLWcwSWVxZmNITU1USWJvdkNna1k0cnRISjhfWTU3WFE5akZmdEduRElOWVR5eTN4dXFlaWxLM1FDeGNmZTNpa1NDZ25FOFRKdVhuR3BXbzFFSm5Tc2xHYXdlWnhGQUwyWVFsc2Q?oc=5",
+        "tags": [
+          "Cornelius Ober GmbH"
         ]
       },
       {
@@ -407,13 +437,23 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
-        "source": "MOZ.de",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
+        "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Cybersicherheit: Cyber Resilience Act 2027 - Deutscher Presseindex",
+        "source": "Deutscher Presseindex",
+        "publishedAt": "2026-12-01T07:30:00+00:00",
+        "summary": "Cybersicherheit: Cyber Resilience Act 2027 Deutscher Presseindex",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
+        "tags": [
+          "Deutscher Presseindex"
         ]
       },
       {
@@ -427,6 +467,16 @@
         ]
       },
       {
+        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
+        "source": "kma Online",
+        "publishedAt": "2026-11-24T08:00:00+00:00",
+        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
+        "tags": [
+          "Gebäudeautomation"
+        ]
+      },
+      {
         "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - Legal Tribune Online",
         "source": "Legal Tribune Online",
         "publishedAt": "2026-11-23T08:00:00+00:00",
@@ -437,63 +487,13 @@
         ]
       },
       {
-        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
         "source": "a3BAU",
-        "publishedAt": "2026-11-19T08:00:00+00:00",
-        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
+        "publishedAt": "2026-11-20T13:43:08+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
         "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "qapture startet KI-Agent qentin für Gebäude - Trending Topics",
-        "source": "Trending Topics",
-        "publishedAt": "2026-11-13T08:00:00+00:00",
-        "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
-        "source": "Business Geomatics",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus - NIEDERLAUSITZ aktuell",
-        "source": "NIEDERLAUSITZ aktuell",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus NIEDERLAUSITZ aktuell",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHU2cDRBMzFRR25WM1dlWHdtSzBmeFJQTVBFLVFlbjM3TmNPNFRpQTNzbTZfYVAzMERCZzgxM2pNX2p3OUhKeTBaNm1WMU1ia2h4elhmV0paUVY4Rm5nZmhGTnlEcGNQTHNwY1RDRmRRQ3ZZc1AtUWZlcjI2SE04dGx5Y3haNWxUNkQ4VWRwTDlkR0ZEeHBlcnpFNDRwU04zS3l4V0NyX0IwRDRPQjBCaGFKWlhldGEtYXQ1RVUyODBVZDVmbTBVVVJPNVZYUmJzTDlVemhoeWRWcW1JSk8tOFJBbjFvYWhsRUhv?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Künstliche Intelligenz: London und Berlin wollen Militär-Zusammenarbeit auf KI ausweiten - Logistik Heute",
-        "source": "Logistik Heute",
-        "publishedAt": "2026-11-02T08:00:00+00:00",
-        "summary": "Künstliche Intelligenz: London und Berlin wollen Militär-Zusammenarbeit auf KI ausweiten Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMFVwa2JKXzdYNVdKcm00eFZvMDRCVnd1aUNfcFNROGZ0TmtWTnlxMTNPVXRzbGt4a1o3UExjMEhVQmwwSFpucmhWbkRNTWtRYXFOLUZuZjJyMGtYalV3UEJvMDg5TmFKU3NwRm5WQnpDdElxdlV6ZndMTFF0M0M0TjJwbS1hZUdPLWtXdnI5Ql8tQXBVcEtrY3MxNjRGdXNPVm9lVGV1UE9ySkUxczNHOGd0dklxRlJfRUtId1ZtU1c2MlN6ZldWek9GQzM?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "IT:U Innovation Lab: WIFI-Gebäude wird WKO Bildungscampus – KI und Robotik im Fokus - MeinBezirk.at",
-        "source": "MeinBezirk.at",
-        "publishedAt": "2026-10-13T07:00:00+00:00",
-        "summary": "IT:U Innovation Lab: WIFI-Gebäude wird WKO Bildungscampus – KI und Robotik im Fokus MeinBezirk.at",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ1JIUXpJUGZfa2FnSE9xWWNwM0UxQkFNRGlkSV9pN0Jla2N2WWJMS0hzWUV1ZFBueC1yNlN1RDJsZy1yOFdsajNLQUlWQWRHMXA2M0ZPMVN0cEJ5N2h1cnZzRXh1anI5cjFOaVVjZldCcnB1WUpsNks1ckc0TXFWSEVET0p0anl4cHNLWnpNVTZGNUl5RWFoZGdYWWluYkREbUNBVWEweHlXS21JTk1iV0I1TWFMNWt5Q2U4cGtwVkNlc3c?oc=5",
-        "tags": [
-          "KI"
+          "a3BAU"
         ]
       }
     ]
