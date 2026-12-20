@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:30:02.412278+00:00",
+  "generatedAt": "2026-12-20T19:30:18.783348+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -284,16 +284,6 @@
         ]
       },
       {
-        "title": "Apollo Research zufolge hat OpenAI den Zugang zu seinen Sicherheitstests eingeschränkt. - FourWeekMBA",
-        "source": "FourWeekMBA",
-        "publishedAt": "2026-12-04T08:00:00+00:00",
-        "summary": "Apollo Research zufolge hat OpenAI den Zugang zu seinen Sicherheitstests eingeschränkt. FourWeekMBA",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXhGQUMzNGVFQjFMMDdhNW1Pdl85Tk1OTTlHU05RcEZNWVRkVjFXWnd3dEdpNG5pVWREM1RkbzdiaHlhTFJpQTJXdGRMVDdoUEc5ZmdZMDFWMmU1U0JBcW5TMXpJVlVLbVB3Zy1XeVdzQzIyZ25uRUxRZzg5cnpJeVZ4Wnc3OWRzU2RTQWltVEJRZkxtYzNJOTl4NTdvNGplWTRWb0JRaVBMOGwtWGJnT3M0Z2EwaWhnMDhkOQ?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "OpenAI: externe Sicherheitsprüfung im Überblick - NeoTeo",
         "source": "NeoTeo",
         "publishedAt": "2026-11-19T08:00:00+00:00",
@@ -372,6 +362,16 @@
         "tags": [
           "Apollo"
         ]
+      },
+      {
+        "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-10-13T07:00:00+00:00",
+        "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
+        "tags": [
+          "Apollo"
+        ]
       }
     ],
     "trends": [
@@ -436,11 +436,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
