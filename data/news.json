@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:30:18.783348+00:00",
+  "generatedAt": "2026-12-20T22:42:12.079651+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -167,16 +167,6 @@
         ]
       },
       {
-        "title": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten - Caschys Blog",
-        "source": "Caschys Blog",
-        "publishedAt": "2026-12-16T09:15:24+00:00",
-        "summary": "Weihnachtsdeal: Vernetzte Rauchmelder zum Tiefpreis – nächste Chance womöglich erst in Monaten Caschys Blog",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWN0NW8tY1psLXFxaFRvZnV5WUxEQTZrcDZaMDNlTnlSem1SSDhRcHJpaUY4bTdZWXhmRFBVQ29rYUxDY3dULWVhLTlvQ202czIzbGtjN3RHVTVleFEtREdUenU1cW1MbFJwemdZbFpkVHhzUkNqUkNnYkFrRk1lWWJDVENtMzlSMU81QTY1dFNxZk5KUEk5ZlFmX3hVYzVSLTRaS3ZiaHdfRVVmdG1tWXhSanlVeE9udngybVZadGQ?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
         "title": "Bosch Smart Home Controller II | Kritische Lücke in der Matter-Bridge, ein Firmware-Update schließt sie - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-15T11:24:01+00:00",
@@ -249,6 +239,16 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
         "tags": [
           "Teltarif"
+        ]
+      },
+      {
+        "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-07T20:16:23+00:00",
+        "summary": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXZmcWFiQVNPWHJFbmlLNmotajN3NkVZZl9CR3JWbXk5RGtibVFMN294Smh3Mml5bWtoM1ZBVF9GMUZfejhvdHp3cWJsQnBSYmF6bUZQWGhucC14WXAzZGlHSFVGVmtFd3RiUWgzS21ldm1nOHpJZnJqQUpybW90R1BSak0?oc=5",
+        "tags": [
+          "Bosch"
         ]
       }
     ],
@@ -426,21 +426,11 @@
         ]
       },
       {
-        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
-        "source": "Logistik Heute",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
-        "source": "MOZ.de",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
+        "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
         ]
@@ -493,6 +483,16 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "tags": [
+          "a3BAU"
         ]
       }
     ]
