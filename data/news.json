@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:46:15.296629+00:00",
+  "generatedAt": "2026-12-21T08:17:14.830981+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -426,6 +426,16 @@
         ]
       },
       {
+        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
+        "source": "Logistik Heute",
+        "publishedAt": "2026-12-03T08:00:00+00:00",
+        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
         "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
         "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
@@ -483,16 +493,6 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
-        "source": "a3BAU",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
-        "tags": [
-          "a3BAU"
         ]
       }
     ]
