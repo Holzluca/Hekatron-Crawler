@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:17:14.830981+00:00",
+  "generatedAt": "2026-12-21T18:03:02.683343+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -202,7 +202,7 @@
       {
         "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
         "source": "Netz Trends",
-        "publishedAt": "2026-12-13T11:54:00+00:00",
+        "publishedAt": "2026-12-13T08:00:00+00:00",
         "summary": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen Netz Trends",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uTXFpdnNHNW5sYlJGRzJ3VDUzcDZKTWtmZUUyUVZnX3luVE5LRVhHTHFqQ1JZNzhLMzdJcnMxZmpCMXZ5YThqdnhKazBkR2V5S2t4RnhYTzdRYXpLcHNiWFFiRnczNENiNjBBQWpnUWJjRXlGVjcwcnBn?oc=5",
         "tags": [
@@ -406,6 +406,16 @@
         ]
       },
       {
+        "title": "München setzt Förderung für klimaneutrale Gebäude vorerst aus - it boltwise",
+        "source": "it boltwise",
+        "publishedAt": "2026-12-07T21:40:58+00:00",
+        "summary": "München setzt Förderung für klimaneutrale Gebäude vorerst aus it boltwise",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
+        "tags": [
+          "it boltwise"
+        ]
+      },
+      {
         "title": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet - Cornelius Ober GmbH",
         "source": "Cornelius Ober GmbH",
         "publishedAt": "2026-12-07T08:00:00+00:00",
@@ -426,13 +436,13 @@
         ]
       },
       {
-        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
-        "source": "Logistik Heute",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
+        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-12-02T08:00:00+00:00",
+        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
         "tags": [
-          "KI"
+          "AI"
         ]
       },
       {
@@ -481,16 +491,6 @@
         "publishedAt": "2026-11-23T08:00:00+00:00",
         "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate Legal Tribune Online",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "19. bis 21. November 2026, Hamburg - GET Nord 2026: Wie KI Gebäude und Handwerk transformiert - TGA+E Fachplaner",
-        "source": "TGA+E Fachplaner",
-        "publishedAt": "2026-11-21T08:00:00+00:00",
-        "summary": "19. bis 21. November 2026, Hamburg - GET Nord 2026: Wie KI Gebäude und Handwerk transformiert TGA+E Fachplaner",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
         "tags": [
           "KI"
         ]
