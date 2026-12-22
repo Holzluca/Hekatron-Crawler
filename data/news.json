@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:03:02.683343+00:00",
+  "generatedAt": "2026-12-22T00:55:05.458874+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -65,6 +65,16 @@
         ]
       },
       {
+        "title": "Cybersecurity in Automatisierungslösungen für die Industrie - Siemens",
+        "source": "Siemens",
+        "publishedAt": "2026-11-04T16:41:54+00:00",
+        "summary": "Cybersecurity in Automatisierungslösungen für die Industrie Siemens",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3RUU09VWUlDMWZEU24wdzFoQ2s2V2VzZkh4RDNZVWxka3pwWTlxcnFybWtPZ3U1ZmR0VWs4WW9aN0ZXZnFUb1hOWGtTRGxiVmFoZGdCVFduMmx5Nk11WkhXS05DWFo0YXNpZzhxRU1HdC1BQ2xiUFhlcm1ZN3dOWThGQk8?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
         "title": "Globaler Schutz und Schutz 2026 - Siemens",
         "source": "Siemens",
         "publishedAt": "2026-10-03T07:00:00+00:00",
@@ -113,35 +123,25 @@
         "tags": [
           "Siemens"
         ]
-      },
-      {
-        "title": "Neue IoT-Brandmelder präsentiert - buildingtimes.at",
-        "source": "buildingtimes.at",
-        "publishedAt": "2026-07-02T07:00:00+00:00",
-        "summary": "Neue IoT-Brandmelder präsentiert buildingtimes.at",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rRmhpVUJOYkwtZkNHQXlobHFrTVo0QlMzNG1VOURhTU5FekxmV21JaU5ieVNpVkM5a2s0eG5nZDhDRzZRRUJyQ3I4R3BiSFlmdGY1UGNBNTNOaEw4SThXZXEwQXlKX2w5QXJyVjFmckdqMEZQRTdGdzRILXlwQQ?oc=5",
-        "tags": [
-          "buildingtimes.at"
-        ]
       }
     ],
     "pfs": [
+      {
+        "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
+        "source": "SmarthomeAssistent",
+        "publishedAt": "2026-12-21T08:49:53+00:00",
+        "summary": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € SmarthomeAssistent",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGg0UXU2eHMwZUd0djJmQmh4YjBNUW15NkpMTG1CVnlvdkI4Ym0ydlNNdjdwTXFaQmxETjU3dG41UjM0OEtOYU1CN3B1b01mQUt6Y0drOFhJSllDZnBqRi1WcGwzTFJqQy1EZzhiR3RNN3VVVHhLSjBBQ0h5UFp0SWxR?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
       {
         "title": "Amazon: X-sense smarte Rauchmelder mit Basisstation - n-tv.de",
         "source": "n-tv.de",
         "publishedAt": "2026-12-19T20:23:34+00:00",
         "summary": "Amazon: X-sense smarte Rauchmelder mit Basisstation n-tv.de",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFBLSTY1aElkdjZPQlBwUnpTa0ZybWhMS2F2cWV1UG5FdU9neGNiM0pqa1RHM08zWVhUOWxmVmt3ZlFiWTFUbHNnXzJoT1JZN0xJZHNZV1M2dFAzZlg4WWkxbkhFSXlwZTNQa3QwZXFrRTNrTENhUkpDUzRxbzctbzNTdkxpekxhZ1ZIYW02c1Z4WEdYNmlnWl8yb21VRHJhTWc?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
-      },
-      {
-        "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-18T11:29:10+00:00",
-        "summary": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGg0UXU2eHMwZUd0djJmQmh4YjBNUW15NkpMTG1CVnlvdkI4Ym0ydlNNdjdwTXFaQmxETjU3dG41UjM0OEtOYU1CN3B1b01mQUt6Y0drOFhJSllDZnBqRi1WcGwzTFJqQy1EZzhiR3RNN3VVVHhLSjBBQ0h5UFp0SWxR?oc=5",
         "tags": [
           "X-Sense"
         ]
@@ -154,6 +154,16 @@
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGpaejhHbHN3TjdEY1FjUWNDZTlPVVFnZjFUdlpoRmhWYmt0NHprQ1l3bjdHQk04R2lTNm92b2lWRndJZ0pxR0xBT0lHdTBVR3JrbUNVeHhLQ1VVS196VEg1YTRQS2FwUGdvU1RadHBTQ0J4RWNDUkFoY0ZzR1dCbA?oc=5",
         "tags": [
           "Teltarif"
+        ]
+      },
+      {
+        "title": "Noch vor Weihnachten da: Amazons Echo Show 15 ist jetzt deutlich günstiger - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-17T09:15:00+00:00",
+        "summary": "Noch vor Weihnachten da: Amazons Echo Show 15 ist jetzt deutlich günstiger Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnQ1SS16Z0M2eEN1U2Fwa1ZMaU1mN1RvS1V5RXRIdjdnbE1iOU0xNG1LRHowblhmbDVac3BEdnkybXhXQnFaZUpJR3ItejFlSjEyOXF4YmhQYW9TTldmdkV5Uk9ob3kzSi0zVU9acW9rX2pEb2RjWEJBOTZKOTh3b1N6NU1kMnBYbEVzbQ?oc=5",
+        "tags": [
+          "Ei"
         ]
       },
       {
@@ -239,16 +249,6 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
         "tags": [
           "Teltarif"
-        ]
-      },
-      {
-        "title": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-07T20:16:23+00:00",
-        "summary": "Bosch, Siemens und Neff ohne Cloud | Homey Pro startet Spülmaschine, Waschmaschine und Kaffee jetzt lokal SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXZmcWFiQVNPWHJFbmlLNmotajN3NkVZZl9CR3JWbXk5RGtibVFMN294Smh3Mml5bWtoM1ZBVF9GMUZfejhvdHp3cWJsQnBSYmF6bUZQWGhucC14WXAzZGlHSFVGVmtFd3RiUWgzS21ldm1nOHpJZnJqQUpybW90R1BSak0?oc=5",
-        "tags": [
-          "Bosch"
         ]
       }
     ],
@@ -376,13 +376,23 @@
     ],
     "trends": [
       {
-        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur",
-        "source": "Merkur",
+        "title": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer - energiezukunft",
+        "source": "energiezukunft",
+        "publishedAt": "2026-12-10T05:03:08+00:00",
+        "summary": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer energiezukunft",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYXVWbVlJWjNObFRHM3dBQWxZdmY0clJObUNmTy1vRWlMVFNMNHBPbGFpV2w3VllTTXhKZ0ZGVmc2anFGZ1lRRXNsY3NkRGk5WTVCcmhWaTFRcUpWOHh0aV9JQXBwOFJLc25seFdvcUstUVd6OGlwUFpXaF9wZw?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur.de",
+        "source": "Merkur.de",
         "publishedAt": "2026-12-09T12:00:00+00:00",
-        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur",
+        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur.de",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0NxTGJmWWNlVUViWWFGZlVDd1NvQjVJdVgtd0NGNHNqUlVmOXZ5RkJkSVFFOGYxUFpvV21yd01oYkVUMnZfX3A5UlZVRW5QcTQtcHA3OHV0U0gyRU0ybG1aZElTcVRMeW53MXVZS3FselYzZ011NHpuelhITWtXcnR6THhJMzNNdFdyd19oS3E3amZUckhodDg4TFgwMG5uVkxsazYwX1RISWpxcXpVUHFxZm42SlgtX0RKSDZIQVZJMzdFOGFOMVlfUlFDOGxyaGVxYVJTclVmZw?oc=5",
         "tags": [
-          "Merkur"
+          "Merkur.de"
         ]
       },
       {
@@ -463,16 +473,6 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
         "tags": [
           "Deutscher Presseindex"
-        ]
-      },
-      {
-        "title": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau - Blick",
-        "source": "Blick",
-        "publishedAt": "2026-11-25T08:00:00+00:00",
-        "summary": "US-Tech-Gigant Anthropic krallt sich Zürcher Prestigebau Blick",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmNTSHlONXpJcWR1UTZONGpmUGNfcDlKZ3VVckZRbE5VbGVmMjZLdTF0OUpWb0x3N3N3Z3A5THNaT1p4TkFyXzhYUEJLT3JkRzVMQW9FeVRUYlAwdmtrWWFnYkFIQ2VodlRJQ3lZdm0wbjRyalhHMUVQNzJnYTI4RFBpbjlya1VvSjkwdHo0RkloclpCUFk2U0tKT0JBNHFmdlp2bEhhbw?oc=5",
-        "tags": [
-          "Blick"
         ]
       },
       {
