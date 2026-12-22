@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:14:24.245979+00:00",
+  "generatedAt": "2026-12-22T15:11:38.587624+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,16 @@
     ],
     "pfs": [
       {
+        "title": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer - FOCUS online",
+        "source": "FOCUS online",
+        "publishedAt": "2026-12-22T12:31:00+00:00",
+        "summary": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer FOCUS online",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVTNMNnM3Q0tnci1oek14NTEwTXFRNUI3anUtVkJTQklsRUNmTk91TVJvRVlianlaNjhndGVNRUl1WElyc3o0LVl5Nldxckc4bTBvSmJISmtERU9SVV9yanB4UndraFRibmlGZnZ1YlpZUjV6YWdQMVRwb3pBOG5yTnFHUFhoX2tuNUhHMW0ySjNodnJfQWxVaW1objZpSUJGU25ReFBhR0QxNi1rcW1BN05xLUVkOGlwR0VJaWVTY0JUb0gza3ltWW5wZF80QUdOWW9rdUl6ZzhwQXd3TlEyY1pjbjdabEZrQUFQVw?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
         "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
         "publishedAt": "2026-12-21T08:49:53+00:00",
@@ -224,19 +234,9 @@
       {
         "title": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-11T08:40:00+00:00",
+        "publishedAt": "2026-12-11T08:00:00+00:00",
         "summary": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? Teltarif",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR01fNEQwaFBBSHlzSlhzUkpDY2taazc4al9GaS10TG81eEpNaHEwM3ZXQW03T3ZDb296MzhSZjgtbDBvZHV4VlpNNG5ISWJSSHNaNWhPNXBYMEZKQUQydzhMVzQwM0R3a0hUcXBaZUp0cm5naldpRkhiSFBMMGNTNFVR?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
-        "title": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen - BILD",
-        "source": "BILD",
-        "publishedAt": "2026-12-11T08:00:00+00:00",
-        "summary": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen BILD",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDh3LUx2TU1GOUt2TENWRUxJc3ROdmdDWmFqRDJfbHJJOVBDR3R3NGxqaWZtdEV1d1FqeFVLeEZlYlhUdDE4bFhyZlJ1Ukl1Nm52OG85YmktUmJ6XzZsUHBOZVJWbHZPY1ZISHpNcFBSRF9rVk05WUI2dC1zVmI3Sw?oc=5",
         "tags": [
           "Ei"
         ]
@@ -294,6 +294,16 @@
         ]
       },
       {
+        "title": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine - marineforum",
+        "source": "marineforum",
+        "publishedAt": "2026-11-19T07:59:49+00:00",
+        "summary": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine marineforum",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
+        "tags": [
+          "marineforum"
+        ]
+      },
+      {
         "title": "Apollo und Victory Capital kooperieren, um Privatanlegern Zugang zu privaten Märkten zu ermöglichen - MarketScreener Schweiz",
         "source": "MarketScreener Schweiz",
         "publishedAt": "2026-11-16T13:30:50+00:00",
@@ -334,16 +344,6 @@
         ]
       },
       {
-        "title": "Apollo Global Management Aktie: Mizuho startet mit Outperform und nennt 145 Dollar Kursziel - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "Apollo Global Management Aktie: Mizuho startet mit Outperform und nennt 145 Dollar Kursziel Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbW5sUzdpcW10Qlp4RWMyS2JQWXB5YWZ0WnlKcm82UHUxcXlKaC1DYkZFRktQVGo2R0prMXQ2RzFWRjdaMnQ2dWtSVDRuQmFzQWloOTZZWkltQkp1ZV9oSkI0cXJlNlV4LURhLUdHQkI5NXphcURUNjNjbnJvX3pNOU1nM1BTbnlmRHU4cno0YjM0emo5bTMzRkRZNEl6Z09jMTByRTNZUlM0amxZbjhBRVMyNFZqWUJ1UHlDelZPTQ?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "Völlige Wende bei easyJet: Der Fonds Apollo (nicht Castlelake) übernimmt die Führung und strebt ein Treueprogramm sowie Premium-Dienstleistungen an - The Flight Club",
         "source": "The Flight Club",
         "publishedAt": "2026-11-14T08:00:00+00:00",
@@ -376,16 +376,6 @@
     ],
     "trends": [
       {
-        "title": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer - energiezukunft",
-        "source": "energiezukunft",
-        "publishedAt": "2026-12-10T05:03:08+00:00",
-        "summary": "Urbane Hitze sichtbar machen mit KI: Klimavorhersage fürs Wohnzimmer energiezukunft",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zYXVWbVlJWjNObFRHM3dBQWxZdmY0clJObUNmTy1vRWlMVFNMNHBPbGFpV2w3VllTTXhKZ0ZGVmc2anFGZ1lRRXNsY3NkRGk5WTVCcmhWaTFRcUpWOHh0aV9JQXBwOFJLc25seFdvcUstUVd6OGlwUFpXaF9wZw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
         "title": "KI in der Immobilienwirtschaft: Fluch und Segen - a3BAU",
         "source": "a3BAU",
         "publishedAt": "2026-12-09T11:01:46+00:00",
@@ -416,23 +406,13 @@
         ]
       },
       {
-        "title": "München setzt Förderung für klimaneutrale Gebäude vorerst aus - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-12-07T21:40:58+00:00",
-        "summary": "München setzt Förderung für klimaneutrale Gebäude vorerst aus it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
-        "tags": [
-          "it boltwise"
-        ]
-      },
-      {
-        "title": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet - Cornelius Ober GmbH",
-        "source": "Cornelius Ober GmbH",
+        "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
+        "source": "t3n",
         "publishedAt": "2026-12-07T08:00:00+00:00",
-        "summary": "Cyberangriff auf Kühlanlagen: Was die BSI-Empfehlung für Ihre Steuerungen bedeutet Cornelius Ober GmbH",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnY1d3NTdm9FNDYyYlRLS0hESTkyOTFfVW1sYmh6Qlk5YU1aLWcwSWVxZmNITU1USWJvdkNna1k0cnRISjhfWTU3WFE5akZmdEduRElOWVR5eTN4dXFlaWxLM1FDeGNmZTNpa1NDZ25FOFRKdVhuR3BXbzFFSm5Tc2xHYXdlWnhGQUwyWVFsc2Q?oc=5",
+        "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
         "tags": [
-          "Cornelius Ober GmbH"
+          "KI"
         ]
       },
       {
@@ -446,13 +426,13 @@
         ]
       },
       {
-        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-12-02T08:00:00+00:00",
-        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
+        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
+        "source": "Logistik Heute",
+        "publishedAt": "2026-12-03T08:00:00+00:00",
+        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
         "tags": [
-          "AI"
+          "KI"
         ]
       },
       {
@@ -486,13 +466,33 @@
         ]
       },
       {
-        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - Legal Tribune Online",
-        "source": "Legal Tribune Online",
+        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
+        "source": "LTO.de",
         "publishedAt": "2026-11-23T08:00:00+00:00",
-        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate Legal Tribune Online",
+        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate LTO.de",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "19. bis 21. November 2026, Hamburg - GET Nord 2026: Wie KI Gebäude und Handwerk transformiert - TGA+E Fachplaner",
+        "source": "TGA+E Fachplaner",
+        "publishedAt": "2026-11-21T08:00:00+00:00",
+        "summary": "19. bis 21. November 2026, Hamburg - GET Nord 2026: Wie KI Gebäude und Handwerk transformiert TGA+E Fachplaner",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "tags": [
+          "a3BAU"
         ]
       }
     ]
