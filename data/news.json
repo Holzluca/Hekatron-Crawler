@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:11:38.587624+00:00",
+  "generatedAt": "2026-12-22T20:56:13.728388+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -12,6 +12,16 @@
         "tags": [
           "Siemens",
           "Brandschutz"
+        ]
+      },
+      {
+        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-12-10T08:00:00+00:00",
+        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
+        "tags": [
+          "Siemens"
         ]
       },
       {
@@ -113,19 +123,19 @@
         "tags": [
           "Siemens"
         ]
-      },
-      {
-        "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
-        "source": "Baulinks",
-        "publishedAt": "2026-07-13T07:00:00+00:00",
-        "summary": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt Baulinks",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
-        "tags": [
-          "Siemens"
-        ]
       }
     ],
     "pfs": [
+      {
+        "title": "Bosch und Buderus: Offizielle APIs für Wärmepumpen - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-22T15:30:13+00:00",
+        "summary": "Bosch und Buderus: Offizielle APIs für Wärmepumpen Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBnNWJrdGV5cVRIR0VlSFZZOUM3SkhjdDRkVnl0bi1HTlJBVTMwTFFQWER3RGF3RlJlT0VmRVc0UmJhdmNEVHBUdDN3Q01zS29TTjdYOWNZckJjdTRvRHVicUxpa2I2aThrdWtqbEs1WVktRUd0UE5lQVBja041MlV1MTJnaUo0?oc=5",
+        "tags": [
+          "Bosch"
+        ]
+      },
       {
         "title": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer - FOCUS online",
         "source": "FOCUS online",
@@ -239,16 +249,6 @@
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR01fNEQwaFBBSHlzSlhzUkpDY2taazc4al9GaS10TG81eEpNaHEwM3ZXQW03T3ZDb296MzhSZjgtbDBvZHV4VlpNNG5ISWJSSHNaNWhPNXBYMEZKQUQydzhMVzQwM0R3a0hUcXBaZUp0cm5naldpRkhiSFBMMGNTNFVR?oc=5",
         "tags": [
           "Ei"
-        ]
-      },
-      {
-        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-10T08:00:00+00:00",
-        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
-        "tags": [
-          "Teltarif"
         ]
       }
     ],
