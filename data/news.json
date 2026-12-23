@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-23T00:59:18.833618+00:00",
+  "generatedAt": "2026-12-23T06:57:58.504053+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
+      {
+        "title": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online - RTL.de",
+        "source": "RTL.de",
+        "publishedAt": "2026-12-15T08:00:00+00:00",
+        "summary": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online RTL.de",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WR01rdE1MQzVqRTVRdW10bTloaHpJYV9YT3JaTWJpVDVldEk5b0xLN3VSMjk5ZEdRal91VWV2MG00N0tWRThFbUhQZXVfczNvcE9vczd1NnhETXVzSTkxbmR1ZTVLZ000dGc?oc=5",
+        "tags": [
+          "RTL.de"
+        ]
+      },
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
         "source": "SAVE AG",
@@ -12,6 +22,16 @@
         "tags": [
           "Siemens",
           "Brandschutz"
+        ]
+      },
+      {
+        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-12-10T08:00:00+00:00",
+        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
+        "tags": [
+          "Siemens"
         ]
       },
       {
@@ -103,39 +123,9 @@
         "tags": [
           "Honeywell"
         ]
-      },
-      {
-        "title": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel - ingenieur.de",
-        "source": "ingenieur.de",
-        "publishedAt": "2026-07-28T07:00:00+00:00",
-        "summary": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel ingenieur.de",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2s2clVhdjVtTzZ3Q1VFQUZiNkFySWhJS2dTZW10V3VwNmJZUGxaWFdLOXRMRmpzTnpzMmdjellENXlXXy1zZEY5eU93Zk13Z2x2YWh4X3l1cTVVZ3VPZ0pybWJKQjczQTJiLTN4QlJCNXZvUjZjb0ZyZkhvM0FRLUZpYmVhOWw5dXJhWHd5NF9QN2I3bmFmQXZhengzOE5fczQxSVhGMGZjYjJJc0c4Q0NoMkptQjJzcjFMR1VQQTJfeGdBY1FqZ1lVbDBSVHlkcFpaNW55YmQxUWlCZEhv?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
-      {
-        "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
-        "source": "Baulinks",
-        "publishedAt": "2026-07-13T07:00:00+00:00",
-        "summary": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt Baulinks",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
-        "tags": [
-          "Siemens"
-        ]
       }
     ],
     "pfs": [
-      {
-        "title": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung - Netzwelt",
-        "source": "Netzwelt",
-        "publishedAt": "2026-12-23T00:18:10+00:00",
-        "summary": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung Netzwelt",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USVlReVBtM2oyZmdXSFpKZGtVMXlPR283U2d4Rzk5SGtLazQ1bzl2OVdqQmllbWtLVXFzcmNqcVRFcXVGdFU4eFdSQVBKVjBZMkxuOHNlWDIxMTl5SndjZGlKdVNxemg4YS1wRkdTd3V4TTBSNVBN?oc=5",
-        "tags": [
-          "Netzwelt"
-        ]
-      },
       {
         "title": "Bosch und Buderus: Offizielle APIs für Wärmepumpen - Caschys Blog",
         "source": "Caschys Blog",
@@ -174,6 +164,16 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFBLSTY1aElkdjZPQlBwUnpTa0ZybWhMS2F2cWV1UG5FdU9neGNiM0pqa1RHM08zWVhUOWxmVmt3ZlFiWTFUbHNnXzJoT1JZN0xJZHNZV1M2dFAzZlg4WWkxbkhFSXlwZTNQa3QwZXFrRTNrTENhUkpDUzRxbzctbzNTdkxpekxhZ1ZIYW02c1Z4WEdYNmlnWl8yb21VRHJhTWc?oc=5",
         "tags": [
           "X-Sense"
+        ]
+      },
+      {
+        "title": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung - Netzwelt",
+        "source": "Netzwelt",
+        "publishedAt": "2026-12-19T17:47:44+00:00",
+        "summary": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung Netzwelt",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USVlReVBtM2oyZmdXSFpKZGtVMXlPR283U2d4Rzk5SGtLazQ1bzl2OVdqQmllbWtLVXFzcmNqcVRFcXVGdFU4eFdSQVBKVjBZMkxuOHNlWDIxMTl5SndjZGlKdVNxemg4YS1wRkdTd3V4TTBSNVBN?oc=5",
+        "tags": [
+          "Netzwelt"
         ]
       },
       {
@@ -219,6 +219,16 @@
         ]
       },
       {
+        "title": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online - RTL.de",
+        "source": "RTL.de",
+        "publishedAt": "2026-12-15T08:00:00+00:00",
+        "summary": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online RTL.de",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WR01rdE1MQzVqRTVRdW10bTloaHpJYV9YT3JaTWJpVDVldEk5b0xLN3VSMjk5ZEdRal91VWV2MG00N0tWRThFbUhQZXVfczNvcE9vczd1NnhETXVzSTkxbmR1ZTVLZ000dGc?oc=5",
+        "tags": [
+          "Ei"
+        ]
+      },
+      {
         "title": "Bosch Heizkörper-Thermostat ermöglicht automatischen hydraulischen Abgleich - Baulinks",
         "source": "Baulinks",
         "publishedAt": "2026-12-15T06:38:20+00:00",
@@ -237,18 +247,6 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTNBb3dlbVJXdTVSdUdtRWZseEJlVnZJRFpHVGVUR0hMUkdkY0xhUWU1dGpMS2JodGJ1VlJBNDdUQTJyWHQ4V0dRVS1XOUlwaDFHR1lNYnVOM19lMUx6YmNiaDR1SFlmM21ZNTVZaVIzRG5tSXBHR1VnelJmZk5icUhFcXZQbVNJTW9aci1rVGN6UQ?oc=5",
         "tags": [
           "Ei"
-        ]
-      },
-      {
-        "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
-        "source": "Netz Trends",
-        "publishedAt": "2026-12-13T08:00:00+00:00",
-        "summary": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen Netz Trends",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uTXFpdnNHNW5sYlJGRzJ3VDUzcDZKTWtmZUUyUVZnX3luVE5LRVhHTHFqQ1JZNzhLMzdJcnMxZmpCMXZ5YThqdnhKazBkR2V5S2t4RnhYTzdRYXpLcHNiWFFiRnczNENiNjBBQWpnUWJjRXlGVjcwcnBn?oc=5",
-        "tags": [
-          "Ei",
-          "Bosch",
-          "Smart Home"
         ]
       }
     ],
@@ -314,16 +312,6 @@
         ]
       },
       {
-        "title": "Apollo und Victory Capital kooperieren, um Privatanlegern Zugang zu privaten Märkten zu ermöglichen - MarketScreener Schweiz",
-        "source": "MarketScreener Schweiz",
-        "publishedAt": "2026-11-16T13:30:50+00:00",
-        "summary": "Apollo und Victory Capital kooperieren, um Privatanlegern Zugang zu privaten Märkten zu ermöglichen MarketScreener Schweiz",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSloyVEhGR0tzQ2ZvcXJqbDZFV1d0cHN3RW5kY2xHLWZUMXYzTHhZeGhYVnRydUZSczRxMnNDb2JKbXJLUm9tWEE5ZUhVRXF3dFR2b1FVa0VJMFBaS0dtZTkzMzFYSmx5aTRZVFVZdG5LM01BZGFra0VGZURxay1fTllkcjBSMDNiZDlpX3paOHJCWWotRjFhUE5oNU42QlBnZ3ZnMzNQVU83MTQyMzVuRG90QU9WbGV2UmFrT01PQVBiMHRQTDF6ZUNCR2d0VjhwclRxcW9PLS1DaG1pUU0zU0U3UTNIOGZIb1QzRGtKSVhZbjN0Q3hiM3RR?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "Unsere erste Phase eingebetteter Prüfungen - OpenAI",
         "source": "OpenAI",
         "publishedAt": "2026-11-16T08:00:00+00:00",
@@ -369,6 +357,16 @@
         "publishedAt": "2026-11-10T08:00:00+00:00",
         "summary": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World e-fundresearch.com",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZDaG5IT3czNmZxMWF3czAtUmxLcjBVOHVBT0VMckw3TXEtbDJaLWhpZjhSb3E1ZFRqcjNpdHhhRG1aUVBQYy1NR0NIUG5qT2s1RnNMeGxsWHBBYWNySXpoRnNZZ3hXODNNZVA3TUNhbFByMzVwM21BOThzWDBZTlN6Yjl4RC02eHpPQldvM1BDTmsxZHY4VEVsZDVPNGRCNlFCZ2M1enVrbW1fU3FKc0tRX3R1MWU5TEVYTkdYdEFOWWc4MGdVUlhVQkUtTWF6WjVGUEtUTzJzdEg3OU44QXZ1ZlB2MkhI?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-10-13T07:00:00+00:00",
+        "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -436,11 +434,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
