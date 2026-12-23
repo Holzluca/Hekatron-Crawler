@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:57:58.504053+00:00",
+  "generatedAt": "2026-12-23T14:40:58.989189+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -167,16 +167,6 @@
         ]
       },
       {
-        "title": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung - Netzwelt",
-        "source": "Netzwelt",
-        "publishedAt": "2026-12-19T17:47:44+00:00",
-        "summary": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung Netzwelt",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USVlReVBtM2oyZmdXSFpKZGtVMXlPR283U2d4Rzk5SGtLazQ1bzl2OVdqQmllbWtLVXFzcmNqcVRFcXVGdFU4eFdSQVBKVjBZMkxuOHNlWDIxMTl5SndjZGlKdVNxemg4YS1wRkdTd3V4TTBSNVBN?oc=5",
-        "tags": [
-          "Netzwelt"
-        ]
-      },
-      {
         "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
         "source": "Teltarif",
         "publishedAt": "2026-12-17T10:45:00+00:00",
@@ -247,6 +237,18 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTNBb3dlbVJXdTVSdUdtRWZseEJlVnZJRFpHVGVUR0hMUkdkY0xhUWU1dGpMS2JodGJ1VlJBNDdUQTJyWHQ4V0dRVS1XOUlwaDFHR1lNYnVOM19lMUx6YmNiaDR1SFlmM21ZNTVZaVIzRG5tSXBHR1VnelJmZk5icUhFcXZQbVNJTW9aci1rVGN6UQ?oc=5",
         "tags": [
           "Ei"
+        ]
+      },
+      {
+        "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
+        "source": "Netz Trends",
+        "publishedAt": "2026-12-13T08:00:00+00:00",
+        "summary": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen Netz Trends",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uTXFpdnNHNW5sYlJGRzJ3VDUzcDZKTWtmZUUyUVZnX3luVE5LRVhHTHFqQ1JZNzhLMzdJcnMxZmpCMXZ5YThqdnhKazBkR2V5S2t4RnhYTzdRYXpLcHNiWFFiRnczNENiNjBBQWpnUWJjRXlGVjcwcnBn?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch",
+          "Smart Home"
         ]
       }
     ],
@@ -384,16 +386,6 @@
         ]
       },
       {
-        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur.de",
-        "source": "Merkur.de",
-        "publishedAt": "2026-12-09T08:00:00+00:00",
-        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur.de",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0NxTGJmWWNlVUViWWFGZlVDd1NvQjVJdVgtd0NGNHNqUlVmOXZ5RkJkSVFFOGYxUFpvV21yd01oYkVUMnZfX3A5UlZVRW5QcTQtcHA3OHV0U0gyRU0ybG1aZElTcVRMeW53MXVZS3FselYzZ011NHpuelhITWtXcnR6THhJMzNNdFdyd19oS3E3amZUckhodDg4TFgwMG5uVkxsazYwX1RISWpxcXpVUHFxZm42SlgtX0RKSDZIQVZJMzdFOGFOMVlfUlFDOGxyaGVxYVJTclVmZw?oc=5",
-        "tags": [
-          "Merkur.de"
-        ]
-      },
-      {
         "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - SAP News Center",
         "source": "SAP News Center",
         "publishedAt": "2026-12-09T08:00:00+00:00",
@@ -409,16 +401,6 @@
         "publishedAt": "2026-12-07T08:00:00+00:00",
         "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
-        "source": "Logistik Heute",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
         "tags": [
           "KI"
         ]
@@ -444,26 +426,6 @@
         ]
       },
       {
-        "title": "Cybersicherheit: Cyber Resilience Act 2027 - Deutscher Presseindex",
-        "source": "Deutscher Presseindex",
-        "publishedAt": "2026-12-01T07:30:00+00:00",
-        "summary": "Cybersicherheit: Cyber Resilience Act 2027 Deutscher Presseindex",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
-        "tags": [
-          "Deutscher Presseindex"
-        ]
-      },
-      {
-        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
-        "source": "kma Online",
-        "publishedAt": "2026-11-24T08:00:00+00:00",
-        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
-        "tags": [
-          "Gebäudeautomation"
-        ]
-      },
-      {
         "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
         "source": "LTO.de",
         "publishedAt": "2026-11-23T08:00:00+00:00",
@@ -484,13 +446,53 @@
         ]
       },
       {
-        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
+        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
         "source": "a3BAU",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "publishedAt": "2026-11-19T08:00:00+00:00",
+        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
         "tags": [
-          "a3BAU"
+          "KI"
+        ]
+      },
+      {
+        "title": "qapture startet KI-Agent qentin für Gebäude - Trending Topics",
+        "source": "Trending Topics",
+        "publishedAt": "2026-11-13T08:00:00+00:00",
+        "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
+        "source": "Business Geomatics",
+        "publishedAt": "2026-11-12T08:00:00+00:00",
+        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus - NIEDERLAUSITZ aktuell",
+        "source": "NIEDERLAUSITZ aktuell",
+        "publishedAt": "2026-11-12T08:00:00+00:00",
+        "summary": "KI-Scanner für Gebäude gewinnt BTU-Transferpreis in Cottbus NIEDERLAUSITZ aktuell",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHU2cDRBMzFRR25WM1dlWHdtSzBmeFJQTVBFLVFlbjM3TmNPNFRpQTNzbTZfYVAzMERCZzgxM2pNX2p3OUhKeTBaNm1WMU1ia2h4elhmV0paUVY4Rm5nZmhGTnlEcGNQTHNwY1RDRmRRQ3ZZc1AtUWZlcjI2SE04dGx5Y3haNWxUNkQ4VWRwTDlkR0ZEeHBlcnpFNDRwU04zS3l4V0NyX0IwRDRPQjBCaGFKWlhldGEtYXQ1RVUyODBVZDVmbTBVVVJPNVZYUmJzTDlVemhoeWRWcW1JSk8tOFJBbjFvYWhsRUhv?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Künstliche Intelligenz: London und Berlin wollen Militär-Zusammenarbeit auf KI ausweiten - Logistik Heute",
+        "source": "Logistik Heute",
+        "publishedAt": "2026-11-02T08:00:00+00:00",
+        "summary": "Künstliche Intelligenz: London und Berlin wollen Militär-Zusammenarbeit auf KI ausweiten Logistik Heute",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMFVwa2JKXzdYNVdKcm00eFZvMDRCVnd1aUNfcFNROGZ0TmtWTnlxMTNPVXRzbGt4a1o3UExjMEhVQmwwSFpucmhWbkRNTWtRYXFOLUZuZjJyMGtYalV3UEJvMDg5TmFKU3NwRm5WQnpDdElxdlV6ZndMTFF0M0M0TjJwbS1hZUdPLWtXdnI5Ql8tQXBVcEtrY3MxNjRGdXNPVm9lVGV1UE9ySkUxczNHOGd0dklxRlJfRUtId1ZtU1c2MlN6ZldWek9GQzM?oc=5",
+        "tags": [
+          "KI"
         ]
       }
     ]
