@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:56:13.728388+00:00",
+  "generatedAt": "2026-12-23T00:59:18.833618+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -12,16 +12,6 @@
         "tags": [
           "Siemens",
           "Brandschutz"
-        ]
-      },
-      {
-        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-12-10T08:00:00+00:00",
-        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
-        "tags": [
-          "Siemens"
         ]
       },
       {
@@ -123,9 +113,29 @@
         "tags": [
           "Siemens"
         ]
+      },
+      {
+        "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2026-07-13T07:00:00+00:00",
+        "summary": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
+        "tags": [
+          "Siemens"
+        ]
       }
     ],
     "pfs": [
+      {
+        "title": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung - Netzwelt",
+        "source": "Netzwelt",
+        "publishedAt": "2026-12-23T00:18:10+00:00",
+        "summary": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung Netzwelt",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USVlReVBtM2oyZmdXSFpKZGtVMXlPR283U2d4Rzk5SGtLazQ1bzl2OVdqQmllbWtLVXFzcmNqcVRFcXVGdFU4eFdSQVBKVjBZMkxuOHNlWDIxMTl5SndjZGlKdVNxemg4YS1wRkdTd3V4TTBSNVBN?oc=5",
+        "tags": [
+          "Netzwelt"
+        ]
+      },
       {
         "title": "Bosch und Buderus: Offizielle APIs für Wärmepumpen - Caschys Blog",
         "source": "Caschys Blog",
@@ -240,16 +250,6 @@
           "Bosch",
           "Smart Home"
         ]
-      },
-      {
-        "title": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-11T08:00:00+00:00",
-        "summary": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR01fNEQwaFBBSHlzSlhzUkpDY2taazc4al9GaS10TG81eEpNaHEwM3ZXQW03T3ZDb296MzhSZjgtbDBvZHV4VlpNNG5ISWJSSHNaNWhPNXBYMEZKQUQydzhMVzQwM0R3a0hUcXBaZUp0cm5naldpRkhiSFBMMGNTNFVR?oc=5",
-        "tags": [
-          "Ei"
-        ]
       }
     ],
     "doors": [
@@ -301,6 +301,16 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
         "tags": [
           "marineforum"
+        ]
+      },
+      {
+        "title": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen - BornCity",
+        "source": "BornCity",
+        "publishedAt": "2026-11-18T08:00:00+00:00",
+        "summary": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen BornCity",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPajM0aE5uVHRFLUVFRExaOGs2amlUNWtNbjNwUTdEWmZheGxRZGZlN2dKajJGTksxaHNwRmRndVhTaTlwdDlKcUlMWjkxZ2tXTWw0VENNaG0tMVZIdFVvam40cl9sTU9CZkF4NXA5Q252SkxXYXpZb192QnJaVjlaUUFidXdHQjZjejJYLWNYM1VnMWdhZTlfQS02WHExeFVoYXF5ZWZOOA?oc=5",
+        "tags": [
+          "BornCity"
         ]
       },
       {
@@ -362,16 +372,6 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-10-13T07:00:00+00:00",
-        "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
@@ -416,16 +416,6 @@
         ]
       },
       {
-        "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
-        "source": "GBG Gebäude- und Baumanagement Graz GmbH",
-        "publishedAt": "2026-12-03T08:26:13+00:00",
-        "summary": "Nachhaltigkeit mit Wirkung GBG Gebäude- und Baumanagement Graz GmbH",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
-        "tags": [
-          "Nachhaltigkeit"
-        ]
-      },
-      {
         "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
         "source": "Logistik Heute",
         "publishedAt": "2026-12-03T08:00:00+00:00",
@@ -433,6 +423,16 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
+        "source": "GBG Gebäude- und Baumanagement Graz GmbH",
+        "publishedAt": "2026-12-03T08:00:00+00:00",
+        "summary": "Nachhaltigkeit mit Wirkung GBG Gebäude- und Baumanagement Graz GmbH",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
+        "tags": [
+          "Nachhaltigkeit"
         ]
       },
       {
