@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:40:13.485669+00:00",
+  "generatedAt": "2026-12-24T20:25:35.704524+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -305,6 +305,16 @@
         ]
       },
       {
+        "title": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen - BornCity",
+        "source": "BornCity",
+        "publishedAt": "2026-11-18T08:00:00+00:00",
+        "summary": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen BornCity",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPajM0aE5uVHRFLUVFRExaOGs2amlUNWtNbjNwUTdEWmZheGxRZGZlN2dKajJGTksxaHNwRmRndVhTaTlwdDlKcUlMWjkxZ2tXTWw0VENNaG0tMVZIdFVvam40cl9sTU9CZkF4NXA5Q252SkxXYXpZb192QnJaVjlaUUFidXdHQjZjejJYLWNYM1VnMWdhZTlfQS02WHExeFVoYXF5ZWZOOA?oc=5",
+        "tags": [
+          "BornCity"
+        ]
+      },
+      {
         "title": "Unsere erste Phase eingebetteter Prüfungen - OpenAI",
         "source": "OpenAI",
         "publishedAt": "2026-11-16T08:00:00+00:00",
@@ -322,16 +332,6 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFtRXRvNG1SdDhNSVE0Uno3SlVFVlRtenUtR2ozLTI5STVGMnJ3eWppa2xjVlQ2bmRXZXZ0S2VabzZBWFQ1QS1YVDNGXzBiQnNvUENiUGFKTEVjRHRvQVhrS1ZIamRPVmdVbkpYQTJDODNnazZ6bWdLTHVJZ0RKX1AzanRjV1VGbFdLazFtQVZYbVRqdzlZ?oc=5",
         "tags": [
           "Unite.AI"
-        ]
-      },
-      {
-        "title": "OpenAI bringt vier unabhängige Sicherheitsevaluatoren in seine Systeme ein. - de.qz.com",
-        "source": "de.qz.com",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "OpenAI bringt vier unabhängige Sicherheitsevaluatoren in seine Systeme ein. de.qz.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTJpQjJEZ251Q1A1aExOT2ZvTDJwcjNFM0wzZkRQVzhFeU1FOEhvT3NWajhROTk1cll3ZlJMeTYtbklMMVJCLTJDVlJsaVIyMDRud2hOOFk1SFRsVUhseFQtSVBMVVVJQkNLS3VzcTFHVjJEZ3RXdVVrR2dhVC1ZYUxmQ1dPbUQtSkxPX3otVmxBMlREX2FJ?oc=5",
-        "tags": [
-          "de.qz.com"
         ]
       },
       {
@@ -355,21 +355,21 @@
         ]
       },
       {
-        "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
-        "source": "Apollo News",
-        "publishedAt": "2026-10-13T07:00:00+00:00",
-        "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
         "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
         "source": "Goldesel.de",
         "publishedAt": "2026-10-02T07:00:00+00:00",
         "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-09-17T07:00:00+00:00",
+        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -437,6 +437,16 @@
         ]
       },
       {
+        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-12-02T08:00:00+00:00",
+        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
         "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
         "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
@@ -484,16 +494,6 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
-        "source": "a3BAU",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
-        "tags": [
-          "a3BAU"
         ]
       }
     ]
