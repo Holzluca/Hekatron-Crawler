@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:22:30.353554+00:00",
+  "generatedAt": "2026-12-24T00:36:05.958498+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -209,16 +209,6 @@
         ]
       },
       {
-        "title": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online - RTL.de",
-        "source": "RTL.de",
-        "publishedAt": "2026-12-15T08:00:00+00:00",
-        "summary": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online RTL.de",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WR01rdE1MQzVqRTVRdW10bTloaHpJYV9YT3JaTWJpVDVldEk5b0xLN3VSMjk5ZEdRal91VWV2MG00N0tWRThFbUhQZXVfczNvcE9vczd1NnhETXVzSTkxbmR1ZTVLZ000dGc?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
         "title": "Bosch Heizkörper-Thermostat ermöglicht automatischen hydraulischen Abgleich - Baulinks",
         "source": "Baulinks",
         "publishedAt": "2026-12-15T06:38:20+00:00",
@@ -249,6 +239,16 @@
           "Ei",
           "Bosch",
           "Smart Home"
+        ]
+      },
+      {
+        "title": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-11T08:00:00+00:00",
+        "summary": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR01fNEQwaFBBSHlzSlhzUkpDY2taazc4al9GaS10TG81eEpNaHEwM3ZXQW03T3ZDb296MzhSZjgtbDBvZHV4VlpNNG5ISWJSSHNaNWhPNXBYMEZKQUQydzhMVzQwM0R3a0hUcXBaZUp0cm5naldpRkhiSFBMMGNTNFVR?oc=5",
+        "tags": [
+          "Ei"
         ]
       }
     ],
@@ -301,16 +301,6 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
         "tags": [
           "marineforum"
-        ]
-      },
-      {
-        "title": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen - BornCity",
-        "source": "BornCity",
-        "publishedAt": "2026-11-18T08:00:00+00:00",
-        "summary": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen BornCity",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPajM0aE5uVHRFLUVFRExaOGs2amlUNWtNbjNwUTdEWmZheGxRZGZlN2dKajJGTksxaHNwRmRndVhTaTlwdDlKcUlMWjkxZ2tXTWw0VENNaG0tMVZIdFVvam40cl9sTU9CZkF4NXA5Q252SkxXYXpZb192QnJaVjlaUUFidXdHQjZjejJYLWNYM1VnMWdhZTlfQS02WHExeFVoYXF5ZWZOOA?oc=5",
-        "tags": [
-          "BornCity"
         ]
       },
       {
@@ -372,6 +362,16 @@
         "tags": [
           "Apollo"
         ]
+      },
+      {
+        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
+        "source": "Goldesel.de",
+        "publishedAt": "2026-09-17T07:00:00+00:00",
+        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
+        "tags": [
+          "Apollo"
+        ]
       }
     ],
     "trends": [
@@ -413,16 +413,6 @@
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
-        "source": "GBG Gebäude- und Baumanagement Graz GmbH",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Nachhaltigkeit mit Wirkung GBG Gebäude- und Baumanagement Graz GmbH",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
-        "tags": [
-          "Nachhaltigkeit"
         ]
       },
       {
@@ -493,6 +483,16 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
         "tags": [
           "Siemens Press"
+        ]
+      },
+      {
+        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
+        "source": "Wirtschaftszeit",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
+        "tags": [
+          "Wirtschaftszeit"
         ]
       }
     ]
