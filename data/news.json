@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:25:35.704524+00:00",
+  "generatedAt": "2026-12-25T00:30:09.332655+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -14,73 +14,11 @@
         ]
       },
       {
-        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
-        "source": "SAVE AG",
-        "publishedAt": "2026-12-14T09:19:12+00:00",
-        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor SAVE AG",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmJSb2hxcGo0c2o5Z2FUTHd5a3pMM1BTWVNZblZFN2s2ZkxsNm9qVlN6eUg1Z3dvSjBCcFk4SUVwQjlQOHZVM0ZSb0N6T09GYldJVG5vNUo4NUg4QlA0OWE1Zi1tU0wxRUtOZ1llbm5IVDI0T05aNnZvRkRNcEtyYnMxMEtjSUxiUnhHakFZMzl1RUREdXd2Nkk4cnFEbElIaG4zbjhKZGlHcV9kLUZr?oc=5",
-        "tags": [
-          "Siemens",
-          "Brandschutz"
-        ]
-      },
-      {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
         "source": "Siemens Press",
         "publishedAt": "2026-12-10T08:00:00+00:00",
         "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
-      {
-        "title": "Vernetzter Brandschutz: Siemens stellt neue Brandmeldezentralen vor - Materialfluss",
-        "source": "Materialfluss",
-        "publishedAt": "2026-12-09T08:00:00+00:00",
-        "summary": "Vernetzter Brandschutz: Siemens stellt neue Brandmeldezentralen vor Materialfluss",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2FkeWlsOU9oblJqQUFoUFgxT0NOTzJYMHFKbEpjV19GYklSbkZZVWVIQk16c1VOMkFKM3Z2ZElabXpRaUVmNDQ4VElvdWUwZjFSS2lodlUxNk1JdGRJTmZhajY3cHhBbDBVZ0Vlb3NZRUlfUmlOXy12dUtrdWZrVWlnQWVDRUx4TDlXa0lSZ0RHdkZPeTZCZDZYRDQ4clp5Z01LNk5WRFNBYmxfQ0l2aVREeXd6WHJNM3Zaa0hYZndCc3pGQW9udWhIU2o0XzZfRmJVZQ?oc=5",
-        "tags": [
-          "Siemens",
-          "Brandschutz"
-        ]
-      },
-      {
-        "title": "Siemens kündigt mit NVIDIA und STULZ ein 100-MW-Konzept für KI-Rechenzentren an - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Siemens kündigt mit NVIDIA und STULZ ein 100-MW-Konzept für KI-Rechenzentren an Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQTdDcW8tSFoyakVaTGV4YmdYUDJVNEFtN0xVMUNpd2JSSWlobEZFZHNMQVhKdTY5Q00yV1dldmN6NzVmTHlHSWI1R1huWjM5eXlqa3pmRFJ4cEwxSXQ2RWRBT3ZDYWVvUGI0QkNSZHJpRDQwTnNEaUVIcjFmVW9LRENDcnFOM3RHU19jQV92NHJ4eS1vRXc?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
-      {
-        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-11-30T08:00:00+00:00",
-        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmpQZGdOdkZfb1drZWpDbGEtdDl4NEpoOWNkTFFvZWUwVVV5ZHpjeVBoVHhrR2tvR1Uxc21VT09NM2U2am90aTZGQmVyWS02eDJZYVZDVmJGRjhTVmpjWlZUam1zSWlQbTliakNfU014Q1R5dE82SjBBVF9LcFVIR2xXQVlHMmdRZFRCZDJfZUs3MzNlSDA5S0RBZzMzQmxEZUdXbTg1b18xRmpZUjFsUS1XSkw1VVA5WVlaNHV0VU5kQlEwWEZlMUUxNFJMUQ?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
-      {
-        "title": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-11-27T08:00:00+00:00",
-        "summary": "Black Friday: Bosch kombiniert Sicherheit mit Beleuchtung Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXVsSkh5QnhUSHJGMGQtckNTdmZVdkoxZWQ4Z2ZKXzJFZUhrWTl5bHdxM2NUTXVXLWhIQUdJUHR2dlVBelRwa2ZrOV9Ic0Y2Z1dtd0VtX0EtYkVNdFBDMHdtT2xGYjc5Ymp3VFZsdVBXN3Y2ck1KRmxuWWdPMzN1bjEtMUYxWkJubXo4YU5xSVUwaWpTMHc?oc=5",
-        "tags": [
-          "Bosch"
-        ]
-      },
-      {
-        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
-        "source": "Wirtschaftszeit",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
         "tags": [
           "Siemens"
         ]
@@ -96,33 +34,93 @@
         ]
       },
       {
-        "title": "Cybersecurity in Automatisierungslösungen für die Industrie - Siemens",
-        "source": "Siemens",
-        "publishedAt": "2026-11-04T16:41:54+00:00",
-        "summary": "Cybersecurity in Automatisierungslösungen für die Industrie Siemens",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3RUU09VWUlDMWZEU24wdzFoQ2s2V2VzZkh4RDNZVWxka3pwWTlxcnFybWtPZ3U1ZmR0VWs4WW9aN0ZXZnFUb1hOWGtTRGxiVmFoZGdCVFduMmx5Nk11WkhXS05DWFo0YXNpZzhxRU1HdC1BQ2xiUFhlcm1ZN3dOWThGQk8?oc=5",
+        "title": "Honeywell Aktie Und 2 Aktien Für Waldbrand Prävention In Europa - Simply Wall St",
+        "source": "Simply Wall St",
+        "publishedAt": "2026-08-01T07:00:00+00:00",
+        "summary": "Honeywell Aktie Und 2 Aktien Für Waldbrand Prävention In Europa Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTUJ3TkZ6YldPTTc2c0w0NWZXN1R1akZwOVlqaHhPcEQzdnVzcTFTaXFfM3o0T3JQUl9lMlQya2RkXzdDT3YzdndYN1htNGlwcjNpSTN3amNLMEVRQmQ4VmZXSVJkQlA5d2R5UWh1ZHBXdEswYVNVeHBpaXdWZk5LS0t3SFVpcHJwTHpMTkl6VlVaQUpORUo5VlFUbHdzaFUxeTBZLUlsb0dMM2lfaEo3VkJiNEVHVHprcFpZaEktcEkycHlON3VwaWphYW5ZNFV5VHNQZlNmN3NrY2J2ejVQcHY4MNIB6AFBVV95cUxNWi1UX2hZMXpDQXNsaldrUVlfMzAzQkZ4SWlUS2hSNGZpSzZWVnZRZ2ZTZXRUV0JhM1g0MUpBc21DR1ZrRzJxelJyWEsyTm9tZktUU3NxNEttUDFxVHhBZUkyWDJhbEtpWmJraDJjZWE0SllBT1pOZ3EyXzFfaVBxSzJCQ3FjR1RwdkFvMDltd0lScGtvZUxjMy1SaVNhSWprbU5PNTR6ODBfYTVhQURfa3RFYXZTS3BYNEdnTE5QemZpMnFyQldsSFFicHN1Y2tFNDRSLU1jalJjUlpWQmg1bndxNjg3SWdz?oc=5",
+        "tags": [
+          "Honeywell"
+        ]
+      },
+      {
+        "title": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel - ingenieur.de",
+        "source": "ingenieur.de",
+        "publishedAt": "2026-07-28T07:00:00+00:00",
+        "summary": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel ingenieur.de",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2s2clVhdjVtTzZ3Q1VFQUZiNkFySWhJS2dTZW10V3VwNmJZUGxaWFdLOXRMRmpzTnpzMmdjellENXlXXy1zZEY5eU93Zk13Z2x2YWh4X3l1cTVVZ3VPZ0pybWJKQjczQTJiLTN4QlJCNXZvUjZjb0ZyZkhvM0FRLUZpYmVhOWw5dXJhWHd5NF9QN2I3bmFmQXZhengzOE5fczQxSVhGMGZjYjJJc0c4Q0NoMkptQjJzcjFMR1VQQTJfeGdBY1FqZ1lVbDBSVHlkcFpaNW55YmQxUWlCZEhv?oc=5",
         "tags": [
           "Siemens"
         ]
       },
       {
-        "title": "Globaler Schutz und Schutz 2026 - Siemens",
-        "source": "Siemens",
-        "publishedAt": "2026-10-03T07:00:00+00:00",
-        "summary": "Globaler Schutz und Schutz 2026 Siemens",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LZlB3WHdkckxrS0FhQkN1NWdUTTFfNlBNallxdmozZ0VaTGw4c05hYTJxWVotRndxMlJTU3lLOWtfWUpGRHJIUlpTWjhsT0RGREpOMjM2WVotdFIxMV96Q09WQ1RIV3RYajBVUGJpRHFsQQ?oc=5",
+        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-06-01T07:00:00+00:00",
+        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDBGaWpTUkxHMi1GdUQxNjhXdkJCSEM5cG5BWTBESmZ0b21IRFQ0cWJOQ3pWaUZRajlsYVMwUEVWUkdRYThCRm02TUo1bHRlTGJIQk9saTdPNmFPaDJjdUo3S09vcHRUZTQ5ZEplRm9TOTYyUEE0NEVXMFJ6andMS3JKaW1yclpiV2Q0R25Vcm12eGgwbmRjdkFZMTNoVG9ycDB2Q2V4ZzdhQU42aVM1Vy1zdVJ3ZGlsLS1lYzVrWG1JbGg0SFE?oc=5",
         "tags": [
           "Siemens"
         ]
       },
       {
-        "title": "Nach Schlägereien: Sicherheitsdienst bleibt an Ulmer Berufsschulen weiter im Einsatz - Augsburger Allgemeine",
-        "source": "Augsburger Allgemeine",
-        "publishedAt": "2026-08-17T07:00:00+00:00",
-        "summary": "Nach Schlägereien: Sicherheitsdienst bleibt an Ulmer Berufsschulen weiter im Einsatz Augsburger Allgemeine",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUXBzbTRMNHk4N1ZFa0d1NHdHclYzd3NxU1ZhZjlZTV9PUndZVHRVRmdSNWNCd1I0Zmw1ZGlQbFR6WDVERUxuSWxzandEOFpVa1ZyWlF0WDBxbWxJTERWVHF5Z2UzVXoybWRsUFpYLXVJSVRvOXhBdl8yRTB6aFExUU94Q2N2b1IySnh0eFFpbmJCaWlyVUYxT055c1J6NktIYnM1WGVFVmlrdGR3bkQyMHJZNjhtemVTOGNmN1J6b3hwXy1sTUZ3WG11NG9CV0RmVFhqdFRYVGp6TGdPNEE?oc=5",
+        "title": "Brandmelder mit Cloud-Anbindung - elektro.net",
+        "source": "elektro.net",
+        "publishedAt": "2026-05-22T07:00:00+00:00",
+        "summary": "Brandmelder mit Cloud-Anbindung elektro.net",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRjFMV3laRUJPMmIyVlpmOWctZDJrc2tYS2xhTDNFeFJQTWlpRTNtUVZJTjZEYk8zNUMwazJrbmVrOHNHOUluM2xac2xKSEVlWU0zZFczbUhTcWVhTmVaNmszTFdyMGNTZUlRNkhNQTFNNjgzVVE?oc=5",
         "tags": [
-          "Augsburger Allgemeine"
+          "elektro.net"
+        ]
+      },
+      {
+        "title": "Handlungsbedarf bei Brandmeldeanlagen - Landkreis Diepholz",
+        "source": "Landkreis Diepholz",
+        "publishedAt": "2026-04-20T15:31:58+00:00",
+        "summary": "Handlungsbedarf bei Brandmeldeanlagen Landkreis Diepholz",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM3FiM3JkaDQxSHR3V1JlZ3d3XzNUeWFtZEp5QV9LQ0plb1FQNGpYNGlrU2V4M204dEVMVTVPbXBILXNGRi11dTNJY29obndOeS1GT1VsclNIblN1SmtFVjJtMGxEaV9LaFhkS1NaeUxmLUJUaWVoZDhXZm1TdGd1OXphSWpDY3dDQ3pSMWFwWlFKdDdLcGc1VHZmSldyOUYw?oc=5",
+        "tags": [
+          "Landkreis Diepholz"
+        ]
+      },
+      {
+        "title": "Wenn der Alarm fast so schnell ist wie das Feuer – eine neue Generation von Brandmeldern - NZZ",
+        "source": "NZZ",
+        "publishedAt": "2026-04-01T07:00:00+00:00",
+        "summary": "Wenn der Alarm fast so schnell ist wie das Feuer – eine neue Generation von Brandmeldern NZZ",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVzMzMGlKY084RURqNHByeGRSSlVJZ0lKTFZxcU0xdEU3UlRSblMzdGtPQTlfVGpxTXJyNmhXdG1MN29LY2NfblRHQ2hBNy02bG9CXzVPUGNvUEtFMDNtSjhJT195SzR3R0ZfdVp0cEJ1d19qeHd6OXh3TF9RVDFWbXd5WEpDUWlRVTBBV1ZBRHRGYXBPSjYyVFZ1LU9pcktRQjhDS3FaekhNem5tNDJvNE1jRW5FX3VmdlJmcTdEWHR1TFd2RjhVMnJYSjhvdERvVXZyOEFWWmc1WGtzeDY0YWxwUUU?oc=5",
+        "tags": [
+          "NZZ"
+        ]
+      },
+      {
+        "title": "Intelligente Gebäude: Siemens stellt neue Generation Brandmelder vor - SAVE AG",
+        "source": "SAVE AG",
+        "publishedAt": "2026-04-01T07:00:00+00:00",
+        "summary": "Intelligente Gebäude: Siemens stellt neue Generation Brandmelder vor SAVE AG",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjhMd2lBUTlMWmZwM2dnbmZKTjhZMHhYaGtER2ttVmpUVHRzeUFhMk9xNzZYS29UWGxwczAtLXhTaXhyekJPOVpPNUlWVkVwLWVlUmNBdV9CajBOSGFKODFLUkswUG54N1U2SlU3OHdESDVNMFk5OHVhakN6Q3ZyNGdfUnNZU0kxaHlIbXJOaU9lNE1WSjlyaw?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-03-27T07:00:00+00:00",
+        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNnRKQzUtcFBoWTRHY3RwYzI1cFlCbzV4bHhGNkNRVmpyRWtfeHk4ZHgwZ3ljS0FRWmFsMFByN1h2OUY2T1lQVWxOVGNyZjdEZWtUTjVPYWsxcU04aWJ4dXZuSC1OOHRIaHJMOVdOWlFub2gzekc3U2hpMGQ3UW1PR3JsNTRIeFliM0VOZDgwVUdlRUlJMkx6NjZpY3ZqM1FWTk1LUEZMSDhVWFFwVFFmSWlLcnZqRnNZVlJsT2pRMlpkbUpyQ1M0VzJn?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-03-27T07:00:00+00:00",
+        "summary": "Siemens stellt nächste Generation von Brandmeldern vor und ebnet den Weg für autonome Gebäude Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzNONTJDYTFlRGZ0RHZyTkVLdUtlLVhieHlzNGtkbzVjSU1XN0RZUnk5THM1SlhFQ295UmVydTFYZGM2N0dwMEpGVGplZ3FiVnhXRmZpRTNwOS1MeDk3cnlrak9PZXFpNzhUdFdfbkhRTUgyV2pVcVIwUXJqRU11czhWb0RWMkR3S2F5VlM3OFpXVFd4dEFDZ2hialo1aUc1VG1mSGtFQzVCa0I2em0xN244a2ZvNmNPcDktTVdEc1JreTRyNkJUYw?oc=5",
+        "tags": [
+          "Siemens"
         ]
       }
     ],
@@ -355,21 +353,21 @@
         ]
       },
       {
-        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-10-02T07:00:00+00:00",
-        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
+        "title": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-10-13T07:00:00+00:00",
+        "summary": "„Mögliche AfD-Regierung macht mir keine Angst“: Gemeindevorsitzender lehnt Tillschneider-Blockade ab Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV9LUGx1bUtyRno0T0dZT2lTQy1XSlFsWmFBVzk0Z3lxV25kZ0lKekJfaTRwTGlFN2FQWUktQnlVcXdNTUNZSGJGY3hWaktaRlBCS3psV0ZxUk9tVnJnN3lzaGhEUHloaWVvZDdrMVJWVEZ2d0t1UnlIa0g3TWV1LVpWc0x5aXNkb0gzdWlkV2FmWVNWNmh3SHcxMTkyWkhIVHMyUDVpRFZXaE9OSVBJbGFNQlZjYWJrNTdibGdIZw?oc=5",
         "tags": [
           "Apollo"
         ]
       },
       {
-        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
+        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
         "source": "Goldesel.de",
-        "publishedAt": "2026-09-17T07:00:00+00:00",
-        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
+        "publishedAt": "2026-10-02T07:00:00+00:00",
+        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
         "tags": [
           "Apollo"
         ]
@@ -437,21 +435,11 @@
         ]
       },
       {
-        "title": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-12-02T08:00:00+00:00",
-        "summary": "NSA drängt auf sofortigen Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONVR1QXRWRFB6NkJFWTdPTEtNdElEdGt4cjdCMi1DMUQ1UWlzd1I1Rk8wc2xLb3lnck9wUmtnWFN2TUhaeWdFU2E3RHh3YjZheWlkMmFtR3NpNTJCM0hpeVA4WE00MHJZVUpSbU5jamJVNmkwMXpuM05rM2tiaGNLNnhyanJiNlk?oc=5",
-        "tags": [
-          "AI"
-        ]
-      },
-      {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
@@ -494,6 +482,16 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "tags": [
+          "a3BAU"
         ]
       }
     ]
