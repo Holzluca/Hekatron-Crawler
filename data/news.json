@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-25T20:00:24.412623+00:00",
+  "generatedAt": "2026-12-26T00:21:15.600435+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
-      {
-        "title": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online - RTL.de",
-        "source": "RTL.de",
-        "publishedAt": "2026-12-15T08:00:00+00:00",
-        "summary": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online RTL.de",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WR01rdE1MQzVqRTVRdW10bTloaHpJYV9YT3JaTWJpVDVldEk5b0xLN3VSMjk5ZEdRal91VWV2MG00N0tWRThFbUhQZXVfczNvcE9vczd1NnhETXVzSTkxbmR1ZTVLZ000dGc?oc=5",
-        "tags": [
-          "RTL.de"
-        ]
-      },
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
         "source": "SAVE AG",
@@ -102,6 +92,16 @@
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LZlB3WHdkckxrS0FhQkN1NWdUTTFfNlBNallxdmozZ0VaTGw4c05hYTJxWVotRndxMlJTU3lLOWtfWUpGRHJIUlpTWjhsT0RGREpOMjM2WVotdFIxMV96Q09WQ1RIV3RYajBVUGJpRHFsQQ?oc=5",
         "tags": [
           "Siemens"
+        ]
+      },
+      {
+        "title": "Test: Der beste Rauchmelder - FAZ",
+        "source": "FAZ",
+        "publishedAt": "2026-10-01T07:00:00+00:00",
+        "summary": "Test: Der beste Rauchmelder FAZ",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBQmxKN1lBZWQ2c1BXYWJoM2E0T2Q2MW8yaEJJVHc4QU1SQnRTTHZKLWViNEVxNXBkcWVJYXBjeW5KUmNBSXItYjRjZ0F4Y0dadkZWS0xBQnFncDRya3VUN2d6QTVlcml6Q2RN?oc=5",
+        "tags": [
+          "FAZ"
         ]
       },
       {
@@ -272,13 +272,13 @@
         ]
       },
       {
-        "title": "OpenAI: externe Sicherheitsprüfung im Überblick - NeoTeo",
-        "source": "NeoTeo",
-        "publishedAt": "2026-11-19T08:00:00+00:00",
-        "summary": "OpenAI: externe Sicherheitsprüfung im Überblick NeoTeo",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMW1CMWVYN3RIQ1AwdnhUbDFTaExoR00yUmhjeFBtUWFMSmFlYXp4Qm1JYVpqOF91cXFOeElQOERkcU5XQU05SkNJeEc4Umh0TU5MYmtLU21YSHUwYUdSaVVGckktMnpnenFwU0xHcHFnRHh4SmprR3ZBU0xfVy02MXY5TjV0dmhMWjktSnpmcGQ?oc=5",
+        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
+        "source": "Dosya Haber",
+        "publishedAt": "2026-12-05T08:00:00+00:00",
+        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
         "tags": [
-          "NeoTeo"
+          "Dosya Haber"
         ]
       },
       {
@@ -362,11 +362,11 @@
         ]
       },
       {
-        "title": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-09-17T07:00:00+00:00",
-        "summary": "Apollo stellt BMG nach Concord-Zusammenschluss 1,25 Mrd. US-Dollar bereit Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1ld2J0ZUE0YUljTkhKT2dIX05Hb2F5Y0RCRk5jSWVBR3BDb083eWs3em9hekhOOGJNNTFjakg5b0xiWjNJblpYVjhXNGFJR0RCNGx2bEhRYU8xc1owV3l6eE1UclVZUTh2MHAtMC1GWWdTNERPOTdPcHgyZlJUczJPY0MtcldlVmY5OFdLeXQzN01HOTM5bmtQSDh5aF91Mm1LXzJ3?oc=5",
+        "title": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ - Apollo News",
+        "source": "Apollo News",
+        "publishedAt": "2026-09-14T07:00:00+00:00",
+        "summary": "Berliner Linken-Spitzenkandidatin Eralp fordert im Welt-TV-Duell mehr Einbürgerungen – für „Zugang zum Wahlrecht“ Apollo News",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOWtiaEJRZVFjUTZWaUxXUzJacG5YclVKV1FIWkVkeVNmLUlRRjdJQVNNMjNPLXVWNzBkdlJZNGVtM2FvNkNGRjNtc2czSG5IX0VqQ1B5am8wYTUwdTBrc1pkcVpLTzJfSmF2M3d0UU9XRGN5TkJOMm5ZaHc3U0ltSG1oZ3hPM2tSOHRJWTVtVG5WXzZ5aUw4cE83LTE4bzJHbzA1MnpTRFo4UEtJdjVrOTdtUnV4SldBWThJNjFUWm8xMzM4UE9CdkhIS08zUTk0X3c?oc=5",
         "tags": [
           "Apollo"
         ]
