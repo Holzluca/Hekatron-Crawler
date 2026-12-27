@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-27T09:07:55.422285+00:00",
+  "generatedAt": "2026-12-27T16:26:10.672047+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
-      {
-        "title": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online - RTL.de",
-        "source": "RTL.de",
-        "publishedAt": "2026-12-15T08:00:00+00:00",
-        "summary": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online RTL.de",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WR01rdE1MQzVqRTVRdW10bTloaHpJYV9YT3JaTWJpVDVldEk5b0xLN3VSMjk5ZEdRal91VWV2MG00N0tWRThFbUhQZXVfczNvcE9vczd1NnhETXVzSTkxbmR1ZTVLZ000dGc?oc=5",
-        "tags": [
-          "RTL.de"
-        ]
-      },
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
         "source": "SAVE AG",
@@ -123,6 +113,16 @@
         "tags": [
           "Siemens"
         ]
+      },
+      {
+        "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2026-07-13T07:00:00+00:00",
+        "summary": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
+        "tags": [
+          "Siemens"
+        ]
       }
     ],
     "pfs": [
@@ -177,13 +177,13 @@
         ]
       },
       {
-        "title": "Noch vor Weihnachten da: Amazons Echo Show 15 ist jetzt deutlich günstiger - Teltarif",
+        "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
         "source": "Teltarif",
-        "publishedAt": "2026-12-17T09:15:00+00:00",
-        "summary": "Noch vor Weihnachten da: Amazons Echo Show 15 ist jetzt deutlich günstiger Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnQ1SS16Z0M2eEN1U2Fwa1ZMaU1mN1RvS1V5RXRIdjdnbE1iOU0xNG1LRHowblhmbDVac3BEdnkybXhXQnFaZUpJR3ItejFlSjEyOXF4YmhQYW9TTldmdkV5Uk9ob3kzSi0zVU9acW9rX2pEb2RjWEJBOTZKOTh3b1N6NU1kMnBYbEVzbQ?oc=5",
+        "publishedAt": "2026-12-17T08:00:00+00:00",
+        "summary": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGpaejhHbHN3TjdEY1FjUWNDZTlPVVFnZjFUdlpoRmhWYmt0NHprQ1l3bjdHQk04R2lTNm92b2lWRndJZ0pxR0xBT0lHdTBVR3JrbUNVeHhLQ1VVS196VEg1YTRQS2FwUGdvU1RadHBTQ0J4RWNDUkFoY0ZzR1dCbA?oc=5",
         "tags": [
-          "Ei"
+          "Teltarif"
         ]
       },
       {
@@ -364,13 +364,13 @@
         ]
       },
       {
-        "title": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio - Goldesel.de",
-        "source": "Goldesel.de",
-        "publishedAt": "2026-10-02T07:00:00+00:00",
-        "summary": "Apollo Global Management Aktie: Apollo finanziert 15-Milliarden-Dollar-Rechenzentrum nahe Tokio Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEFaNVdvelByM0pra0xYVHNrcVAtTzhQQ2JxbTQtNWVpcTJQMnFtcjJzNzZ1a0duM19oOG4yNTY5WTlERDNLSmpONS1sMG5GZTdiUk91SmZiV0xWemJkQmN1cW9TWWZOTWpnVEoyTUt3TlhiWEszbjB3V0F6dHROUXNuTFlyc0tNeUp6RXdzRjJDVUR3VHg4QUZkVG9MLXpHN1JCUlpBNWVxU2l3M0NYTjdyLV83SGh6WU14a0ZmbjVNT0E5?oc=5",
+        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
+        "source": "Spiegel",
+        "publishedAt": "2026-09-01T07:00:00+00:00",
+        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
         "tags": [
-          "Apollo"
+          "Spiegel"
         ]
       }
     ],
