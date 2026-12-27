@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-27T02:10:05.622220+00:00",
+  "generatedAt": "2026-12-27T09:07:55.422285+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
+      {
+        "title": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online - RTL.de",
+        "source": "RTL.de",
+        "publishedAt": "2026-12-15T08:00:00+00:00",
+        "summary": "Rauchmelder Test 2026 • Die 15 besten Rauchmelder im Vergleich - RTL Online RTL.de",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WR01rdE1MQzVqRTVRdW10bTloaHpJYV9YT3JaTWJpVDVldEk5b0xLN3VSMjk5ZEdRal91VWV2MG00N0tWRThFbUhQZXVfczNvcE9vczd1NnhETXVzSTkxbmR1ZTVLZ000dGc?oc=5",
+        "tags": [
+          "RTL.de"
+        ]
+      },
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
         "source": "SAVE AG",
@@ -113,16 +123,6 @@
         "tags": [
           "Siemens"
         ]
-      },
-      {
-        "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
-        "source": "Baulinks",
-        "publishedAt": "2026-07-13T07:00:00+00:00",
-        "summary": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt Baulinks",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
-        "tags": [
-          "Siemens"
-        ]
       }
     ],
     "pfs": [
@@ -209,6 +209,16 @@
         ]
       },
       {
+        "title": "Sechs Jahre später: Sonos führt Homescreen-Widgets ein - iTopnews",
+        "source": "iTopnews",
+        "publishedAt": "2026-12-15T08:00:00+00:00",
+        "summary": "Sechs Jahre später: Sonos führt Homescreen-Widgets ein iTopnews",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTNBb3dlbVJXdTVSdUdtRWZseEJlVnZJRFpHVGVUR0hMUkdkY0xhUWU1dGpMS2JodGJ1VlJBNDdUQTJyWHQ4V0dRVS1XOUlwaDFHR1lNYnVOM19lMUx6YmNiaDR1SFlmM21ZNTVZaVIzRG5tSXBHR1VnelJmZk5icUhFcXZQbVNJTW9aci1rVGN6UQ?oc=5",
+        "tags": [
+          "Ei"
+        ]
+      },
+      {
         "title": "Bosch Heizkörper-Thermostat ermöglicht automatischen hydraulischen Abgleich - Baulinks",
         "source": "Baulinks",
         "publishedAt": "2026-12-15T06:38:20+00:00",
@@ -237,16 +247,6 @@
         "publishedAt": "2026-12-11T08:00:00+00:00",
         "summary": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? Teltarif",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR01fNEQwaFBBSHlzSlhzUkpDY2taazc4al9GaS10TG81eEpNaHEwM3ZXQW03T3ZDb296MzhSZjgtbDBvZHV4VlpNNG5ISWJSSHNaNWhPNXBYMEZKQUQydzhMVzQwM0R3a0hUcXBaZUp0cm5naldpRkhiSFBMMGNTNFVR?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
-        "title": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen - BILD",
-        "source": "BILD",
-        "publishedAt": "2026-12-11T08:00:00+00:00",
-        "summary": "Smarte Fensterkontakte im Test: Heizkosten sparen und Sicherheit erhöhen BILD",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSDh3LUx2TU1GOUt2TENWRUxJc3ROdmdDWmFqRDJfbHJJOVBDR3R3NGxqaWZtdEV1d1FqeFVLeEZlYlhUdDE4bFhyZlJ1Ukl1Nm52OG85YmktUmJ6XzZsUHBOZVJWbHZPY1ZISHpNcFBSRF9rVk05WUI2dC1zVmI3Sw?oc=5",
         "tags": [
           "Ei"
         ]
@@ -416,16 +416,6 @@
         ]
       },
       {
-        "title": "München setzt Förderung für klimaneutrale Gebäude vorerst aus - it boltwise",
-        "source": "it boltwise",
-        "publishedAt": "2026-12-07T21:40:58+00:00",
-        "summary": "München setzt Förderung für klimaneutrale Gebäude vorerst aus it boltwise",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNndwRTRqaXYzX0JQdE1QTnBCVVNrQUN6WXBveldDZ3BJclIxc1U0OVlPNmpLYzJPSjRsM2pqQURtdHNvemUtdXJLQTlEUS1ZVUZDbURyOXQwUFlhX0Nuc3IzUzQwTzNmcm5HLWR2V2pISGZvVkpzQ0lnUlZiekhWOTBzT3h3TkhXNU92YTUwRW9SbEN0UEhpQWU0bzlrdw?oc=5",
-        "tags": [
-          "it boltwise"
-        ]
-      },
-      {
         "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-07T08:00:00+00:00",
@@ -493,6 +483,16 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
         "tags": [
           "Gebäudeautomation"
+        ]
+      },
+      {
+        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
+        "source": "LTO.de",
+        "publishedAt": "2026-11-23T08:00:00+00:00",
+        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate LTO.de",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
+        "tags": [
+          "KI"
         ]
       }
     ]
