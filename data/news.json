@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:34:33.873723+00:00",
+  "generatedAt": "2026-12-27T02:10:05.622220+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -75,16 +75,6 @@
         ]
       },
       {
-        "title": "Cybersecurity in Automatisierungslösungen für die Industrie - Siemens",
-        "source": "Siemens",
-        "publishedAt": "2026-11-04T16:41:54+00:00",
-        "summary": "Cybersecurity in Automatisierungslösungen für die Industrie Siemens",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3RUU09VWUlDMWZEU24wdzFoQ2s2V2VzZkh4RDNZVWxka3pwWTlxcnFybWtPZ3U1ZmR0VWs4WW9aN0ZXZnFUb1hOWGtTRGxiVmFoZGdCVFduMmx5Nk11WkhXS05DWFo0YXNpZzhxRU1HdC1BQ2xiUFhlcm1ZN3dOWThGQk8?oc=5",
-        "tags": [
-          "Siemens"
-        ]
-      },
-      {
         "title": "Globaler Schutz und Schutz 2026 - Siemens",
         "source": "Siemens",
         "publishedAt": "2026-10-03T07:00:00+00:00",
@@ -120,6 +110,16 @@
         "publishedAt": "2026-07-28T07:00:00+00:00",
         "summary": "Fernzugriff auf Brandmeldeanlagen: Siemens erhält als Erster das VdS-Siegel ingenieur.de",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2s2clVhdjVtTzZ3Q1VFQUZiNkFySWhJS2dTZW10V3VwNmJZUGxaWFdLOXRMRmpzTnpzMmdjellENXlXXy1zZEY5eU93Zk13Z2x2YWh4X3l1cTVVZ3VPZ0pybWJKQjczQTJiLTN4QlJCNXZvUjZjb0ZyZkhvM0FRLUZpYmVhOWw5dXJhWHd5NF9QN2I3bmFmQXZhengzOE5fczQxSVhGMGZjYjJJc0c4Q0NoMkptQjJzcjFMR1VQQTJfeGdBY1FqZ1lVbDBSVHlkcFpaNW55YmQxUWlCZEhv?oc=5",
+        "tags": [
+          "Siemens"
+        ]
+      },
+      {
+        "title": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2026-07-13T07:00:00+00:00",
+        "summary": "Siemens bringt neue Brandmelder-Generation Sinteso Nova auf den Markt Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcFFvekhHZkE3ajViNU8xb1V1ZS1rNXVZbnBUVmNOSlRLLWJtZ0VaZEdfM0Z3dmp4S0JjUzNVeElQMUlsRzJMdExXb1V3bkRVUzZRS2F1ei1ZdzhE?oc=5",
         "tags": [
           "Siemens"
         ]
