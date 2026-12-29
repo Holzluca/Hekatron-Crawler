@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:41:47.448341+00:00",
+  "generatedAt": "2026-12-29T08:59:38.586599+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,38 @@
     ],
     "pfs": [
       {
+        "title": "Licht und Rollläden smart nachrüsten: Bosch-Dreierpack bei Cyberport für unter 120 Euro - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-29T08:44:56+00:00",
+        "summary": "Licht und Rollläden smart nachrüsten: Bosch-Dreierpack bei Cyberport für unter 120 Euro n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOV9uUklNeFNHa25QaUhZeUNhaGZTTlFPTnUwbXlZV1JQR1pidG9ranE4b1U1enByeUhPSWs2b2dJMHZlSEpFVldfd1FqWnppOEo5cGxaeWtCQkRTcEVwQzAtdzdSaVByMlJiUGhZOEIyeEMwb3hVZWE4RVl6MlpmR0FHZ05KSkFvaUNNaUd4XzEwdXVhVmdLZ3YxWGE5eXgyamVKM1lvMVlmdjF0blE1Vk1rd2g2UHkyTDBWeXliTXVrcENEdHg0WWtMdmhjeG5zZ05XRW5HXzY0WUxhX2xn?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
+      },
+      {
+        "title": "Cyberport: Bosch Smart Home Licht-/Rollladensteuerung II, 5er-Pack - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-29T05:38:55+00:00",
+        "summary": "Cyberport: Bosch Smart Home Licht-/Rollladensteuerung II, 5er-Pack n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTVCMEpiTmZ5SVJid2l0a3R4NV9fb2pRN3pEVDhub1QwbTVGVnRnUi1EbzhzTGZmMDB5cGRhdmpmZVZmX2JXU3FIaXl1MFpaNmFlV1B3RGtBd3BTMWN4X25uOS1Ubk5YbzRUQXcwZG1yMlc2NnVuWmdFUUQzb0ZRVU5GcWxmdTZfUWFTVWs5WUJ0dlFZbm8xMGhOVzN2aXNQckhWQlk0RGVDTzg3YThB?oc=5",
+        "tags": [
+          "Bosch",
+          "Smart Home"
+        ]
+      },
+      {
+        "title": "Home Assistant: Version 2026.12.4 bringt Korrekturen für Hue, Midea und FRITZ!Box - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-29T05:30:04+00:00",
+        "summary": "Home Assistant: Version 2026.12.4 bringt Korrekturen für Hue, Midea und FRITZ!Box Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQi11czd1cDRYYTg2M3BQZGpPSDgxRXRQc1pqOXpTNHcxRExIZy1leXBwb2NmR3F1ZlFBTkR5bTR5eHM2bS1PWnBORFNLR3JFcHBJMl9xMVRLekdQQjFhbnExeHVKa1k0bnI5R05KemMtM1FydWJrZ2hRTFlyQnl4TFR4b253VXBtTDZDRFhoY0lnSGthcVdybVEtTlV6djY0SmgwSWtUeFdnTlpUWHc?oc=5",
+        "tags": [
+          "Caschys Blog"
+        ]
+      },
+      {
         "title": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara - mobiFlip",
         "source": "mobiFlip",
         "publishedAt": "2026-12-28T19:15:49+00:00",
@@ -219,38 +251,6 @@
           "Ei",
           "Bosch"
         ]
-      },
-      {
-        "title": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen - Netz Trends",
-        "source": "Netz Trends",
-        "publishedAt": "2026-12-13T08:00:00+00:00",
-        "summary": "Bosch Smart Home: Nach dem Update zwei Alarmgeräte prüfen Netz Trends",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uTXFpdnNHNW5sYlJGRzJ3VDUzcDZKTWtmZUUyUVZnX3luVE5LRVhHTHFqQ1JZNzhLMzdJcnMxZmpCMXZ5YThqdnhKazBkR2V5S2t4RnhYTzdRYXpLcHNiWFFiRnczNENiNjBBQWpnUWJjRXlGVjcwcnBn?oc=5",
-        "tags": [
-          "Ei",
-          "Bosch",
-          "Smart Home"
-        ]
-      },
-      {
-        "title": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-11T08:00:00+00:00",
-        "summary": "Smart-Home unterm Weihnachtsbaum: Sind das die 10 besten Deals für Heizung, Sicherheit & Co.? Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR01fNEQwaFBBSHlzSlhzUkpDY2taazc4al9GaS10TG81eEpNaHEwM3ZXQW03T3ZDb296MzhSZjgtbDBvZHV4VlpNNG5ISWJSSHNaNWhPNXBYMEZKQUQydzhMVzQwM0R3a0hUcXBaZUp0cm5naldpRkhiSFBMMGNTNFVR?oc=5",
-        "tags": [
-          "Ei"
-        ]
-      },
-      {
-        "title": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-10T08:00:00+00:00",
-        "summary": "25 Prozent Rabatt auf smarten Brandschutz: Fünf Rauchmelder für 119,95 Euro Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9COE1yakNaRVJnRjZTQXlGLTA3WEpDZC1oNUlOTjVNUm1CRXpjRVo1Rkx4N1I1Zmx3RnpqRmRjYlhXX1A2RUl6eEF0SDB3WkJWcDg3V2ZtR2oxQndwdjRjMUp4bUg1WXJVU2FzYjBvRV84RDR1Y3R4Q3dB?oc=5",
-        "tags": [
-          "Teltarif"
-        ]
       }
     ],
     "doors": [
@@ -262,6 +262,26 @@
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzhuX2Qwblp3cDN4X21vRFlNbTRPQmhwRVQ4dUVXbC14UTQ4WWZYSGtNeFJVazMtSmF3Mm1zbllCbVhPLU5GaUxBUldGeDJ6NFlONGlvZ3pvUENFYUdZQktsaHVTWUw4TGt0LVJkQTN4NzZqU19VY1dxNWRoQ0JtZEV0TFBqYVd2T1ExMTZZbWI5N2FVTDZmNXBLVjI4N2x4SkZ2VFJJMXV0V21WQVVMbDlMcEdSV2xfMVpNbDRMM0hyWXd5dnNzQnE5MDVqNTIwNVh0Vjc1NA?oc=5",
         "tags": [
           "Apollo"
+        ]
+      },
+      {
+        "title": "Claude 3D Builds vs. Apollo World: Spielzeug vs. Verkehrsmodell - OrcaRouter",
+        "source": "OrcaRouter",
+        "publishedAt": "2026-12-24T20:07:13+00:00",
+        "summary": "Claude 3D Builds vs. Apollo World: Spielzeug vs. Verkehrsmodell OrcaRouter",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JMjNRMENQTEhTZV9CRC05bmY4S2NVbXgwcWwydDRBTEF5Nm9UQ3BwUGdpcmMwbncxN3JHdml3TF9odko3ZkpJWWw2RkpTQ0hEVXZ0UGZ1azFlaFNHQTRsbU5qSldLWWJLTmZLMklLd2ZqRGx2?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro - Handelsblatt",
+        "source": "Handelsblatt",
+        "publishedAt": "2026-12-08T08:00:00+00:00",
+        "summary": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODduanFfb3RhUjNDZzFpNUNKZUhEVFZIYmRwWjNZSVRXODRpS21weVJYdWRhOXpCNDZfbERyYl95VEc0SEUwMzY0eWpQc3pIcy1tMmJCMFhLS2Z0ZU1peVViQTVrVVo1R2pHenlubE9EaC1xUjd6bXBQNVcwZWM0NHFqeHNjWktsYWVDVnEzeXNuUDIyZWVUS0VTbXpGLS1lRlpYWkJNZ0FURVU?oc=5",
+        "tags": [
+          "Handelsblatt"
         ]
       },
       {
@@ -282,16 +302,6 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
         "tags": [
           "Dosya Haber"
-        ]
-      },
-      {
-        "title": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine - marineforum",
-        "source": "marineforum",
-        "publishedAt": "2026-11-19T07:59:49+00:00",
-        "summary": "Tender MOSEL: Vom Versorger zum Multitool der Deutschen Marine marineforum",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTUtRSlNLWXlnWU83aXZsZVUzUVRWUXJ2Q1JyTnhBSXZTMDUxTGVvbFFGWUhqc25GVUdKSE9rdVA4T21yUllvWF9oaVo1bFBfZXlrZ0F3OXBVWGVIUThnNW5NV1YwOUhjMWhoTU55OEZhYmZPeGc?oc=5",
-        "tags": [
-          "marineforum"
         ]
       },
       {
@@ -363,19 +373,19 @@
         "tags": [
           "Spiegel"
         ]
-      },
-      {
-        "title": "Autodoc: Gründer kaufen Apollo-Anteile zurück s - Manager Magazin",
-        "source": "Manager Magazin",
-        "publishedAt": "2026-08-19T07:00:00+00:00",
-        "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
-        "tags": [
-          "Apollo"
-        ]
       }
     ],
     "trends": [
+      {
+        "title": "Drohnenabwehr im Hafen – Emden prüft KI-gestützte Sicherheitssysteme - marineforum",
+        "source": "marineforum",
+        "publishedAt": "2026-12-29T07:58:00+00:00",
+        "summary": "Drohnenabwehr im Hafen – Emden prüft KI-gestützte Sicherheitssysteme marineforum",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3RwS1JrRXNWbzlISDFhT2Q1ZnJhUllDaVRxcmpDYmVCbEFVc1NpN1dWcDh2X3hjOXMtejZUMjh6RkNfanJZZFJRRU5vaDZxald6cTZtaUg5TXdsMC1SZkZURmhoZHg1ektjSmVhNWJjU1NVcmJCTHdBV1pySUp6ZGRVaw?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
       {
         "title": "KI in der Immobilienwirtschaft: Fluch und Segen - a3BAU",
         "source": "a3BAU",
@@ -482,16 +492,6 @@
         "publishedAt": "2026-11-23T08:00:00+00:00",
         "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate LTO.de",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "19. bis 21. November 2026, Hamburg - GET Nord 2026: Wie KI Gebäude und Handwerk transformiert - TGA+E Fachplaner",
-        "source": "TGA+E Fachplaner",
-        "publishedAt": "2026-11-21T08:00:00+00:00",
-        "summary": "19. bis 21. November 2026, Hamburg - GET Nord 2026: Wie KI Gebäude und Handwerk transformiert TGA+E Fachplaner",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTVh0VHhUclgwY1RYQzBDTGRCTVNJbERaZC04dnoyLWU2VnlfYlZTZHNIUmtfMkRDZnRpMGFXVF84RWt5ZDdNVUlEVkdwYkZMT0Q0cXlsUlVWSTZOU1hxNVlYb0hyYkpnM19yZ2ViczZhUnZjUV9xYU9wVUJGbmhLX1B6MGpOdmVjN2lWcTNhRzFmOEw0MXdBeW9xay14YzhSTFQxbmd0THZSczZQQXo5WlhwSGNFeXB3OFlCc2syVXlwZkN0YWZv?oc=5",
         "tags": [
           "KI"
         ]
