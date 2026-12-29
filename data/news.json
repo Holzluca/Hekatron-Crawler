@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:00:05.921739+00:00",
+  "generatedAt": "2026-12-29T01:41:47.448341+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,17 @@
     ],
     "pfs": [
       {
+        "title": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara - mobiFlip",
+        "source": "mobiFlip",
+        "publishedAt": "2026-12-28T19:15:49+00:00",
+        "summary": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara mobiFlip",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjVUellibHIxaWFVeWcweURMRUN0X1g0emRUaUpzNmZjUFo0TDdSNHg2VklBcER6aFRJT21LZ0hyVTBRNnBtZENYU2dxcDZXRWZHR1EwTHAxdDNHNUluS1p2aUJ0OTVYaV9EV0JHRnBjT1BXTEtJbEI1OTMxU0Rmd3lfTFl5d1g2a29LcHVXY0E1SUY5aXdrcUpZR29GTXN0LTVHdVdLaXZ5V0HSAbABQVVfeXFMUFhtc1M1V2wxdW9zTC10Tm1RdnM3b2Q1Umd1cFduZjhLa0JDaThKSHhsbnpQYzNxdkcxaVlqczVzemhaV01GVlI2eW9pdlRHQjVmbEpsaE4yUVFPamx5a2pNSVBnRmRuai1zeFBfU1Z5SkJiNlZicG51UlJsai0xaWQ3dklOWWpwR1VVZlJMaTZPVk1LSFpfekJja1Z3QUdUT1FBTUl4T19BZnFiWDlFQ1c?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
+      },
+      {
         "title": "Bosch und Buderus: Offizielle APIs für Wärmepumpen - Caschys Blog",
         "source": "Caschys Blog",
         "publishedAt": "2026-12-22T15:30:13+00:00",
@@ -142,16 +153,6 @@
         "publishedAt": "2026-12-22T12:31:00+00:00",
         "summary": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer FOCUS online",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVTNMNnM3Q0tnci1oek14NTEwTXFRNUI3anUtVkJTQklsRUNmTk91TVJvRVlianlaNjhndGVNRUl1WElyc3o0LVl5Nldxckc4bTBvSmJISmtERU9SVV9yanB4UndraFRibmlGZnZ1YlpZUjV6YWdQMVRwb3pBOG5yTnFHUFhoX2tuNUhHMW0ySjNodnJfQWxVaW1objZpSUJGU25ReFBhR0QxNi1rcW1BN05xLUVkOGlwR0VJaWVTY0JUb0gza3ltWW5wZF80QUdOWW9rdUl6ZzhwQXd3TlEyY1pjbjdabEZrQUFQVw?oc=5",
-        "tags": [
-          "X-Sense"
-        ]
-      },
-      {
-        "title": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € - SmarthomeAssistent",
-        "source": "SmarthomeAssistent",
-        "publishedAt": "2026-12-21T08:49:53+00:00",
-        "summary": "X-Sense FS61 mit sechs vernetzten Rauchmeldern und Basisstation unter 100 € SmarthomeAssistent",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGg0UXU2eHMwZUd0djJmQmh4YjBNUW15NkpMTG1CVnlvdkI4Ym0ydlNNdjdwTXFaQmxETjU3dG41UjM0OEtOYU1CN3B1b01mQUt6Y0drOFhJSllDZnBqRi1WcGwzTFJqQy1EZzhiR3RNN3VVVHhLSjBBQ0h5UFp0SWxR?oc=5",
         "tags": [
           "X-Sense"
         ]
@@ -264,26 +265,6 @@
         ]
       },
       {
-        "title": "Claude 3D Builds vs. Apollo World: Spielzeug vs. Verkehrsmodell - OrcaRouter",
-        "source": "OrcaRouter",
-        "publishedAt": "2026-12-24T20:07:13+00:00",
-        "summary": "Claude 3D Builds vs. Apollo World: Spielzeug vs. Verkehrsmodell OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JMjNRMENQTEhTZV9CRC05bmY4S2NVbXgwcWwydDRBTEF5Nm9UQ3BwUGdpcmMwbncxN3JHdml3TF9odko3ZkpJWWw2RkpTQ0hEVXZ0UGZ1azFlaFNHQTRsbU5qSldLWWJLTmZLMklLd2ZqRGx2?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro - Handelsblatt",
-        "source": "Handelsblatt",
-        "publishedAt": "2026-12-08T08:00:00+00:00",
-        "summary": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro Handelsblatt",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODduanFfb3RhUjNDZzFpNUNKZUhEVFZIYmRwWjNZSVRXODRpS21weVJYdWRhOXpCNDZfbERyYl95VEc0SEUwMzY0eWpQc3pIcy1tMmJCMFhLS2Z0ZU1peVViQTVrVVo1R2pHenlubE9EaC1xUjd6bXBQNVcwZWM0NHFqeHNjWktsYWVDVnEzeXNuUDIyZWVUS0VTbXpGLS1lRlpYWkJNZ0FURVU?oc=5",
-        "tags": [
-          "Handelsblatt"
-        ]
-      },
-      {
         "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-05T08:00:00+00:00",
@@ -369,6 +350,26 @@
         "publishedAt": "2026-10-15T20:05:04+00:00",
         "summary": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World e-fundresearch.com",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZDaG5IT3czNmZxMWF3czAtUmxLcjBVOHVBT0VMckw3TXEtbDJaLWhpZjhSb3E1ZFRqcjNpdHhhRG1aUVBQYy1NR0NIUG5qT2s1RnNMeGxsWHBBYWNySXpoRnNZZ3hXODNNZVA3TUNhbFByMzVwM21BOThzWDBZTlN6Yjl4RC02eHpPQldvM1BDTmsxZHY4VEVsZDVPNGRCNlFCZ2M1enVrbW1fU3FKc0tRX3R1MWU5TEVYTkdYdEFOWWc4MGdVUlhVQkUtTWF6WjVGUEtUTzJzdEg3OU44QXZ1ZlB2MkhI?oc=5",
+        "tags": [
+          "Apollo"
+        ]
+      },
+      {
+        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
+        "source": "Spiegel",
+        "publishedAt": "2026-09-01T07:00:00+00:00",
+        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
+        "tags": [
+          "Spiegel"
+        ]
+      },
+      {
+        "title": "Autodoc: Gründer kaufen Apollo-Anteile zurück s - Manager Magazin",
+        "source": "Manager Magazin",
+        "publishedAt": "2026-08-19T07:00:00+00:00",
+        "summary": "Autodoc: Gründer kaufen Apollo-Anteile zurück s Manager Magazin",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0RLWFVkamNsNERFUU9JODZsdWRaOUZiWWZFUHlVYVBLNENwb3NFb21oMVRaVmR3UmFnNDZFaTN0S0JSVDl1bE1rZ0hJRTRSLWc1Z2FPMjQ1b0htTDFtUDNCXzBsSDZveTRwVXBjM1lydUlJTXZCbEw0UzYtRWlENlc1MlNJNFQwUE0tTk1OT3gzN2dQSHRVSUJsYmVHbldGekN0WlRrbUZkUWVjTmo2cUxkOUU1MFdmTTk2SHhaWFNkVG1MSHJ1aU1fRXdJSHQxeVNZWXpLUGE?oc=5",
         "tags": [
           "Apollo"
         ]
