@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:46:06.170722+00:00",
+  "generatedAt": "2026-12-30T03:11:39.200142+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -322,13 +322,13 @@
         ]
       },
       {
-        "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
+        "title": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein - Unite.AI",
         "source": "Unite.AI",
         "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFtRXRvNG1SdDhNSVE0Uno3SlVFVlRtenUtR2ozLTI5STVGMnJ3eWppa2xjVlQ2bmRXZXZ0S2VabzZBWFQ1QS1YVDNGXzBiQnNvUENiUGFKTEVjRHRvQVhrS1ZIamRPVmdVbkpYQTJDODNnazZ6bWdLTHVJZ0RKX1AzanRjV1VGbFdLazFtQVZYbVRqdzlZ?oc=5",
+        "summary": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWxzLTlwbmtlQWNVcWlaVUtiR3VnQVVheFFvSkNPcGE5VEtKc0dkQVR3OG1HOHF1YmpUMTVaMDZLY0lwZXNGTmdJVGRpX3BxOUh0LWxqODhadUQyRlRHUV84YXlNTjVONlhVeWVQZ2tHamItYjFuSng5bUR4ZG9XZVl5UGVITVJDM2cwdWdhUmVuYVpVaGc?oc=5",
         "tags": [
-          "Unite.AI"
+          "Apollo"
         ]
       },
       {
@@ -339,6 +339,16 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTJpQjJEZ251Q1A1aExOT2ZvTDJwcjNFM0wzZkRQVzhFeU1FOEhvT3NWajhROTk1cll3ZlJMeTYtbklMMVJCLTJDVlJsaVIyMDRud2hOOFk1SFRsVUhseFQtSVBMVVVJQkNLS3VzcTFHVjJEZ3RXdVVrR2dhVC1ZYUxmQ1dPbUQtSkxPX3otVmxBMlREX2FJ?oc=5",
         "tags": [
           "de.qz.com"
+        ]
+      },
+      {
+        "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
+        "source": "Unite.AI",
+        "publishedAt": "2026-11-16T08:00:00+00:00",
+        "summary": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFtRXRvNG1SdDhNSVE0Uno3SlVFVlRtenUtR2ozLTI5STVGMnJ3eWppa2xjVlQ2bmRXZXZ0S2VabzZBWFQ1QS1YVDNGXzBiQnNvUENiUGFKTEVjRHRvQVhrS1ZIamRPVmdVbkpYQTJDODNnazZ6bWdLTHVJZ0RKX1AzanRjV1VGbFdLazFtQVZYbVRqdzlZ?oc=5",
+        "tags": [
+          "Unite.AI"
         ]
       },
       {
@@ -360,19 +370,39 @@
         "tags": [
           "Apollo"
         ]
-      },
-      {
-        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
-        "source": "Spiegel",
-        "publishedAt": "2026-09-01T07:00:00+00:00",
-        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
-        "tags": [
-          "Spiegel"
-        ]
       }
     ],
     "trends": [
+      {
+        "title": "199.000 Euro Förderung: Lahnau setzt auf KI-Steuerung für kommunale Gebäude - Mittelhessen",
+        "source": "Mittelhessen",
+        "publishedAt": "2026-12-29T18:00:00+00:00",
+        "summary": "199.000 Euro Förderung: Lahnau setzt auf KI-Steuerung für kommunale Gebäude Mittelhessen",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVNqQUpnNzBhZC1NUk9HTlJqM2syNjh5N2lPV2VlcG8tbXlUOXRjcmxZQk5Xa0xaTVVvY2RqdnhTV25YVUZKNEZ5NXlsZnlrNXFsRV9VZlZ1cUZDSF9FT0d2NDd3WXhoQXRNNEVSMzB4RDFzd2YyUmRqeFN4bS1lWVh6ZmRsWHNiV29OMmZtWkR1YVh2cXZMSEs2aXExV2NmZG5WU3RuejBtdlJHOWp4ckZEUmJ4eTZHcDU1SFNSSnhCa0JJd0E?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Drohnenabwehr im Hafen – Emden prüft KI-gestützte Sicherheitssysteme - marineforum",
+        "source": "marineforum",
+        "publishedAt": "2026-12-29T07:58:00+00:00",
+        "summary": "Drohnenabwehr im Hafen – Emden prüft KI-gestützte Sicherheitssysteme marineforum",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3RwS1JrRXNWbzlISDFhT2Q1ZnJhUllDaVRxcmpDYmVCbEFVc1NpN1dWcDh2X3hjOXMtejZUMjh6RkNfanJZZFJRRU5vaDZxald6cTZtaUg5TXdsMC1SZkZURmhoZHg1ektjSmVhNWJjU1NVcmJCTHdBV1pySUp6ZGRVaw?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "KI in der Immobilienwirtschaft: Fluch und Segen - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-12-09T11:01:46+00:00",
+        "summary": "KI in der Immobilienwirtschaft: Fluch und Segen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1VHczJfc1VzbHNBRHFGM01fWFlHZFJaenhNeVFzV2NBbmlwR3dQeGRoLUdmVmhLdm0zUzg4M09oNmVvU0ZUNl80THRQXzJEODVLbXI3MHhvZEdHVF84clhUeHMzMm9kZUVpdQ?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
       {
         "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur.de",
         "source": "Merkur.de",
@@ -384,6 +414,36 @@
         ]
       },
       {
+        "title": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude - SAP News Center",
+        "source": "SAP News Center",
+        "publishedAt": "2026-12-09T08:00:00+00:00",
+        "summary": "Techem setzt auf SAP für die nächste Generation KI-gestützter Building Energy Intelligence im Gebäude SAP News Center",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXJiT1d3Y0hpMF84cnhxLUtranZpNkpjc2dwbXFJWC15V3FndFl1SldmQ3hHZnZVVlM3WHhlQW05YU9kZ2dzSENsTElWVXFmLW9RVWJDRHhhbWFDTHZvc3BGVS1VMUh2VkRxR2dqWlNDamk2bE41ZFQwa2N2SWdaMm5ZYkVONU9aWE52X012d1BCMHlpWGRaaXF4X0NZR1BBWGl0UTc5NVl3QnJNRmkwaDd1dUJhSWhxQjRlMEZ3?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
+        "source": "t3n",
+        "publishedAt": "2026-12-07T08:00:00+00:00",
+        "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
+        "source": "Logistik Heute",
+        "publishedAt": "2026-12-03T08:00:00+00:00",
+        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:00:00+00:00",
@@ -391,6 +451,16 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
         "tags": [
           "Nachhaltigkeit"
+        ]
+      },
+      {
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
+        "source": "Stuttgarter Nachrichten",
+        "publishedAt": "2026-12-01T08:00:00+00:00",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "tags": [
+          "KI"
         ]
       },
       {
@@ -414,84 +484,13 @@
         ]
       },
       {
-        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
-        "source": "a3BAU",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
+        "source": "LTO.de",
+        "publishedAt": "2026-11-23T08:00:00+00:00",
+        "summary": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate LTO.de",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
         "tags": [
-          "a3BAU"
-        ]
-      },
-      {
-        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
-        "tags": [
-          "Siemens Press"
-        ]
-      },
-      {
-        "title": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City - Wirtschaftszeit",
-        "source": "Wirtschaftszeit",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Siemens eröffnet Buildings Experience Center in der Wiener Siemens City Wirtschaftszeit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTk84S1R2RlRKQUduTE8ycDliVVA0U2ZpUDk5MzlOZmlPMDhoOTRYRVFRRnNzOFlVdG5sNDcwTVRxbnpHR0pPUWM2cGM4RHlJSENpdzI2dHpBWFotWWdjcHVqdFdVZXFLN0M4Q3FydkFZbzI2Qmp2QjdyVWpKSzBZbmtNQWZTTmJ3VV9rYWF4X3R3OGRRUDdzR2JueUpDR0F3Ymh0TzNjVDd5b25zMlE?oc=5",
-        "tags": [
-          "Wirtschaftszeit"
-        ]
-      },
-      {
-        "title": "Gebäudetyp E: Warum das Gesetz günstigeres Bauen bremsen kann - WirtschaftsWoche",
-        "source": "WirtschaftsWoche",
-        "publishedAt": "2026-10-26T07:00:00+00:00",
-        "summary": "Gebäudetyp E: Warum das Gesetz günstigeres Bauen bremsen kann WirtschaftsWoche",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHluZHVvQXBvOWxSeTAzZ21rNDJwRElrZldYVEZYV0dpM0FsUm9zcncxVWhLYVVBUC1JaU9jRlhFV0dKeVZHVFNtazNsWEJLRVVIR0JKTG9VVTZmMTZnbXkzcDNiUk5KSWNmdmtNWEthQkpPdVc1YS1xZWlJcWNKaktDUE83Rk96WmhQNkVLeG5iNmdMdFdzRC1hSFAxRDdEOEdwaGhFRXJweGhXMm1STHBGT3ZBN1Jq?oc=5",
-        "tags": [
-          "WirtschaftsWoche"
-        ]
-      },
-      {
-        "title": "Elektroberufe eröffnen Jugendlichen viele Wege in die Zukunft - Nau.ch",
-        "source": "Nau.ch",
-        "publishedAt": "2026-10-13T07:00:00+00:00",
-        "summary": "Elektroberufe eröffnen Jugendlichen viele Wege in die Zukunft Nau.ch",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWk13SV83cjR5bWZBSHlmOFhzU1RqTXlyV1JsdFF2UEczUTFJZGM1UW9La2pTWFE3THdWck5jbm1qSEY0WlZGOU9NN0tsbzZxWE1kOS1xdXgtZmw1VS1wWlhPSnNZUWFuWGQyMzMtZllJTWtwdkdSY1hxeGdPdVphZFppN0V0XzhMcWJWMDlhS09QT0FzUE0wMlozZDN5YVR4QnlZRA?oc=5",
-        "tags": [
-          "Nau.ch"
-        ]
-      },
-      {
-        "title": "Retrofit: neues Leben für bestehende Anlagen - Vogel Communications Group",
-        "source": "Vogel Communications Group",
-        "publishedAt": "2026-10-12T07:00:00+00:00",
-        "summary": "Retrofit: neues Leben für bestehende Anlagen Vogel Communications Group",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenRBSVVPZmhHSWNzSVBZaG5wTmwtdzQzdnlOTEZkVUtzRGRNOHVTWlN6cldldTdSM2hMSmpIN3JoQ2taY1pkY1dTWnVxcThqZVlyYmtkeEhHbm5mclZGQWdRVmw4Y19hZFhBWVI5MjVwM1FBUFBMVnNRNk5RZkZhd3lrb0E1dTNhc1FOSExDaTU4bDlqTXE0S2NoQ19GbFhmUGNfMUd2MnBiU3B4ajRxY21JOTdpUWM?oc=5",
-        "tags": [
-          "Retrofit"
-        ]
-      },
-      {
-        "title": "Heitec zeigt Retrofitlösungen auf der Maintenance München - produktion.de",
-        "source": "produktion.de",
-        "publishedAt": "2026-10-07T07:00:00+00:00",
-        "summary": "Heitec zeigt Retrofitlösungen auf der Maintenance München produktion.de",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVB3d1pWRGUwR2h3bVhsQkowczFzWlVyRzloOU12VnJrVzFyLVh0dFplUk0wa3lEa1dBakVucGpMSGVEZHRyb0FNRTRjalRKd0FMVkx3U0Z3ck5Xei1yMld5bllRZS16NzExSHQ5Vnd4STVQRUtWSHcyU2luNWhOSld5Y1p5NWRzWkdhTXpTT09BeXFsU2Y3S1BMdTB3VVB3UnZzMkVQSFQtZzNI?oc=5",
-        "tags": [
-          "Retrofit",
-          "AI"
-        ]
-      },
-      {
-        "title": "Werkzeugmaschinen-Retrofit für höhere Fräsleistung - Produktion Online",
-        "source": "Produktion Online",
-        "publishedAt": "2026-10-06T07:00:00+00:00",
-        "summary": "Werkzeugmaschinen-Retrofit für höhere Fräsleistung Produktion Online",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVN1alRxeFZYUllqdEIzRlc2Z3BDcmRJOVhMOWJJblM1UkEzZDZnUkIyZXRLM0JNWkh5UVRHSEYzNGFGNG5Bd0NtOVhHZUhnRzQyb3BGVVQ5eEwtek03QzNNaUczOHowWU9pRlFYUWF4T0pQbGVwd0xsZE9fRmtUUDhYTnJLN2M0MmFTdTkyeFpnOVFuRWE4Z2VELW9oZzFOYkhyTQ?oc=5",
-        "tags": [
-          "Retrofit"
+          "KI"
         ]
       }
     ]
