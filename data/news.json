@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:01:18.790959+00:00",
+  "generatedAt": "2026-12-30T18:37:12.816072+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -125,7 +125,131 @@
         ]
       }
     ],
-    "pfs": [],
+    "pfs": [
+      {
+        "title": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer - FOCUS online",
+        "source": "FOCUS online",
+        "publishedAt": "2026-12-30T06:41:00+00:00",
+        "summary": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer FOCUS online",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVTNMNnM3Q0tnci1oek14NTEwTXFRNUI3anUtVkJTQklsRUNmTk91TVJvRVlianlaNjhndGVNRUl1WElyc3o0LVl5Nldxckc4bTBvSmJISmtERU9SVV9yanB4UndraFRibmlGZnZ1YlpZUjV6YWdQMVRwb3pBOG5yTnFHUFhoX2tuNUhHMW0ySjNodnJfQWxVaW1objZpSUJGU25ReFBhR0QxNi1rcW1BN05xLUVkOGlwR0VJaWVTY0JUb0gza3ltWW5wZF80QUdOWW9rdUl6ZzhwQXd3TlEyY1pjbjdabEZrQUFQVw?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
+        "title": "X-Sense SBS0A: Neue Basisstation mit Matter ist da - HouseControllers",
+        "source": "HouseControllers",
+        "publishedAt": "2026-12-29T12:47:11+00:00",
+        "summary": "X-Sense SBS0A: Neue Basisstation mit Matter ist da HouseControllers",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ29RclJiUnFJOGVvNDdjU1AxS2VtcHYxa0duU0lmMzY5WllXNjFWUndONlVRQ3AzM0x1dTNpekZ3blVkSWtQUEdid1Z6VWJCMHFudWVqdmEtaTMtUHdpYnR6UWpXRDB0TjlHSTRHZ3VOdDRucl9KZXRKdnU5WFdkZzZFSQ?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
+        "title": "Unsichtbares Smart-Home-Upgrade: Clevere Unterputzmodule von Bosch jetzt 42 % günstiger - PC Games Hardware",
+        "source": "PC Games Hardware",
+        "publishedAt": "2026-12-29T12:26:00+00:00",
+        "summary": "Unsichtbares Smart-Home-Upgrade: Clevere Unterputzmodule von Bosch jetzt 42 % günstiger PC Games Hardware",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUFoV1k1NURNYUlCalUzMWE3a191RnVidjJWdUZDZkM5c3BNWXpjMk84RHprc0M4T3VIdngtcjYyMnFtblZISUZEeHJHekEzM1hFV3VpV2c3eEJSTE01U3c1TU9lbDZGWWxITkRORW9maHllZnpOQVNidU9oLWRVay1ZUUlnbHRYb3YydmU0dzdBQzJpRndlQ21EbDRITnAybHZTcjJPbDNYd0hkY0JRbXJ1ZDhRVDFNZzhwNXNxUDk2c3U1aHRsYQ?oc=5",
+        "tags": [
+          "Bosch"
+        ]
+      },
+      {
+        "title": "X-Sense: Basisstation mit Matter bringt Sensoren auch in Apple Home und mehr - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-29T09:45:05+00:00",
+        "summary": "X-Sense: Basisstation mit Matter bringt Sensoren auch in Apple Home und mehr Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDdlRWVhQ2hXSkszb2hod256blNCTFhtbHVhdjVkbDVLaHNwTGExZGMtZ25fc0MzVTRZWUdvZ1hYQ3hmd3lSOXpKaWtiYzJKczZERTVuSjhtTHhwcXRrcElianBsYmUzMFB0MnRNSkh3aUN0NEFRaDd5UUMzX0JMX1FTVmV1Q2w2bjZ6bkhGVUlhY2NpcVVaSElMcHU?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
+        "title": "Home Assistant: Version 2026.12.4 bringt Korrekturen für Hue, Midea und FRITZ!Box - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-29T05:30:04+00:00",
+        "summary": "Home Assistant: Version 2026.12.4 bringt Korrekturen für Hue, Midea und FRITZ!Box Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQi11czd1cDRYYTg2M3BQZGpPSDgxRXRQc1pqOXpTNHcxRExIZy1leXBwb2NmR3F1ZlFBTkR5bTR5eHM2bS1PWnBORFNLR3JFcHBJMl9xMVRLekdQQjFhbnExeHVKa1k0bnI5R05KemMtM1FydWJrZ2hRTFlyQnl4TFR4b253VXBtTDZDRFhoY0lnSGthcVdybVEtTlV6djY0SmgwSWtUeFdnTlpUWHc?oc=5",
+        "tags": [
+          "Caschys Blog"
+        ]
+      },
+      {
+        "title": "Cyberport: Bosch Smart Home Licht-/Rollladensteuerung II, 2er-Pack - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-29T05:25:51+00:00",
+        "summary": "Cyberport: Bosch Smart Home Licht-/Rollladensteuerung II, 2er-Pack n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMExGN0lCRjd6U1VQbVRaM2k5TmRPX1lQbWZxWU16ZXUzbU5CVmNiTmZsclNZUEVLUWtpNmRSek1lS0FnMFJlSVJOU1d3LWt1eHBMQnNBZnliOE9ZSnU5bXBnMjROQUF6N0VWMXZKbGo5dExuaFRhWFNHbHkwbmQ4OTFqQkNBU3ZpcGZIUDNYV0QwSnZrdkt2RkRQQjNCb1BXUjlwMFpVRXR1QUF0RWpN?oc=5",
+        "tags": [
+          "Bosch",
+          "Smart Home"
+        ]
+      },
+      {
+        "title": "Licht und Rollläden smart nachrüsten: Bosch-Dreierpack bei Cyberport für unter 120 Euro - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-29T05:00:00+00:00",
+        "summary": "Licht und Rollläden smart nachrüsten: Bosch-Dreierpack bei Cyberport für unter 120 Euro n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOV9uUklNeFNHa25QaUhZeUNhaGZTTlFPTnUwbXlZV1JQR1pidG9ranE4b1U1enByeUhPSWs2b2dJMHZlSEpFVldfd1FqWnppOEo5cGxaeWtCQkRTcEVwQzAtdzdSaVByMlJiUGhZOEIyeEMwb3hVZWE4RVl6MlpmR0FHZ05KSkFvaUNNaUd4XzEwdXVhVmdLZ3YxWGE5eXgyamVKM1lvMVlmdjF0blE1Vk1rd2g2UHkyTDBWeXliTXVrcENEdHg0WWtMdmhjeG5zZ05XRW5HXzY0WUxhX2xn?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
+      },
+      {
+        "title": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara - mobiFlip",
+        "source": "mobiFlip",
+        "publishedAt": "2026-12-28T19:15:49+00:00",
+        "summary": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara mobiFlip",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjVUellibHIxaWFVeWcweURMRUN0X1g0emRUaUpzNmZjUFo0TDdSNHg2VklBcER6aFRJT21LZ0hyVTBRNnBtZENYU2dxcDZXRWZHR1EwTHAxdDNHNUluS1p2aUJ0OTVYaV9EV0JHRnBjT1BXTEtJbEI1OTMxU0Rmd3lfTFl5d1g2a29LcHVXY0E1SUY5aXdrcUpZR29GTXN0LTVHdVdLaXZ5V0HSAbABQVVfeXFMUFhtc1M1V2wxdW9zTC10Tm1RdnM3b2Q1Umd1cFduZjhLa0JDaThKSHhsbnpQYzNxdkcxaVlqczVzemhaV01GVlI2eW9pdlRHQjVmbEpsaE4yUVFPamx5a2pNSVBnRmRuai1zeFBfU1Z5SkJiNlZicG51UlJsai0xaWQ3dklOWWpwR1VVZlJMaTZPVk1LSFpfekJja1Z3QUdUT1FBTUl4T19BZnFiWDlFQ1c?oc=5",
+        "tags": [
+          "Ei",
+          "Bosch"
+        ]
+      },
+      {
+        "title": "Bosch und Buderus: Offizielle APIs für Wärmepumpen - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-22T15:30:13+00:00",
+        "summary": "Bosch und Buderus: Offizielle APIs für Wärmepumpen Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBnNWJrdGV5cVRIR0VlSFZZOUM3SkhjdDRkVnl0bi1HTlJBVTMwTFFQWER3RGF3RlJlT0VmRVc0UmJhdmNEVHBUdDN3Q01zS29TTjdYOWNZckJjdTRvRHVicUxpa2I2aThrdWtqbEs1WVktRUd0UE5lQVBja041MlV1MTJnaUo0?oc=5",
+        "tags": [
+          "Bosch"
+        ]
+      },
+      {
+        "title": "Amazon: X-sense smarte Rauchmelder mit Basisstation - n-tv.de",
+        "source": "n-tv.de",
+        "publishedAt": "2026-12-19T20:23:34+00:00",
+        "summary": "Amazon: X-sense smarte Rauchmelder mit Basisstation n-tv.de",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFBLSTY1aElkdjZPQlBwUnpTa0ZybWhMS2F2cWV1UG5FdU9neGNiM0pqa1RHM08zWVhUOWxmVmt3ZlFiWTFUbHNnXzJoT1JZN0xJZHNZV1M2dFAzZlg4WWkxbkhFSXlwZTNQa3QwZXFrRTNrTENhUkpDUzRxbzctbzNTdkxpekxhZ1ZIYW02c1Z4WEdYNmlnWl8yb21VRHJhTWc?oc=5",
+        "tags": [
+          "X-Sense"
+        ]
+      },
+      {
+        "title": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung - Netzwelt",
+        "source": "Netzwelt",
+        "publishedAt": "2026-12-19T17:47:44+00:00",
+        "summary": "Smart-Home-Angebote: Günstige Geräte und Kaufberatung Netzwelt",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USVlReVBtM2oyZmdXSFpKZGtVMXlPR283U2d4Rzk5SGtLazQ1bzl2OVdqQmllbWtLVXFzcmNqcVRFcXVGdFU4eFdSQVBKVjBZMkxuOHNlWDIxMTl5SndjZGlKdVNxemg4YS1wRkdTd3V4TTBSNVBN?oc=5",
+        "tags": [
+          "Netzwelt"
+        ]
+      },
+      {
+        "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
+        "source": "Teltarif",
+        "publishedAt": "2026-12-17T08:00:00+00:00",
+        "summary": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm Teltarif",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGpaejhHbHN3TjdEY1FjUWNDZTlPVVFnZjFUdlpoRmhWYmt0NHprQ1l3bjdHQk04R2lTNm92b2lWRndJZ0pxR0xBT0lHdTBVR3JrbUNVeHhLQ1VVS196VEg1YTRQS2FwUGdvU1RadHBTQ0J4RWNDUkFoY0ZzR1dCbA?oc=5",
+        "tags": [
+          "Teltarif"
+        ]
+      }
+    ],
     "doors": [
       {
         "title": "Apollo Global Management-Aktie: Fonds kaufen Shell-Anteil für 1,46 Mrd. Dollar - AD HOC NEWS",
@@ -264,7 +388,7 @@
         "source": "marineforum",
         "publishedAt": "2026-12-29T07:58:00+00:00",
         "summary": "Drohnenabwehr im Hafen – Emden prüft KI-gestützte Sicherheitssysteme marineforum",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3RwS1JrRXNWbzlISDFhT2Q1ZnJhUllDaVRxcmpDYmVCbEFVc1NpN1dWcDh2X3hjOXMtejZUMjh6RkNfanJZZFJRRU5vaDZxald6cTZtaUg5TXdsMC1SZkZURmhoZHg1ektjSmVhNWJjU1NVcmJCTHdBV1pySUp6ZGRVaw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSG1YbFFCYWJPajlHMnphZXdUd0dwMU1HS2t2NVUySGpscUlmSjBHY1RiLVdjNGdwU0dBbklIR0tKX0xsN2M0bmxLdnFaalc5VzVWUEpRcFEyTktZZUJGYTNDU1hTdGI3bmVIMTFUMDdERVhYTTZQbHg0a0hUM28zVXgwaHpqWUU?oc=5",
         "tags": [
           "KI"
         ]
@@ -277,6 +401,16 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qb1VHczJfc1VzbHNBRHFGM01fWFlHZFJaenhNeVFzV2NBbmlwR3dQeGRoLUdmVmhLdm0zUzg4M09oNmVvU0ZUNl80THRQXzJEODVLbXI3MHhvZEdHVF84clhUeHMzMm9kZUVpdQ?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? - Merkur.de",
+        "source": "Merkur.de",
+        "publishedAt": "2026-12-09T08:00:00+00:00",
+        "summary": "Ritterburg im Sanierungscheck: Zwölf Millionen für Schwaneck? Merkur.de",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN0NxTGJmWWNlVUViWWFGZlVDd1NvQjVJdVgtd0NGNHNqUlVmOXZ5RkJkSVFFOGYxUFpvV21yd01oYkVUMnZfX3A5UlZVRW5QcTQtcHA3OHV0U0gyRU0ybG1aZElTcVRMeW53MXVZS3FselYzZ011NHpuelhITWtXcnR6THhJMzNNdFdyd19oS3E3amZUckhodDg4TFgwMG5uVkxsazYwX1RISWpxcXpVUHFxZm42SlgtX0RKSDZIQVZJMzdFOGFOMVlfUlFDOGxyaGVxYVJTclVmZw?oc=5",
+        "tags": [
+          "Merkur.de"
         ]
       },
       {
@@ -300,13 +434,13 @@
         ]
       },
       {
-        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
-        "source": "Logistik Heute",
+        "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
+        "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
+        "summary": "Nachhaltigkeit mit Wirkung GBG Gebäude- und Baumanagement Graz GmbH",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObTJEdDAtY2U3elVaRjh5SnVsZTlBMjlEb0pEd0Z1dkc5NFdFemNaSmdKWkktbXZCRHpWTkZHcGlZaXdmZHZ2NUdIbWZqTXRWUWZTVHpuS0VpWUJWbWh5OHo2dmlfOWJjeFFqVTk3YURScDFyUHlIUVdJdTR2cXMyX0VvRUVsMkJHd3M3Sg?oc=5",
         "tags": [
-          "KI"
+          "Nachhaltigkeit"
         ]
       },
       {
@@ -320,6 +454,26 @@
         ]
       },
       {
+        "title": "Cybersicherheit: Cyber Resilience Act 2027 - Deutscher Presseindex",
+        "source": "Deutscher Presseindex",
+        "publishedAt": "2026-12-01T07:30:00+00:00",
+        "summary": "Cybersicherheit: Cyber Resilience Act 2027 Deutscher Presseindex",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEFpYThqbXh2YjFyaGN5cXBuN2JGQ0tqal80TEpNX1F0Nk9Nc2MwcEF5azcwLUQySjN6SEwyQm9zYms2al9WRVBHdjRqVVpNN01fZDctZDIxVEVYLTJNRjVhMUxmN3FLQmViUmY3YmdrS3ZDaHdDZW5nWmREYlJYekZXZG4yQ2xEODVnMnBpNVhzeWM?oc=5",
+        "tags": [
+          "Deutscher Presseindex"
+        ]
+      },
+      {
+        "title": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache - kma Online",
+        "source": "kma Online",
+        "publishedAt": "2026-11-24T08:00:00+00:00",
+        "summary": "NIS2 im Krankenhaus – Gebäudeautomation ist Chefsache kma Online",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJ6TzVITVk1dDByRTRTNV95Z1l5alFOM2lGUEdWci1MNW9TY2huQjhGNEhfWUNZT1pkSnkyS0N0aVVPLTlUa1pQSGpaa08ySk00YzRuR0VqRXlCUUZ2VUtOVmZoRVpMdG9nX2gxdHF1YTZTX1lTM3lnSjhRbjllcWdYUGdPX1ZIcTB4RWNWdTk0aDZoMU5iSmdqMGhuQUZnRkJ6SlNsdnEyMHcwMWNpdlNkU3Z2NE1pdkM0?oc=5",
+        "tags": [
+          "Gebäudeautomation"
+        ]
+      },
+      {
         "title": "EGMR sperrt Anwältin wegen ungeprüfter KI-Zitate - LTO.de",
         "source": "LTO.de",
         "publishedAt": "2026-11-23T08:00:00+00:00",
@@ -330,43 +484,13 @@
         ]
       },
       {
-        "title": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort - a3BAU",
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
         "source": "a3BAU",
-        "publishedAt": "2026-11-19T08:00:00+00:00",
-        "summary": "Energieeffizienz öffentlicher Gebäude: KI trifft Komfort a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd2pRWjZEWW50WGpqR2doWWh0bnRjeXlyR3J0Y0VLdENjYU1JNUduUWtUUlpKYkJoY3NZYlY4VFIxcEtmOWlvekREYlBfN0JnamlPZWNfX3VzLUtRRmxfS1p0S2ZZbGxiNUZSTkg3c3lQcE41VjFicW5xYmxmb3M?oc=5",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
         "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "qapture startet KI-Agent qentin für Gebäude - Trending Topics",
-        "source": "Trending Topics",
-        "publishedAt": "2026-11-13T08:00:00+00:00",
-        "summary": "qapture startet KI-Agent qentin für Gebäude Trending Topics",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCTmZKSkdaV2VwU3RVaWxfVEZYSHpjSkhNMWtOTlhmZzhDMkZuUXR1Z1FCcWh1eEVPQVdvNjFkbjZJWUt3Q1htbl90d1pLTmpPTGdWc09tSDNJZ2lTZl82cHVjc2ttWEd4ZmxUMGxuTTRiNXd2TG9hZw?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude - Business Geomatics",
-        "source": "Business Geomatics",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "Sprechende Gebäude: qapture startet KI-Agent für Bestandsgebäude Business Geomatics",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWRLLWZNaVJrMnQxdWxTSEYyUmkydHFDMWJheVJ5M0t2SUVXU09COTVocU1ZRzZiTFhZcnVIQ25uTG5BTFdOVWRBbHF1VEgzOXlob0NKbDd6MEc3TVRJWnpudDJzQ1Z4NzdsVzdhREZLNi1vdU5nVEVjVVR6bVBDcE5xSnZnTnc0V1lMN1ZHN0JHeGp2M3hzNU9MalFZRnh6ZEkwZQ?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
-        "title": "BTU-Transferpreis 2026 geht an KI-Scanner für Gebäude - NIEDERLAUSITZ aktuell",
-        "source": "NIEDERLAUSITZ aktuell",
-        "publishedAt": "2026-11-12T08:00:00+00:00",
-        "summary": "BTU-Transferpreis 2026 geht an KI-Scanner für Gebäude NIEDERLAUSITZ aktuell",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORHU2cDRBMzFRR25WM1dlWHdtSzBmeFJQTVBFLVFlbjM3TmNPNFRpQTNzbTZfYVAzMERCZzgxM2pNX2p3OUhKeTBaNm1WMU1ia2h4elhmV0paUVY4Rm5nZmhGTnlEcGNQTHNwY1RDRmRRQ3ZZc1AtUWZlcjI2SE04dGx5Y3haNWxUNkQ4VWRwTDlkR0ZEeHBlcnpFNDRwU04zS3l4V0NyX0IwRDRPQjBCaGFKWlhldGEtYXQ1RVUyODBVZDVmbTBVVVJPNVZYUmJzTDlVemhoeWRWcW1JSk8tOFJBbjFvYWhsRUhv?oc=5",
-        "tags": [
-          "KI"
+          "a3BAU"
         ]
       }
     ]
