@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:37:12.816072+00:00",
+  "generatedAt": "2026-12-31T00:14:55.473821+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -127,6 +127,17 @@
     ],
     "pfs": [
       {
+        "title": "Home Assistant: Local Web UIs packt die Weboberflächen aus dem Heimnetz ins Smart Home - Caschys Blog",
+        "source": "Caschys Blog",
+        "publishedAt": "2026-12-30T21:30:14+00:00",
+        "summary": "Home Assistant: Local Web UIs packt die Weboberflächen aus dem Heimnetz ins Smart Home Caschys Blog",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHFrWHFRckxZVzJ2bDZWUVVvY3B6WmVxTmZRdVByNHFtZVJBREVSX1A3bHZVYVVHZm5XRFZzeDhONFIzTUVVdU5maTVubDBFeHJkZ3l2ZGFvdzhBYlE5bjdERkR2WUVoa3hlVG1xM29MamVhUnpqQy1jMGpoazIyb0JqUkludnV2c2pDN0UtTk53MlYtMmJvNGVVQmdqQ0pjYXJfLXRJRi1oaXVWejJvSjF1cGJIVUU?oc=5",
+        "tags": [
+          "Ei",
+          "Smart Home"
+        ]
+      },
+      {
         "title": "X-Sense am Black Friday: Dieses smarte Rauchmelder-Set macht Ihr Zuhause sicherer - FOCUS online",
         "source": "FOCUS online",
         "publishedAt": "2026-12-30T06:41:00+00:00",
@@ -237,16 +248,6 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USVlReVBtM2oyZmdXSFpKZGtVMXlPR283U2d4Rzk5SGtLazQ1bzl2OVdqQmllbWtLVXFzcmNqcVRFcXVGdFU4eFdSQVBKVjBZMkxuOHNlWDIxMTl5SndjZGlKdVNxemg4YS1wRkdTd3V4TTBSNVBN?oc=5",
         "tags": [
           "Netzwelt"
-        ]
-      },
-      {
-        "title": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm - Teltarif",
-        "source": "Teltarif",
-        "publishedAt": "2026-12-17T08:00:00+00:00",
-        "summary": "Brand im Obergeschoss: Diese vernetzten Rauchmelder schlagen überall Alarm Teltarif",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGpaejhHbHN3TjdEY1FjUWNDZTlPVVFnZjFUdlpoRmhWYmt0NHprQ1l3bjdHQk04R2lTNm92b2lWRndJZ0pxR0xBT0lHdTBVR3JrbUNVeHhLQ1VVS196VEg1YTRQS2FwUGdvU1RadHBTQ0J4RWNDUkFoY0ZzR1dCbA?oc=5",
-        "tags": [
-          "Teltarif"
         ]
       }
     ],
@@ -362,13 +363,13 @@
         ]
       },
       {
-        "title": "Revolut öffnet Wagniskapital ab 2027 für Kleinanleger - joinmares.com",
-        "source": "joinmares.com",
-        "publishedAt": "2026-10-26T07:00:00+00:00",
-        "summary": "Revolut öffnet Wagniskapital ab 2027 für Kleinanleger joinmares.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTkZwMkdoUW5XdWRDVFdQQUZxeTJhS0x5OWtWdmV2LUp5OTBJYjhvN0xyTk9TZ1BGNExJbjdJc2NtUzdfZEdTUFg4RmJDX0haSEFBYUc2VVh0SU1yU3VHODZDRUVQN3d5cTkzckJ6ZVRhQ1RYWmNHc3FNcEpSLVlyNk5ZdDl3YWVwdkJrbTl3?oc=5",
+        "title": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World - e-fundresearch.com",
+        "source": "e-fundresearch.com",
+        "publishedAt": "2026-10-15T20:05:04+00:00",
+        "summary": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World e-fundresearch.com",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZDaG5IT3czNmZxMWF3czAtUmxLcjBVOHVBT0VMckw3TXEtbDJaLWhpZjhSb3E1ZFRqcjNpdHhhRG1aUVBQYy1NR0NIUG5qT2s1RnNMeGxsWHBBYWNySXpoRnNZZ3hXODNNZVA3TUNhbFByMzVwM21BOThzWDBZTlN6Yjl4RC02eHpPQldvM1BDTmsxZHY4VEVsZDVPNGRCNlFCZ2M1enVrbW1fU3FKc0tRX3R1MWU5TEVYTkdYdEFOWWc4MGdVUlhVQkUtTWF6WjVGUEtUTzJzdEg3OU44QXZ1ZlB2MkhI?oc=5",
         "tags": [
-          "joinmares.com"
+          "Apollo"
         ]
       }
     ],
