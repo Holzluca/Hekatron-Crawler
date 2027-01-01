@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:52:33.233230+00:00",
+  "generatedAt": "2027-01-01T23:07:34.213869+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -304,16 +304,6 @@
         ]
       },
       {
-        "title": "Unsere erste Phase eingebetteter Prüfungen - OpenAI",
-        "source": "OpenAI",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "Unsere erste Phase eingebetteter Prüfungen OpenAI",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uWHEzUU1uUjlQd3gxTW9FQWQtLXBEeEh5VUhpTk1WS0t5RE1QLUdVUHo2aTNURFZEekd1RTFPNVQ1a0MxLWNqcmxwX3FYcWNCdkg2LWFOU2VUWmNyS2FFZUUta0gxM2F3bkJSeE01bUdtMWw0djRaRXNHcw?oc=5",
-        "tags": [
-          "OpenAI"
-        ]
-      },
-      {
         "title": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein - Unite.AI",
         "source": "Unite.AI",
         "publishedAt": "2026-11-16T08:00:00+00:00",
@@ -372,6 +362,16 @@
         "tags": [
           "Apollo"
         ]
+      },
+      {
+        "title": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis - Spiegel",
+        "source": "Spiegel",
+        "publishedAt": "2026-09-01T07:00:00+00:00",
+        "summary": "Nicolás Maduro: Gestürzter Diktator veröffentlicht offenbar Fotos aus Gefängnis Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSi1CWUJYaG5YWGNnRC1hY2MzaVI0V1dQaUpnT2g3TGxVT0JsMTRQamhKNlI1TzRacEFzRUJEd3YzTWhFYVItSVNFWkVBeU9wSl9SMG91LVBDWWVQYXhNRGVVemlEalhqS2k4SjlvZGp2S19QWWFxTEpmM0dCUnFBRHN6enByWFctT3lyZnJKMnNYcEdTc25QTDFhYVY2Y09KcjRrOUpOcVZxdDNmeGx3QjlJZ21INGg2RE1QWkVWN0VRUEJsZWpOaEJCMC10anA5SFNWRWZNYkVJQm55QVB5M0V3LTRjZw?oc=5",
+        "tags": [
+          "Spiegel"
+        ]
       }
     ],
     "trends": [
@@ -393,16 +393,6 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSG1YbFFCYWJPajlHMnphZXdUd0dwMU1HS2t2NVUySGpscUlmSjBHY1RiLVdjNGdwU0dBbklIR0tKX0xsN2M0bmxLdnFaalc5VzVWUEpRcFEyTktZZUJGYTNDU1hTdGI3bmVIMTFUMDdERVhYTTZQbHg0a0hUM28zVXgwaHpqWUU?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Digitales Retrofit reduziert Energiekosten - Moderne Gebäudetechnik",
-        "source": "Moderne Gebäudetechnik",
-        "publishedAt": "2026-12-18T08:00:00+00:00",
-        "summary": "Digitales Retrofit reduziert Energiekosten Moderne Gebäudetechnik",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONE52T0Zpa0dYTVFidFBKS0FULWQ5LXVLM2tSVGRKQlZDbnlkTFhsSDVMTFlYT201SFZEOFVDclJEWk15ZTZWNE9QVzhYVmhuVTZ2RDhfQnZqeGdVVVg4bGt5eGVvcExMNnEyWkM1RGhodjMwT1JBWkJKOS1ienJYN0M3WHk?oc=5",
-        "tags": [
-          "Retrofit"
         ]
       },
       {
@@ -433,16 +423,6 @@
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcXJiT1d3Y0hpMF84cnhxLUtranZpNkpjc2dwbXFJWC15V3FndFl1SldmQ3hHZnZVVlM3WHhlQW05YU9kZ2dzSENsTElWVXFmLW9RVWJDRHhhbWFDTHZvc3BGVS1VMUh2VkRxR2dqWlNDamk2bE41ZFQwa2N2SWdaMm5ZYkVONU9aWE52X012d1BCMHlpWGRaaXF4X0NZR1BBWGl0UTc5NVl3QnJNRmkwaDd1dUJhSWhxQjRlMEZ3?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
-        "source": "Vogel Communications Group",
-        "publishedAt": "2026-12-08T08:00:00+00:00",
-        "summary": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" Vogel Communications Group",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTI0SnlOeERHYXVKOHZOS3BQUy1rQ3pUWWNLYms1NDBCazhqRmtvT1VoMjhzU1ZCZmszNEg4TmxkM01aMnVjOENuODJtR3dTVmVDa3A1TzBEUEdUWFp6aEdyM21TWVBGaTkwTldKQlp0U0d6UnZDeU9VU3ZDQVdyTC1xd0hiODVMUXdRUjZqODhMczZHcXhCN2ItYmgzSEQ0TTRIS2JTX0VuQlluMEMwUVFvN2JJcmNFUGZEUW5XLWJNMnRkdzhfclZB?oc=5",
-        "tags": [
-          "Vogel Communications Group"
         ]
       },
       {
@@ -493,6 +473,26 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
         "tags": [
           "KI"
+        ]
+      },
+      {
+        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
+        "source": "a3BAU",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
+        "tags": [
+          "a3BAU"
+        ]
+      },
+      {
+        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
+        "tags": [
+          "Siemens Press"
         ]
       }
     ]
