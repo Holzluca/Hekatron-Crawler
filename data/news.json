@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:59:29.860473+00:00",
+  "generatedAt": "2027-01-01T09:30:54.562786+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -254,123 +254,103 @@
     ],
     "doors": [
       {
-        "title": "Apollo Global Management-Aktie: Fonds kaufen Shell-Anteil für 1,46 Mrd. Dollar - AD HOC NEWS",
-        "source": "AD HOC NEWS",
-        "publishedAt": "2026-12-26T10:59:57+00:00",
-        "summary": "Apollo Global Management-Aktie: Fonds kaufen Shell-Anteil für 1,46 Mrd. Dollar AD HOC NEWS",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzhuX2Qwblp3cDN4X21vRFlNbTRPQmhwRVQ4dUVXbC14UTQ4WWZYSGtNeFJVazMtSmF3Mm1zbllCbVhPLU5GaUxBUldGeDJ6NFlONGlvZ3pvUENFYUdZQktsaHVTWUw4TGt0LVJkQTN4NzZqU19VY1dxNWRoQ0JtZEV0TFBqYVd2T1ExMTZZbWI5N2FVTDZmNXBLVjI4N2x4SkZ2VFJJMXV0V21WQVVMbDlMcEdSV2xfMVpNbDRMM0hyWXd5dnNzQnE5MDVqNTIwNVh0Vjc1NA?oc=5",
+        "title": "Geze - präsentiert Türschließer TS 7000 - Gebäude-Energieberater",
+        "source": "Gebäude-Energieberater",
+        "publishedAt": "2026-03-03T08:00:00+00:00",
+        "summary": "Geze - präsentiert Türschließer TS 7000 Gebäude-Energieberater",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2Yi05S21SWnlKWmV3WlJ5Y1k2c0EyNk50YmtaY1l6RzBCdHdXajUyVXBXZkloRG00eUJ1ODMwdVB4ZjdUZTJMTHpFNnk3WUgwbTlUWnZuUnRWaC14TEJ2TFBEcm9hY0g0NEJJaFB3SUItd3lYT3lWQ2N6UQ?oc=5",
         "tags": [
-          "Apollo"
+          "GEZE"
         ]
       },
       {
-        "title": "Claude 3D Builds vs. Apollo World: Spielzeug vs. Verkehrsmodell - OrcaRouter",
-        "source": "OrcaRouter",
-        "publishedAt": "2026-12-24T20:07:13+00:00",
-        "summary": "Claude 3D Builds vs. Apollo World: Spielzeug vs. Verkehrsmodell OrcaRouter",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JMjNRMENQTEhTZV9CRC05bmY4S2NVbXgwcWwydDRBTEF5Nm9UQ3BwUGdpcmMwbncxN3JHdml3TF9odko3ZkpJWWw2RkpTQ0hEVXZ0UGZ1azFlaFNHQTRsbU5qSldLWWJLTmZLMklLd2ZqRGx2?oc=5",
+        "title": "Dictator Türschließer DIREKT 200 an einer Hauseingangstür - YouTube",
+        "source": "YouTube",
+        "publishedAt": "2020-06-15T07:00:00+00:00",
+        "summary": "Dictator Türschließer DIREKT 200 an einer Hauseingangstür YouTube",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YejItcDRXTExhYzljN3ZFaVNKbDhZSVh5YzdyTlVxRGwwbFFIQkJQeFI3LUx6bG01djVHbk5CMG9Jdw?oc=5",
         "tags": [
-          "Apollo"
+          "Dictator"
         ]
       },
       {
-        "title": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro - Handelsblatt",
-        "source": "Handelsblatt",
-        "publishedAt": "2026-12-08T08:00:00+00:00",
-        "summary": "Trade Republic Private Markets – Einstieg in Privatfirmen ab 1 Euro Handelsblatt",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODduanFfb3RhUjNDZzFpNUNKZUhEVFZIYmRwWjNZSVRXODRpS21weVJYdWRhOXpCNDZfbERyYl95VEc0SEUwMzY0eWpQc3pIcy1tMmJCMFhLS2Z0ZU1peVViQTVrVVo1R2pHenlubE9EaC1xUjd6bXBQNVcwZWM0NHFqeHNjWktsYWVDVnEzeXNuUDIyZWVUS0VTbXpGLS1lRlpYWkJNZ0FURVU?oc=5",
+        "title": "Assa Abloy erweitert „Close-Motion“-Türschließerprogramm für zweiflügelige Türen - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2018-11-14T08:00:00+00:00",
+        "summary": "Assa Abloy erweitert „Close-Motion“-Türschließerprogramm für zweiflügelige Türen Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCTlZEZ01LVkk1WFVSM25KX28wR3BPeHprbHJOcU5GdjVsTXlOTVFtNFI3dkt0QllMdkpCWnB4N2ZoSHZ2ZlNCVkp4S2Z6UW5kQWZfMlhNNlIxVkIy?oc=5",
         "tags": [
-          "Handelsblatt"
+          "Baulinks"
         ]
       },
       {
-        "title": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? - t3n",
-        "source": "t3n",
-        "publishedAt": "2026-12-05T08:00:00+00:00",
-        "summary": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff? t3n",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTVVVG9NREFWUUtnSWN0aFA1T2wxRUZEY1JkUE1BMGozMWRSS1RhcGxRdHdrYXFWM3VITURIWjNxTF9IajB3YjJqRmFmWEZ1QjAtRFEtVWs0c1dLMEpNdUtDd2RaNnI3bUVCS2dLc2I5WnlySXdIdEJBUU5xZHE5bUlXMGUwOGdOcmFTZXJkbG0xaER3NzZCbkNtZEdDSWxhOF9qMDRrTndJSEFBdHNQaVNSQQ?oc=5",
+        "title": "Feststellanlagen kabellos per Funk erweitern - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2018-05-10T07:00:00+00:00",
+        "summary": "Feststellanlagen kabellos per Funk erweitern Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tMkRGSHJxQUxpdGhDYU5IUHptU0ZXalZHSGNDS3FzdUUtVXdjODZFWjY2MkRfRjNsMF9peFFrSVRmaXlHWFVxYS1xZVZxYlk5SDZDNFZULUZvUk0x?oc=5",
         "tags": [
-          "t3n"
+          "Feststellanlage"
         ]
       },
       {
-        "title": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang - Dosya Haber",
-        "source": "Dosya Haber",
-        "publishedAt": "2026-12-05T08:00:00+00:00",
-        "summary": "Streit um KI-Sicherheit: Kritik an OpenAI wegen Prüfer-Zugang Dosya Haber",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFkZTdBd05WUkRuMTYtcTJEMVhVNi16MUhNR1ZhOElOakllSzVvTXJ1TVpoc0daRmNERjBkLUdMejRhT3BzclJCNi1ORWQ5bFc0RDdNTnhjcncxZ3FzVkd0b2hLc2JLaUNpS1IxNnVqLTlpUHczTE1BVW9penlIcnhNaS16dnhLOVFzXzNpN0l1ODZacGs3VG1CczE1RUYyV0pQQlhCUQ?oc=5",
+        "title": "Neuer obenliegender Türschließer von GEZE mit besonders hoher Endschließkraft - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2018-05-09T07:00:00+00:00",
+        "summary": "Neuer obenliegender Türschließer von GEZE mit besonders hoher Endschließkraft Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkMF9WTWc1aDlKbHFSNVJNUDhWNXBLVW9sTDBQRXhhM0FndEZ5ckFWazBYZm05Y29Hblhvbm5EcWJhQi1TeVdkczRYMTA5dmJpQkxhWThPQ0Z5Z2FH?oc=5",
         "tags": [
-          "Dosya Haber"
+          "GEZE"
         ]
       },
       {
-        "title": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen - BornCity",
-        "source": "BornCity",
-        "publishedAt": "2026-11-18T08:00:00+00:00",
-        "summary": "OpenAI-Audits: Vier externe Teams erhalten Vor-Ort-Zugang zu internen Systemen BornCity",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPajM0aE5uVHRFLUVFRExaOGs2amlUNWtNbjNwUTdEWmZheGxRZGZlN2dKajJGTksxaHNwRmRndVhTaTlwdDlKcUlMWjkxZ2tXTWw0VENNaG0tMVZIdFVvam40cl9sTU9CZkF4NXA5Q252SkxXYXpZb192QnJaVjlaUUFidXdHQjZjejJYLWNYM1VnMWdhZTlfQS02WHExeFVoYXF5ZWZOOA?oc=5",
+        "title": "Whitepaper zur DIN 14677 und zum fristgerechten Austausch von Rauchschaltern in Feststellanlagen - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2017-04-24T07:00:00+00:00",
+        "summary": "Whitepaper zur DIN 14677 und zum fristgerechten Austausch von Rauchschaltern in Feststellanlagen Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5waTB4TDRXRU96QU1VanlNbXFrbjZqUE9Nd0tHaWxQSHRyUm9abXZySUxEVkJrUlRVNTZBRGluN2dQQzROclB6V1UwOTJ1bFI1M2ZWenhCTU9oeWFh?oc=5",
         "tags": [
-          "BornCity"
+          "Feststellanlage"
         ]
       },
       {
-        "title": "Unsere erste Phase eingebetteter Prüfungen - OpenAI",
-        "source": "OpenAI",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "Unsere erste Phase eingebetteter Prüfungen OpenAI",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uWHEzUU1uUjlQd3gxTW9FQWQtLXBEeEh5VUhpTk1WS0t5RE1QLUdVUHo2aTNURFZEekd1RTFPNVQ1a0MxLWNqcmxwX3FYcWNCdkg2LWFOU2VUWmNyS2FFZUUta0gxM2F3bkJSeE01bUdtMWw0djRaRXNHcw?oc=5",
+        "title": "GEZE Türschließer mit hoher Schließkraft leicht zu öffnen - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2012-04-11T07:00:00+00:00",
+        "summary": "GEZE Türschließer mit hoher Schließkraft leicht zu öffnen Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82WWUwLXNjYVVSZUtJUUIyZUMtOHBOWTdTa0R5b1ZQR0NZNUFuMkwzLTIyd1hTVjZLZEZPOF9aRFF2R0kwN3FhbGRfWFlRYWtBZDgxNWZFeThVZU53?oc=5",
         "tags": [
-          "OpenAI"
+          "GEZE"
         ]
       },
       {
-        "title": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "Apollo Research setzt sechs Evaluatoren im Pilotprojekt zum Unterlaufen von Schutzmechanismen bei OpenAI ein Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWxzLTlwbmtlQWNVcWlaVUtiR3VnQVVheFFvSkNPcGE5VEtKc0dkQVR3OG1HOHF1YmpUMTVaMDZLY0lwZXNGTmdJVGRpX3BxOUh0LWxqODhadUQyRlRHUV84YXlNTjVONlhVeWVQZ2tHamItYjFuSng5bUR4ZG9XZVl5UGVITVJDM2cwdWdhUmVuYVpVaGc?oc=5",
+        "title": "Barrierefrei mit voller Schließkraft - bm-online.de",
+        "source": "bm-online.de",
+        "publishedAt": "2011-11-04T07:00:00+00:00",
+        "summary": "Barrierefrei mit voller Schließkraft bm-online.de",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXV4Q2JPTF9obHdvMkNuSm83bHdpNHY0aVUwVkhqN1BzMllGbHRoV21YTWRYVWIyb29YdExlN3RBM21XVUVKRk5jbjN0UWMzWS1xWkszLUgwTTgtR0JaR1dzSjlsb1AxNUNCbi1RZ2tqLTJWWFZDN0J6UXUyVVRrTElnaGNETFgxRDVKZUFJV1NTQzZWWndMbkxYNzZ4dWhmajhfQ2RHUQ?oc=5",
         "tags": [
-          "Apollo"
+          "bm-online.de"
         ]
       },
       {
-        "title": "OpenAI bringt vier unabhängige Sicherheitsevaluatoren in seine Systeme ein. - de.qz.com",
-        "source": "de.qz.com",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "OpenAI bringt vier unabhängige Sicherheitsevaluatoren in seine Systeme ein. de.qz.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaTJpQjJEZ251Q1A1aExOT2ZvTDJwcjNFM0wzZkRQVzhFeU1FOEhvT3NWajhROTk1cll3ZlJMeTYtbklMMVJCLTJDVlJsaVIyMDRud2hOOFk1SFRsVUhseFQtSVBMVVVJQkNLS3VzcTFHVjJEZ3RXdVVrR2dhVC1ZYUxmQ1dPbUQtSkxPX3otVmxBMlREX2FJ?oc=5",
+        "title": "GEZE TS 5000 ECline mit Gleitschiene - der innovative Allrounder mit barrierefreien Stärken - PresseBox",
+        "source": "PresseBox",
+        "publishedAt": "2011-10-11T07:00:00+00:00",
+        "summary": "GEZE TS 5000 ECline mit Gleitschiene - der innovative Allrounder mit barrierefreien Stärken PresseBox",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZDJSMUs0Q2JmVExfRlh0NXlaYnlMVzVDaHR4LUdxMndod29Da1FxaFpHd0N1M3ZaTHh5NHZDX3l5NEN4cTBWcU1hQ1ZKYUR1MUpYYUtScDdrWnAwZkpzU002MmlnTzBZeE8xMTBubHNCVGVDUUNBY3hFak10R0xONEFSZUx6aXpUUGd5eDNSQlFFdVhLZ0Z6VG9YU2ttelQ4MzVucTNjX3VXNDE4QVdPN1BOWjlkX0RXTTRLeDZZOTIwVVJrTG1SXzZNQ2hDblBfRXFhRDZUeE9CLWZyQ0Yta1NzeVFDeVFr?oc=5",
         "tags": [
-          "de.qz.com"
+          "GEZE"
         ]
       },
       {
-        "title": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen - Unite.AI",
-        "source": "Unite.AI",
-        "publishedAt": "2026-11-16T08:00:00+00:00",
-        "summary": "OpenAI verpflichtet vier unabhängige Prüfstellen für eingebettete Sicherheitsprüfungen Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVFtRXRvNG1SdDhNSVE0Uno3SlVFVlRtenUtR2ozLTI5STVGMnJ3eWppa2xjVlQ2bmRXZXZ0S2VabzZBWFQ1QS1YVDNGXzBiQnNvUENiUGFKTEVjRHRvQVhrS1ZIamRPVmdVbkpYQTJDODNnazZ6bWdLTHVJZ0RKX1AzanRjV1VGbFdLazFtQVZYbVRqdzlZ?oc=5",
+        "title": "Barrierefreie Zugänge auf 20 sehr informativen Seiten - Baulinks",
+        "source": "Baulinks",
+        "publishedAt": "2011-02-24T08:00:00+00:00",
+        "summary": "Barrierefreie Zugänge auf 20 sehr informativen Seiten Baulinks",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tdnVzSXNteWk5cVEtWVZXc1hUZzJISE1INzkxaXVpNDUyVjdYZVl1aUVqQWZKQmlSdS05QTVwTVZldWpNOGpnS3FiSUNRT282WnAzSDVlSmlCUElf?oc=5",
         "tags": [
-          "Unite.AI"
-        ]
-      },
-      {
-        "title": "Völlige Wende bei easyJet: Der Fonds Apollo (nicht Castlelake) übernimmt die Führung und strebt ein Treueprogramm sowie Premium-Dienstleistungen an - The Flight Club",
-        "source": "The Flight Club",
-        "publishedAt": "2026-11-14T08:00:00+00:00",
-        "summary": "Völlige Wende bei easyJet: Der Fonds Apollo (nicht Castlelake) übernimmt die Führung und strebt ein Treueprogramm sowie Premium-Dienstleistungen an The Flight Club",
-        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTFdYQ181Wk1qU1RKU1piaXNyUnRLRndiQ243ZmFYMzFMTF84ZUhvWFlTeGVQY0R6OU05Q1RaTkVqaXNmZUExdUlENzhZRVpRRXdSVEFvdzNPSWY5U0s2S29KakxtZGdXVkJ3OUxhZV9oYURhSnB5ZWtPTG9vN0ZzZDVVNkVrUW9rQ0x1WHQ4UjBROXBSM0RJMXNqYXd0ZGVKUWwyVTBTdmRiVlYwN21Bbks2aWR0cW9lWl9aRnNQdzBXc2pjY1VMU05SOWVsS0NudV81QWotMzFqUXo0TWdqbmRpamJGU3dXZ1NBTlhSaFhKTkd4WnQ0YVZITnFmd2JXbkloTzNYMlkwTnZEbzZ5YWZiSlJ6VVFNZW84?oc=5",
-        "tags": [
-          "Apollo"
-        ]
-      },
-      {
-        "title": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World - e-fundresearch.com",
-        "source": "e-fundresearch.com",
-        "publishedAt": "2026-10-15T20:05:04+00:00",
-        "summary": "Schwellenländer-Anleihen: Vom notleidenden Bankkredit zur eigenen Anlageklasse – 30 Jahre Apollo New World e-fundresearch.com",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZDaG5IT3czNmZxMWF3czAtUmxLcjBVOHVBT0VMckw3TXEtbDJaLWhpZjhSb3E1ZFRqcjNpdHhhRG1aUVBQYy1NR0NIUG5qT2s1RnNMeGxsWHBBYWNySXpoRnNZZ3hXODNNZVA3TUNhbFByMzVwM21BOThzWDBZTlN6Yjl4RC02eHpPQldvM1BDTmsxZHY4VEVsZDVPNGRCNlFCZ2M1enVrbW1fU3FKc0tRX3R1MWU5TEVYTkdYdEFOWWc4MGdVUlhVQkUtTWF6WjVGUEtUTzJzdEg3OU44QXZ1ZlB2MkhI?oc=5",
-        "tags": [
-          "Apollo"
+          "Baulinks"
         ]
       }
     ],
@@ -436,16 +416,6 @@
         ]
       },
       {
-        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
-        "source": "Logistik Heute",
-        "publishedAt": "2026-12-03T08:00:00+00:00",
-        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
-        "tags": [
-          "KI"
-        ]
-      },
-      {
         "title": "Nachhaltigkeit mit Wirkung - GBG Gebäude- und Baumanagement Graz GmbH",
         "source": "GBG Gebäude- und Baumanagement Graz GmbH",
         "publishedAt": "2026-12-03T08:00:00+00:00",
@@ -456,11 +426,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
-        "source": "MOZ.de",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
+        "source": "Stuttgarter Nachrichten",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
         "tags": [
           "KI"
         ]
@@ -493,6 +463,16 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
         "tags": [
           "a3BAU"
+        ]
+      },
+      {
+        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
+        "source": "Siemens Press",
+        "publishedAt": "2026-11-20T08:00:00+00:00",
+        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
+        "tags": [
+          "Siemens Press"
         ]
       }
     ]
