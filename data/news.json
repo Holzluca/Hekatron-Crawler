@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:35:05.216735+00:00",
+  "generatedAt": "2027-01-02T11:00:53.713540+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
@@ -12,16 +12,6 @@
         "tags": [
           "Siemens",
           "Brandschutz"
-        ]
-      },
-      {
-        "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-12-10T08:00:00+00:00",
-        "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernet ... Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVpzSHhpVkFaaFcydldBZDIyR0NHenFCdXZTNEJKQlNNMnpZRmN4eFZ0UXFYMHRWUHFqVjNkYzhZb0E2UkhjRXZUY2huOHlaazdYcXZBeEV6VzNjNUtoTUNwM2dkeG5ZR1ItbjAtWHkxOXRHUHU2aVdTSGRDTk1nS1FvWVcyQU0tc3N6akd6dmt3cm0tMEEyTU52ZHpOMktJQndwcmE3LUFHS3BzRV9ZZjBVX05CMHFKaDhkUmc2NHhJMVYwaDBVOF9R?oc=5",
-        "tags": [
-          "Siemens"
         ]
       },
       {
@@ -123,9 +113,29 @@
         "tags": [
           "Siemens"
         ]
+      },
+      {
+        "title": "Neue IoT-Brandmelder präsentiert - buildingtimes.at",
+        "source": "buildingtimes.at",
+        "publishedAt": "2026-07-02T07:00:00+00:00",
+        "summary": "Neue IoT-Brandmelder präsentiert buildingtimes.at",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rRmhpVUJOYkwtZkNHQXlobHFrTVo0QlMzNG1VOURhTU5FekxmV21JaU5ieVNpVkM5a2s0eG5nZDhDRzZRRUJyQ3I4R3BiSFlmdGY1UGNBNTNOaEw4SThXZXEwQXlKX2w5QXJyVjFmckdqMEZQRTdGdzRILXlwQQ?oc=5",
+        "tags": [
+          "buildingtimes.at"
+        ]
       }
     ],
     "pfs": [
+      {
+        "title": "Tink-Deals: Matter-Thermostate, Eufy & Sonos reduziert - HouseControllers",
+        "source": "HouseControllers",
+        "publishedAt": "2027-01-02T03:45:32+00:00",
+        "summary": "Tink-Deals: Matter-Thermostate, Eufy & Sonos reduziert HouseControllers",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KVko5Q2hPSHNvMDJZSGw2TnFaU3QyRUJxSFhUalBUYTB6eGdFZ0prZXFUcGxMVVVQQ3NKeWsyQkRhQmRBZlZVRkozMG9vZW1sQ3FGekVPejJLMnFLdlRlR1RZRVNqcFNqSENYMFpSU2FIcFdiUzJSN2xELXE?oc=5",
+        "tags": [
+          "HouseControllers"
+        ]
+      },
       {
         "title": "Bosch-Wärmepumpe in Homey Pro | Test-App zeigt Verbrauch und COP ohne Cloud - SmarthomeAssistent",
         "source": "SmarthomeAssistent",
@@ -239,16 +249,6 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBnNWJrdGV5cVRIR0VlSFZZOUM3SkhjdDRkVnl0bi1HTlJBVTMwTFFQWER3RGF3RlJlT0VmRVc0UmJhdmNEVHBUdDN3Q01zS29TTjdYOWNZckJjdTRvRHVicUxpa2I2aThrdWtqbEs1WVktRUd0UE5lQVBja041MlV1MTJnaUo0?oc=5",
         "tags": [
           "Bosch"
-        ]
-      },
-      {
-        "title": "Amazon: X-sense smarte Rauchmelder mit Basisstation - n-tv.de",
-        "source": "n-tv.de",
-        "publishedAt": "2026-12-19T20:23:34+00:00",
-        "summary": "Amazon: X-sense smarte Rauchmelder mit Basisstation n-tv.de",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFBLSTY1aElkdjZPQlBwUnpTa0ZybWhMS2F2cWV1UG5FdU9neGNiM0pqa1RHM08zWVhUOWxmVmt3ZlFiWTFUbHNnXzJoT1JZN0xJZHNZV1M2dFAzZlg4WWkxbkhFSXlwZTNQa3QwZXFrRTNrTENhUkpDUzRxbzctbzNTdkxpekxhZ1ZIYW02c1Z4WEdYNmlnWl8yb21VRHJhTWc?oc=5",
-        "tags": [
-          "X-Sense"
         ]
       }
     ],
@@ -436,21 +436,21 @@
         ]
       },
       {
-        "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
-        "source": "Vogel Communications Group",
-        "publishedAt": "2026-12-08T08:00:00+00:00",
-        "summary": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" Vogel Communications Group",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTI0SnlOeERHYXVKOHZOS3BQUy1rQ3pUWWNLYms1NDBCazhqRmtvT1VoMjhzU1ZCZmszNEg4TmxkM01aMnVjOENuODJtR3dTVmVDa3A1TzBEUEdUWFp6aEdyM21TWVBGaTkwTldKQlp0U0d6UnZDeU9VU3ZDQVdyTC1xd0hiODVMUXdRUjZqODhMczZHcXhCN2ItYmgzSEQ0TTRIS2JTX0VuQlluMEMwUVFvN2JJcmNFUGZEUW5XLWJNMnRkdzhfclZB?oc=5",
-        "tags": [
-          "Vogel Communications Group"
-        ]
-      },
-      {
         "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-07T08:00:00+00:00",
         "summary": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft t3n",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44Q3V1Q2Q5ekR6VkkxcnZQcnAyRlI5YjJTOWdvSlVUWUxtdHZzb1lvZ1Rlb0FPSHNUT2xGcGo5TVF2QnVnWElzYVBWUjZvbDB4alFFWUtmcnpJdXo4aFZQXy03Z1E2RExkZzB2a2FuZXc?oc=5",
+        "tags": [
+          "KI"
+        ]
+      },
+      {
+        "title": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien - Logistik Heute",
+        "source": "Logistik Heute",
+        "publishedAt": "2026-12-03T08:00:00+00:00",
+        "summary": "Logistik-IT: Mecalux eröffnet Technologiezentrum für Lagersoftware und KI in Spanien Logistik Heute",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamptWWFYakZNMzVMXzBmc3BJM0g0Nnptd2YzZVVDWDQ2ZXRZNFRhdWNfQmhLaHNObmViQ1NKaXpOR0IyWml1T213cGlMdzQxMjZ6MWRCYzIyaWx4MWN2aGNxRXAtSnlZWjFrdmUyZU9tcXpVOGZUTThjaThmTUlXS19VUE9Yam9KdlZIYm1UcFloeHhLQUN0Ymw1NWVMWVZJN0Yyd0lWVzZZSDZ0eTBMZmRnQkExWmZGYTBQYlg2bEJ2UWs?oc=5",
         "tags": [
           "KI"
         ]
