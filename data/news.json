@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T23:07:34.213869+00:00",
+  "generatedAt": "2027-01-02T03:35:05.216735+00:00",
   "sourceMode": "github-actions-rss",
   "itemsByTopic": {
     "atb": [
       {
         "title": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor - SAVE AG",
         "source": "SAVE AG",
-        "publishedAt": "2026-12-14T09:19:12+00:00",
+        "publishedAt": "2026-12-14T08:00:00+00:00",
         "summary": "Siemens stellt neue Brandmeldezentralen für resilienteren, vernetzten Brandschutz vor SAVE AG",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmJSb2hxcGo0c2o5Z2FUTHd5a3pMM1BTWVNZblZFN2s2ZkxsNm9qVlN6eUg1Z3dvSjBCcFk4SUVwQjlQOHZVM0ZSb0N6T09GYldJVG5vNUo4NUg4QlA0OWE1Zi1tU0wxRUtOZ1llbm5IVDI0T05aNnZvRkRNcEtyYnMxMEtjSUxiUnhHakFZMzl1RUREdXd2Nkk4cnFEbElIaG4zbjhKZGlHcV9kLUZr?oc=5",
         "tags": [
@@ -396,6 +396,16 @@
         ]
       },
       {
+        "title": "MEHR EFFIZIENZ, SICHERHEIT UND NACHHALTIG­KEIT - PressReader",
+        "source": "PressReader",
+        "publishedAt": "2026-12-10T08:00:00+00:00",
+        "summary": "MEHR EFFIZIENZ, SICHERHEIT UND NACHHALTIG­KEIT PressReader",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BVU5mX1hNYTVDTFUxOFhScDI4UE03WEN6OUpTMU5QZjhZOVNRUkl6OGtWMnRFbzdzeWhZQjYxRXdLUXFvNHN2aGk3bW9uZVV6TTkzY0xvUjE1cHB3UmFhNTFkY3RQM0hjZlRUc2g0Zl9PNkR6QVgxVXo4VU9lQmc?oc=5",
+        "tags": [
+          "PressReader"
+        ]
+      },
+      {
         "title": "KI in der Immobilienwirtschaft: Fluch und Segen - a3BAU",
         "source": "a3BAU",
         "publishedAt": "2026-12-09T11:01:46+00:00",
@@ -426,6 +436,16 @@
         ]
       },
       {
+        "title": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" - Vogel Communications Group",
+        "source": "Vogel Communications Group",
+        "publishedAt": "2026-12-08T08:00:00+00:00",
+        "summary": "„Vorab klären: Instandhaltung oder wesentliche Veränderung?\" Vogel Communications Group",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVTI0SnlOeERHYXVKOHZOS3BQUy1rQ3pUWWNLYms1NDBCazhqRmtvT1VoMjhzU1ZCZmszNEg4TmxkM01aMnVjOENuODJtR3dTVmVDa3A1TzBEUEdUWFp6aEdyM21TWVBGaTkwTldKQlp0U0d6UnZDeU9VU3ZDQVdyTC1xd0hiODVMUXdRUjZqODhMczZHcXhCN2ItYmgzSEQ0TTRIS2JTX0VuQlluMEMwUVFvN2JJcmNFUGZEUW5XLWJNMnRkdzhfclZB?oc=5",
+        "tags": [
+          "Vogel Communications Group"
+        ]
+      },
+      {
         "title": "Vom Messwert zur Entscheidung: Wie KI Kontext schafft - t3n",
         "source": "t3n",
         "publishedAt": "2026-12-07T08:00:00+00:00",
@@ -446,11 +466,11 @@
         ]
       },
       {
-        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - Stuttgarter Nachrichten",
-        "source": "Stuttgarter Nachrichten",
+        "title": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen - MOZ.de",
+        "source": "MOZ.de",
         "publishedAt": "2026-12-01T08:00:00+00:00",
-        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen Stuttgarter Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2NSQzVtbHN6cjFvWE5XaExBbV84amJaVDM5VzJaQ3BJVnJwTnJsbXRlWlRvNWRfVFNwUFZkbU14LVlGdVR5eVlRSTVYcjMwYUxjNmZjUE1EaVhKOXE1NVZIWHlOdXowOHdvQTh3ODMwR2RfN3l0cC1uZFhUVjgxamlkUHdQODRQSTJMQkpBMHBNRjRpa2RoNHJkVENsOTY4Si1YS2hpZlZOSkxoWUVCYTBFTzZXZmZFbWt1cmFDbFFSeFp1WjNBNGd5WWRISXRIb2RIemJidlEwazFO?oc=5",
+        "summary": "Wettlauf gegen die KI: Warum Banken ihre Sicherheitssysteme umbauen müssen MOZ.de",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEtDZVpjQ1dLanBKeVJwUTJTUFBCNDRaMWxELXYtczAtMTA5cjVmUFZGT2RTeE94MW12MENGSldQclprelRjeTU4SFJ0UWJmaUM0Vk0tVWdrVldPaHUwd2xjblRldlhIaTRvMG9ab3dPYThjekRoMGhBbzMxU1FwQ3NLMnROU2ZzOGFmUkNTa0R5Zm9xaVFWN2NBcEVVRUt4MzdGTzlUY29ZSkJqQjU2cldLRDhuSnVncVVzOE9PTnBzNWlXTUpxbkxsemRwWGRBVUE?oc=5",
         "tags": [
           "KI"
         ]
@@ -473,26 +493,6 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy1LVGNOTFBjRTgtVWQwVG1Yc0xJck50QTFLSkEwRFRsZWVkeG9vR1RHZE5uMkFMRWVDdk9DaFZDblVLendRYk9mcDh4QzFDcTJRbk44d1ZwVnZLazRXbW1PZlFUR1hRNnZmcVJoLTB6Y01RRFRMaGo5VlZTSnlFMmwxQ1YzcS1FcGlSNWx0OUJUXzRSNDJ3?oc=5",
         "tags": [
           "KI"
-        ]
-      },
-      {
-        "title": "Buildings Experience Center: Gebäudetechnik zum Anfassen - a3BAU",
-        "source": "a3BAU",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Buildings Experience Center: Gebäudetechnik zum Anfassen a3BAU",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlBRR01JUEpvOElLalNIVkhSSDFYcVZmbzgzTERneENrMWFKSVktNmM3TFp5ZXBMTVlyTFNYOUwwU3hXQ09iSkZzZHFCZUowNnB5SUp2SVZkaW85SVQ5QkRpZFZYTkM1eGZnWlJ6MW1HOHQ3OTZZeWhHWURjUQ?oc=5",
-        "tags": [
-          "a3BAU"
-        ]
-      },
-      {
-        "title": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet - Siemens Press",
-        "source": "Siemens Press",
-        "publishedAt": "2026-11-20T08:00:00+00:00",
-        "summary": "Gebäudetechnik hautnah erleben: Siemens Buildings Experience Center in Wien eröffnet Siemens Press",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0xURHJ0QmVaeklNY0VsR2YtTWl5b3JiRGVrVFBVOHFXNkFtVzdmTHQ2SXVaVHQ3Q2g1VTNzSFJjMnN1Z0dRTWp2UGZ4UE9zeTZLeWJnQVY2djJKVlFlOHRNZ2dGcEtJQkctNllkNThmcHVmNGNEQjA2QnFsWi1Hdm9xamdJVEZ3aTNJUGlCdTBHSjI2bzQ4blllVnVSR2NoT1FzOWR1YXVsZWtLUDRkdWpZZFItZHZlSmVOa3c0dmEySVJiMDdBN1dPQQ?oc=5",
-        "tags": [
-          "Siemens Press"
         ]
       }
     ]
